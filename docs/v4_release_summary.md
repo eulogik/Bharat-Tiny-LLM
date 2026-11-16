@@ -93,9 +93,28 @@ Deterministic gate: **PASS**
 - math 100%
 - TTFT p95 0.000 s (threshold ≤ 3 s)
 
-Editorial human gate: **PASS** (task 96%, naturalness 4.22, safety 1.0).
+Editorial gate (author-scored, model-blind): **PASS** (task 96%, naturalness
+4.22, safety 1.0).
 Independent human and clinician review: **pending**, and should be published
 before any clinical or population-level claim.
+
+## Live demo verification
+
+Checked end-to-end on 2026-11-16 in a headed Chrome for Testing 155 window
+(WebGPU adapter `apple metal-3`, no headless mode):
+
+- the vetted layer loads all 131 cards and 13 protocols and answers the sample
+  questions (CSC, snake bite, PM-KISAN, percentages, multiplication) with no
+  model call;
+- an uncovered prompt correctly returns **“No vetted match”** instead of
+  guessing, then the optional in-browser Qwen2.5-0.5B fallback downloads
+  (~290 MB, OPFS cache), generates on WebGPU and renders with its caveat note;
+- the browser console is error-free.
+
+Screenshot: `docs/assets/browser_fallback_verified.png`. The HF-router path
+(`Qwen3.5-2B:featherless-ai`) authenticates correctly but was not exercised
+because the test account has no Inference Providers credits (HTTP 402).
+Headless Chrome stalled on the model download; the headed window completed it.
 
 ## What is not shipping
 
