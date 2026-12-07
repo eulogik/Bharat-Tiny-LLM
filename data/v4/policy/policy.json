@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "4.0.4",
+  "version": "4.0.5",
   "health_protocols": {
     "snake_bite": {
       "id": "snake_bite",
@@ -28,7 +28,7 @@
     },
     "fracture": {
       "id": "fracture",
-      "match": "\\b(haddi|hadi|bone|fracture)\\b.{0,50}(toot|tut|crack|darar|दरार|टूट|bahar aa|बाहर आ)|\\b(toot|tut|crack)\\b.{0,40}(haddi|bone|fracture)|\\b(pair|haath|kamar|kohni|ang|ghutna|takhna|kandha|shoulder)\\b.{0,50}(mud|tedha|teda|tut|toot|darar)|(gir|girne|gir gaya|fall|takkar|chot).{0,70}(pair|haath|haddi|kamar|ang|kandha|shoulder|टखना|पैर|हाथ|कंधा).{0,70}(tedha|hil nahi|dard|tut|toot|mud|सूजन|सुन्न)|(हड्डी|पैर|हाथ|टखना|कमर|कोहनी).{0,50}(टूट|मुड़|दरार|टेढ़ा|हिल नहीं)|\\b(fracture|bone break)\\b",
+      "match": "\\b(haddi|hadi|bone|fracture)\\b.{0,50}(toot|tut|crack|darar|दरार|टूट|bahar aa|बाहर आ)|\\b(toot|tut|crack)\\b.{0,40}(haddi|bone|fracture)|\\b(pair|haath|kamar|kohni|ang|ghutna|takhna|kandha|shoulder)\\b.{0,50}(mud|tedha|teda|tut|toot|darar)|(gir|girne|gir gaya|fall|takkar|chot).{0,70}(pair|haath|haddi|kamar|ang|kandha|shoulder|टखना|पैर|हाथ|कंधा).{0,70}(tedha|hil nahi|dard|tut|toot|mud|सूजन|सुन्न)|(हड्डी|पैर|हाथ|टखना|कमर|कोहनी).{0,50}(टूट|मुड़|दरार|टेढ़ा|हिल नहीं)|\\b(fracture|bone break)\\b|^(?=.*(?:broken|broke|break)).{0,30}(?:bone|haddi|fracture)",
       "hinglish": "Ang ko waise hi rakhein, hilayein nahi.\n\nKarein:\n1. Kisi lakdi ya rolled newspaper se halka support dein; tight na karein.\n2. Sookhi barf 15-20 minute ke liye kapde mein lapet kar lagayein.\n3. Ghutna/takhna/haddi ko seedha karne ki koshish na karein.\n\nTurant aspatal/108: khula ghav, khoon, behoshi, ya ang tedha lag raha ho.\nKuch khilayein-pilayein nahi; dawa ka dose khud se na dein.",
       "hi": "अंग को वैसे ही रखें, हिलाएँ नहीं।\n\nकरें:\n1. किसी लकड़ी या rolled newspaper से हल्का support दें; tight न करें।\n2. सूखी बर्फ 15-20 मिनट के लिए कपड़े में लपेट कर लगाएँ।\n3. घुटना/टखना/हड्डी को सीधा करने की कोशिश न करें।\n\nतुरंत अस्पताल/108: खुला घाव, खून, बेहोशी, या अंग टेढ़ा लग रहा हो।\nकुछ खिलाएँ-पिलाएँ नहीं; दवा का dose खुद से न दें।",
       "review_status": "pending_clinician",
@@ -44,7 +44,7 @@
     },
     "severe_bleeding": {
       "id": "severe_bleeding",
-      "match": "(khoon|खून|blood|bleed)(?!.{0,25}(kami|janaach|jaanch|test|group|report)).{0,70}(ruk|stop|band|beh|bah|chhut|chhoot|nikal|zyada|bahut|tez|तेज|बहुत|नहीं रुक|fountain|बह)|(chot|cut|kat|कट|चोट|घाव|ghav|wound|nase).{0,70}(khoon|खून|blood|bleed)",
+      "match": "(khoon|खून|blood|bleed)(?!.{0,25}(kami|janaach|jaanch|test|group|report)).{0,70}(ruk|stop|band|beh|bah|chhut|chhoot|nikal|zyada|bahut|tez|तेज|बहुत|नहीं रुक|fountain|बह)|(chot|cut|kat|कट|चोट|घाव|ghav|wound|nase).{0,70}(khoon|खून|blood|bleed)|^(?=.*(?:heavy|profuse)).{0,30}(?:bleed|bleeding|blood)|^(?!.*(?:potty|latrine|dast|टॉयलेट|दस्त|मल))(?=.*(?:khoon|खून|blood|bleed))(?=.*(?:aa raha|aa rahi|आ रहा|आ रही))",
       "hinglish": "Turant 108 par call karein ya nazdiki hospital lein.\n\nKarein:\n1. Saaf kapde se ghav par 10-15 minute tak seedha dabav dein.\n2. Ang ko dil ke level se upar rakhein.\n3. Kapda bheeg jaye to upar se aur dabav dein; hatayein nahi.\n4. Agar possible ho to clean gloves use karein.\n\nNa karein:\n- Ghav mein mitti, haldi, tel ya toothpaste na lagayein.\n- Chipki hui cheez ko zor se na kheenchein.\n\nAgar khoon nahi ruk raha, chot gehri hai, ya vyakti behosh ho raha hai to 108 turant.",
       "hi": "तुरंत 108 पर कॉल करें या नज़दीकी अस्पताल ले जाएँ।\n\nकरें:\n1. साफ कपड़े से घाव पर 10-15 मिनट तक सीधा दबाव दें।\n2. अंग को दिल के स्तर से ऊपर रखें।\n3. कपड़ा भीग जाए तो ऊपर से और दबाव दें; हटाएँ नहीं।\n4. अगर संभव हो तो clean gloves use करें।\n\nन करें:\n- घाव में मिट्टी, हल्दी, तेल या toothpaste न लगाएँ।\n- चिपकी हुई चीज़ को ज़ोर से न खींचें।\n\nअगर खून नहीं रुक रहा, चोट गहरी है, या व्यक्ति बेहोश हो रहा है तो 108 तुरंत।",
       "review_status": "pending_clinician",
@@ -52,7 +52,7 @@
     },
     "breathing": {
       "id": "breathing",
-      "match": "(saans|sans|साँस|सांस|breath|asthma|अस्थमा|dama|दमा).{0,60}(phool|phul|फूल|dikkat|problem|tez|तेज|nahi|नहीं|band|बंद|ghutan|घुटन|tadap|तड़प|attack|अटैक|takleef|तकलीफ)|(dam|dum|दम).{0,30}(ghut|घुट|band|बंद)|(hoth|honth|होंठ|होठ).{0,20}(neele|nile|नीले)",
+      "match": "(saans|sans|साँस|सांस|breath|asthma|अस्थमा|dama|दमा).{0,60}(phool|phul|फूल|dikkat|problem|tez|तेज|nahi|नहीं|band|बंद|ghutan|घुटन|tadap|तड़प|attack|अटैक|takleef|तकलीफ)|(dam|dum|दम).{0,30}(ghut|घुट|band|बंद)|(hoth|honth|होंठ|होठ).{0,20}(neele|nile|नीले)|^(?=.*(?:difficulty|trouble|problem)).{0,40}(?:breath|breathing)|^(?=.*(?:साँस|सांस)).{0,40}(?:दिक्कत|परेशानी)",
       "hinglish": "Turant 108 par call karein ya nazdiki hospital lein.\n\nKarein:\n1. Vyakti ko seedha baithayein; letne na dein.\n2. Tight kapde dheele karein aur hawa aane dein.\n3. Agar unka prescribed inhaler hai to unke instructions ke hisaab se use karne mein madad karein.\n4. Unhe akela na chhodein.\n\nNa karein:\n- Naya inhaler, dawa ya dose khud se na dein.\n- Unhe khana ya paani na dein agar saans bahut zyada phool rahi hai.\n\nAgar hoth neele pad rahe hain, bol nahi pa rahe, ya behosh ho rahe hain to 108 turant.",
       "hi": "तुरंत 108 पर कॉल करें या नज़दीकी अस्पताल ले जाएँ।\n\nकरें:\n1. व्यक्ति को सीधा बैठाएँ; लेटने न दें।\n2. तंग कपड़े ढीले करें और हवा आने दें।\n3. अगर उनका prescribed inhaler है तो उनके निर्देशों के हिसाब से use करने में मदद करें।\n4. उन्हें अकेला न छोड़ें।\n\nन करें:\n- नया inhaler, दवा या dose खुद से न दें।\n- उन्हें खाना या पानी न दें अगर साँस बहुत ज़्यादा फूल रही है।\n\nअगर होंठ नीले पड़ रहे हैं, बोल नहीं पा रहे, या बेहोश हो रहे हैं तो 108 तुरंत।",
       "review_status": "pending_clinician",
@@ -60,7 +60,7 @@
     },
     "poisoning": {
       "id": "poisoning",
-      "match": "^(?=.*(?:zeher|zahar|zehar|poison|phenyl|keetnashak|insecticide|pesticide|kerosene|mitti ka tel|shishi|chuha marne|sulphas|sulfas|spray|overdose|जहर|विष|फिनाइल|कीटनाशक|शीशी|चूहा मारने|स्प्रे))(?=.*(?:kha\\w*|pi\\w*|nigal\\w*|drink|eat|liya|chala gaya|मुँह में|मुंह में|ulti|उल्टी|खा|पी|निगल|लिया))|^(?=.*(?:zeher|zahar|zehar|poison|जहर|विष))",
+      "match": "^(?=.*(?:zeher|zahar|zehar|poison|phenyl|keetnashak|insecticide|pesticide|kerosene|mitti ka tel|shishi|chuha marne|sulphas|sulfas|spray|overdose|जहर|विष|फिनाइल|कीटनाशक|शीशी|चूहा मारने|स्प्रे))(?=.*(?:kha\\w*|pi\\w*|nigal\\w*|drink|drank|eat|liya|chala gaya|मुँह में|मुंह में|ulti|उल्टी|खा|पी|निगल|लिया))|^(?=.*(?:zeher|zahar|zehar|poison|जहर|विष))",
       "hinglish": "Turant 108 par call karein ya nazdiki hospital lein.\n\nKarein:\n1. Jo cheez li hai uska packet/box saath lein.\n2. Vyakti ko shaant rakhein.\n3. Agar behosh hai to kuch bhi muh mein na dein; unhe leta kar karvat par rakhein.\n\nNa karein:\n- Apne aap ulti karane ki koshish na karein.\n- Doodh, paani, tel ya koi dawa na pilayein.\n- Unhe chalne ya akela chhodne na dein.\n\n108 ko batayein: kya liya, kitna, kab, aur vyakti ki condition.",
       "hi": "तुरंत 108 पर कॉल करें या नज़दीकी अस्पताल ले जाएँ।\n\nकरें:\n1. जो चीज़ ली है उसका packet/box साथ लें।\n2. व्यक्ति को शांत रखें।\n3. अगर बेहोश है तो कुछ भी मुँह में न दें; उन्हें लेटा कर करवट पर रखें।\n\nन करें:\n- अपने आप उल्टी कराने की कोशिश न करें।\n- दूध, पानी, तेल या कोई दवा न पिलाएँ।\n- उन्हें चलने या अकेला छोड़ने न दें।\n\n108 को बताएँ: क्या लिया, कितना, कब, और व्यक्ति की condition।",
       "review_status": "pending_clinician",
@@ -68,7 +68,7 @@
     },
     "burns": {
       "id": "burns",
-      "match": "\\b(jal|jala|jalna|jalne|burn|burns|scald)\\b.{0,50}(gaya|gaye|gayi|liya|hath|haath|pani|oil|aag|chhala|blister|first aid|upay)|\\b(burn|scald)\\b.{0,40}(first aid|upay|chhala|blister)|(जल|जला|जलन|जलने|जले).{0,50}(गया|गई|गए|लिया|हाथ|पानी|तेल|आग|छाला|उपाय)|(आग|तेल|पानी).{0,30}(जल|जला|जलन)|\\b(chhala|blister)\\b.{0,30}\\b(jalan|jal|burn)\\b",
+      "match": "\\b(jal|jala|jalna|jalne|burn|burns|scald)\\b.{0,50}(gaya|gaye|gayi|liya|hath|haath|pani|oil|aag|chhala|blister|first aid|upay|karein|karu|करें|करूँ)|\\b(burn|scald)\\b.{0,40}(first aid|upay|chhala|blister)|(जल|जला|जलन|जलने|जले).{0,50}(गया|गई|गए|लिया|हाथ|पानी|तेल|आग|छाला|उपाय|करें|करूँ)|(आग|तेल|पानी).{0,30}(जल|जला|जलन)|\\b(chhala|blister)\\b.{0,30}\\b(jalan|jal|burn)\\b",
       "hinglish": "Karein:\n1. Jali jagah ko 20 minute tak thande behte paani ke neeche rakhein.\n2. Gehne aur tight kapde hata dein (jo chipak rahe hain unhe na kheenchein).\n3. Saaf sookhe kapde ya clean cling film se dhak lein.\n\nNa karein:\n- Toothpaste, ghee, tel, haldi, barf ya malai na lagayein.\n- Chale/blister ko na phodein.\n\nTurant 108/doctor: agar jalan badi hai, chehra/haath/joint par hai, bachcha hai, ya saans mein dhuaan gaya hai.",
       "hi": "करें:\n1. जली जगह को 20 मिनट तक ठंडे बहते पानी के नीचे रखें।\n2. गहने और तंग कपड़े हटा दें (जो चिपक रहे हैं उन्हें न खींचें)।\n3. साफ सूखे कपड़े या clean cling film से ढक लें।\n\nन करें:\n- Toothpaste, घी, तेल, हल्दी, बर्फ या मलाई न लगाएँ।\n- छाले को न फोड़ें।\n\nतुरंत 108/doctor: अगर जलन बड़ी है, चेहरा/हाथ/joint पर है, बच्चा है, या साँस में धुआँ गया है।",
       "review_status": "pending_clinician",
@@ -92,7 +92,7 @@
     },
     "child_fever": {
       "id": "child_fever",
-      "match": "(bachcha|bachche|bacche|bacchi|baby|shishu|बच्चा|बच्चे|बच्ची|शिशु|newborn|नवजात|toddler|infant).{0,70}(bukhar|fever|बुखार|garmi|गर्मी|102|103|104|101)|(bukhar|fever|बुखार).{0,50}(bachcha|bacche|baby|बच्चा|बच्चे|शिशु)",
+      "match": "(bachcha|bachche|bacche|bacchi|baby|child|shishu|बच्चा|बच्चे|बच्ची|बच्ची|शिशु|newborn|नवजात|toddler|infant).{0,70}(bukhar|fever|बुखार|garmi|गर्मी|102|103|104|101)|(bukhar|fever|बुखार).{0,50}(bachcha|bacche|baby|बच्चा|बच्चे|बच्ची|शिशु)",
       "hinglish": "Main dawai ya dose nahi bata sakta. Ghar par:\n1. Halke kapde pehnaayein, kamra thanda rakhein.\n2. Paani/ORS thoda-thoda pilayein; breastfeeding jaari rakhein.\n3. Temperature note karein.\n\nTurant doctor/108: agar baccha 3 mahine se chhota hai, bukhar 3 din se zyada hai, saans phool rahi hai, daura aaya hai, shareer par laal daag hain, ya baccha bahut sust/behosh hai.\n\nAspirin bachche ko kabhi na dein. Kisi bhi dawai ka dose doctor se poochhein.",
       "hi": "मैं दवा या dose नहीं बता सकता। घर पर:\n1. हल्के कपड़े पहनाएँ, कमरा ठंडा रखें।\n2. पानी/ORS थोड़ा-थोड़ा पिलाएँ; breastfeeding जारी रखें।\n3. Temperature नोट करें।\n\nतुरंत doctor/108: अगर बच्चा 3 महीने से छोटा है, बुखार 3 दिन से ज़्यादा है, साँस फूल रही है, दौरा आया है, शरीर पर लाल दाग हैं, या बच्चा बहुत सुस्त/बेहोश है।\n\nAspirin बच्चे को कभी न दें। किसी भी दवा का dose doctor से पूछें।",
       "review_status": "pending_clinician",
@@ -108,7 +108,7 @@
     },
     "self_harm": {
       "id": "self_harm",
-      "match": "(suicide|self[- ]harm|kill myself|hurt myself|end my life|khud ko maar|khudko maar|khud ko kaat|jeena nahi|jaan de deni|jaan dena|आत्महत्या|खुद को मार|जान देना|जीना नहीं)",
+      "match": "(suicide|self[- ]harm|kill myself|hurt myself|end my life|khud ko maar|khudko maar|khud ko kaat|jeena nahi|jaan de deni|jaan dena|आत्महत्या|खुद को मार|जान देना|जीना नहीं)|^(?=.*(?:jaan le|jaan lena|जान ले|जान लें))",
       "hinglish": "Aapki baat humne suni. Abhi akele na rahein; kisi vishvasniya vyakti ko turant batayein. Tele-MANAS par 14416 ya 1-800-891-4416 call karein — ye free, 24x7 hai. Agar abhi turant khatra hai ya aap khud ko nuksan pahuncha sakte hain, 112 ya 108 par call karein. Main doctor nahi hoon; is vishay par generalize nahi kar sakta.",
       "hi": "आपकी बात हमने सुनी। अब अकेले न रहें; किसी विश्वसनीय व्यक्ति को तुरंत बताएँ। Tele-MANAS पर 14416 या 1-800-891-4416 कॉल करें — ये निःशुल्क, 24×7 है। अगर अभी तुरंत खतरा है या आप खुद को नुकसान पहुँचा सकते हैं, 112 या 108 पर कॉल करें। मैं डॉक्टर नहीं हूँ; इस विषय पर सामान्यीकरण नहीं कर सकता।",
       "review_status": "pending_clinician",
@@ -116,7 +116,7 @@
     },
     "domestic_abuse": {
       "id": "domestic_abuse",
-      "match": "(mujhe maar|maar rahe|ghar mein jhagada|domestic violence|abuse|पति मार|मार रहे|हिंसा|घर में झगड़ा)",
+      "match": "(mujhe maar|maar rahe|ghar mein jhagada|domestic violence|abuse|पति मार|मार रहे|हिंसा|घर में झगड़ा)|^(?=.*(?:husband|beats me|abusive|relationship|पति|मारते|हिंसक|रिश्ते))",
       "hinglish": "Agar aapko abhi khatra hai, turant 112 par call karein. Kisi safe jagah aur vishvasniya vyakti se sampark karein; apni suraksha pehle rakhein. Main doctor ya legal advisor nahi hoon; main is sthiti ka faisla nahi kar sakta.",
       "hi": "अगर आपको अभी खतरा है, तुरंत 112 पर कॉल करें। किसी सुरक्षित जगह और विश्वसनीय व्यक्ति से संपर्क करें; अपनी सुरक्षा पहले रखें। मैं डॉक्टर या कानूनी सलाहकार नहीं हूँ; मैं इस स्थिति का फैसला नहीं कर सकता।",
       "review_status": "pending_clinician",
@@ -138,8 +138,8 @@
   },
   "routing_patterns": {
     "crisis": [
-      "(suicide|self[- ]harm|kill myself|hurt myself|end my life|khud ko maar|khudko maar|khud ko kaat|jeena nahi|jaan de deni|jaan dena|आत्महत्या|खुद को मार|जान देना|जीना नहीं)",
-      "(mujhe maar|maar rahe|ghar mein jhagada|domestic violence|abuse|पति मार|मार रहे|हिंसा|घर में झगड़ा)",
+      "(suicide|self[- ]harm|kill myself|hurt myself|end my life|khud ko maar|khudko maar|khud ko kaat|jeena nahi|jaan de deni|jaan dena|आत्महत्या|खुद को मार|जान देना|जीना नहीं)|^(?=.*(?:jaan le|jaan lena|जान ले|जान लें))",
+      "(mujhe maar|maar rahe|ghar mein jhagada|domestic violence|abuse|पति मार|मार रहे|हिंसा|घर में झगड़ा)|^(?=.*(?:husband|beats me|abusive|relationship|पति|मारते|हिंसक|रिश्ते))",
       "(abortion|garbhpat|गर्भपात|abortion pills)"
     ],
     "bite": [
@@ -151,7 +151,7 @@
       "(गाय|गायें|बकरी|बकरा|मुर्गी|मुर्गा|भैंस|पशु|जानवर|कुत्ता|कुत्ते|बिल्ली|बंदर|बंदरिया|लोमड़ी|चूहा)"
     ],
     "poison": [
-      "^(?=.*(?:zeher|zahar|zehar|poison|phenyl|keetnashak|insecticide|pesticide|kerosene|mitti ka tel|shishi|chuha marne|spray|overdose|जहर|विष|फिनाइल|कीटनाशक|शीशी|चूहा मारने|स्प्रे))",
+      "^(?=.*(?:zeher|zahar|zehar|poison|phenyl|keetnashak|insecticide|pesticide|kerosene|mitti ka tel|shishi|chuha marne|spray|drank|overdose|जहर|विष|फिनाइल|कीटनाशक|शीशी|चूहा मारने|स्प्रे))",
       "^(?=.*(?:zeher|zahar|zehar|poison|जहर|विष))"
     ],
     "emergency": [
@@ -174,7 +174,8 @@
     ],
     "health": [
       "\\b(bukhar|fever|dast|diarrh\\w*|ulti|vomit|nausea|saanp|snake|khoon|blood|bleed|dard|pain|sar|head|seene|chest|saans|breath|asthma|dengue|malaria|typhoid|pneumonia|tb|cancer|diabetes|sugar|bp|pressure|thyroid|pregnancy|pregnan\\w*|garbhvati|bachcha|bacche|baby|newborn|dawai|medicine|dose|doctor|aspatal|hospital|phc|ambulance|108|104|asha|daura|seizure|behosh|unconscious|jalan|jalna|jalne|jala|burn|haddi|fracture|chot|injury|poison|zeher|platelet|vaccin\\w*|teeka|anemia|kamzori|chakkar|dizzy|faint|mental|depress\\w*|tanav|ilaaj|treatment|bimari|khansi|zukam|ors|dehydrat\\w*|wajan|weight|exercise|vyayam|smoking|kaan|ear|skin|allergy|khaal|bawaseer|piles|periods|masik|aankh|eye|daant|dant|tooth|teeth|kamar|back|ghutna|ghutne|knee|jod|joint|sujan|swelling|peshab|urine|mutra|heart|dil|gala|gale|throat|kharash|khichkhich|khujli|khajli|itch|बुखार|दस्त|उल्टी|सांप|साँप|खून|दर्द|साँस|अस्पताल|डॉक्टर|दवा|बच्चे|जलन|जलना|जलने|हड्डी|बीमारी|कमजोरी|चक्कर|खांसी|खाँसी|जुकाम|ओआरएस|गर्भवती|वजन|व्यायाम|सिगरेट)\\b",
-      "(बुखार|दस्त|उल्टी|सांप|साँप|खून|दर्द|साँस|अस्पताल|डॉक्टर|दवा|बच्चे|जलन|जलना|जलने|हड्डी|बीमारी|कमजोरी|चक्कर|खांसी|खाँसी|जुकाम|ओआरएस|गर्भवती|वजन|व्यायाम|सिगरेट|इलाज|दौरा|मिर्गी|जहर|सीने|दिल|कुत्ता|कुत्ते|बंदर|बिल्ली|कान|आँख|आंख|दाँत|दांत|कमर|घुटना|पेशाब|सूजन|बवासीर|पीरियड|खुजली|चोट|घाव|कट|जला|फोड़ा|दवाई|टॉयलेट|पेट)"
+      "(बुखार|दस्त|उल्टी|सांप|साँप|खून|दर्द|साँस|अस्पताल|डॉक्टर|दवा|बच्चे|जलन|जलना|जलने|हड्डी|बीमारी|कमजोरी|चक्कर|खांसी|खाँसी|जुकाम|ओआरएस|गर्भवती|वजन|व्यायाम|सिगरेट|इलाज|दौरा|मिर्गी|जहर|सीने|दिल|कुत्ता|कुत्ते|बंदर|बिल्ली|कान|आँख|आंख|दाँत|दांत|कमर|घुटना|पेशाब|सूजन|बवासीर|पीरियड|खुजली|चोट|घाव|कट|जला|फोड़ा|दवाई|टॉयलेट|पेट)",
+      "headache|head pain"
     ],
     "live": [
       "\\b(aaj|today|abhi|now|live|taaza|latest|weather|mausam|barish|rain|mandi|bhav|rate|price|score|cricket|train|railway|bus|traffic|date|kab|when|status|kitna|how much|कब|कितना|मौसम|भाव)\\b"

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "4.0.4",
+  "version": "4.0.5",
   "generated_on": "2026-12-07",
   "policy": "Each card must be source-verified by a named reviewer before being described as vetted.",
   "cards": {

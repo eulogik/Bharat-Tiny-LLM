@@ -142,7 +142,7 @@ class TestHotfixArtifacts(unittest.TestCase):
         cards = [json.loads(line) for line in (ROOT / "data/v4/cards/cards.jsonl").read_text().splitlines() if line.strip()]
         manifest = json.loads((ROOT / "data/v4/cards/content_manifest.json").read_text())
         self.assertEqual(manifest["schema_version"], 1)
-        self.assertEqual(manifest["version"], "4.0.4")
+        self.assertEqual(manifest["version"], "4.0.5")
         self.assertEqual(set(manifest["cards"]), {card["id"] for card in cards})
         pm_kisan = manifest["cards"]["scheme-pm-kisan"]
         self.assertEqual(pm_kisan["review_status"], "source_verified")
