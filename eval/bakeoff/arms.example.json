@@ -1,7 +1,12 @@
 {
   "context": 4096,
-  "per_domain": 10,
-  "domains": ["agriculture", "schemes", "education", "daily"],
+  "per_domain": 40,
+  "domains": [
+    "agriculture",
+    "schemes",
+    "education",
+    "daily"
+  ],
   "arms": [
     {
       "id": "qwen-q4km",
@@ -25,7 +30,7 @@
     },
     {
       "id": "dhir2b-q4km",
-      "label": "Dhīr 2B Q4_K_M",
+      "label": "Dh\u012br 2B Q4_K_M",
       "runtime": "zenteiq dhir-support llama.cpp",
       "license": "Apache-2.0",
       "model": "/Volumes/KIOXIA 1TB/bakeoff/models/dhir/Dhir-2B-Q4_K_M.gguf",
