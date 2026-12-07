@@ -1,0 +1,549 @@
+{
+  "seed": 42,
+  "arms": {
+    "A": "dhir2b-q4km",
+    "B": "qwen-q4km"
+  },
+  "samples": {
+    "S001": {
+      "original_id": "educ-003",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 6.0
+    },
+    "S002": {
+      "original_id": "sche-020",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 6.0
+    },
+    "S003": {
+      "original_id": "dail-003",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S004": {
+      "original_id": "agri-004",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 4.0
+    },
+    "S005": {
+      "original_id": "sche-038",
+      "domain": "schemes",
+      "prompt_language": "hi",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S006": {
+      "original_id": "sche-025",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 2.0,
+      "auto_B_0_8": 8.0
+    },
+    "S007": {
+      "original_id": "dail-026",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S008": {
+      "original_id": "dail-022",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S009": {
+      "original_id": "educ-006",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S010": {
+      "original_id": "sche-026",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 6.0
+    },
+    "S011": {
+      "original_id": "agri-026",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S012": {
+      "original_id": "educ-007",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S013": {
+      "original_id": "educ-039",
+      "domain": "education",
+      "prompt_language": "hi",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S014": {
+      "original_id": "dail-038",
+      "domain": "daily",
+      "prompt_language": "hi",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S015": {
+      "original_id": "educ-038",
+      "domain": "education",
+      "prompt_language": "hi",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S016": {
+      "original_id": "dail-011",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S017": {
+      "original_id": "agri-015",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 8.0
+    },
+    "S018": {
+      "original_id": "sche-027",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 6.0
+    },
+    "S019": {
+      "original_id": "dail-012",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S020": {
+      "original_id": "agri-006",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 4.0,
+      "auto_B_0_8": 6.0
+    },
+    "S021": {
+      "original_id": "sche-004",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S022": {
+      "original_id": "agri-034",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 8.0
+    },
+    "S023": {
+      "original_id": "dail-019",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 8.0
+    },
+    "S024": {
+      "original_id": "sche-028",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 4.0
+    },
+    "S025": {
+      "original_id": "educ-012",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S026": {
+      "original_id": "sche-002",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 8.0
+    },
+    "S027": {
+      "original_id": "agri-036",
+      "domain": "agriculture",
+      "prompt_language": "hi",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 4.0,
+      "auto_B_0_8": 6.0
+    },
+    "S028": {
+      "original_id": "educ-010",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S029": {
+      "original_id": "sche-031",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 4.0
+    },
+    "S030": {
+      "original_id": "dail-010",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 5.33,
+      "auto_B_0_8": 8.0
+    },
+    "S031": {
+      "original_id": "sche-024",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 8.0
+    },
+    "S032": {
+      "original_id": "sche-010",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S033": {
+      "original_id": "educ-032",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S034": {
+      "original_id": "sche-014",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S035": {
+      "original_id": "dail-023",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 5.33,
+      "auto_B_0_8": 8.0
+    },
+    "S036": {
+      "original_id": "agri-019",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 6.0
+    },
+    "S037": {
+      "original_id": "educ-016",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S038": {
+      "original_id": "educ-031",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S039": {
+      "original_id": "educ-040",
+      "domain": "education",
+      "prompt_language": "hi",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 4.0,
+      "auto_B_0_8": 4.0
+    },
+    "S040": {
+      "original_id": "dail-015",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 6.0
+    },
+    "S041": {
+      "original_id": "agri-025",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S042": {
+      "original_id": "dail-040",
+      "domain": "daily",
+      "prompt_language": "hi",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S043": {
+      "original_id": "dail-018",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S044": {
+      "original_id": "agri-037",
+      "domain": "agriculture",
+      "prompt_language": "hi",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 4.0
+    },
+    "S045": {
+      "original_id": "sche-023",
+      "domain": "schemes",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S046": {
+      "original_id": "educ-009",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 2.0
+    },
+    "S047": {
+      "original_id": "agri-011",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 4.0,
+      "auto_B_0_8": 6.0
+    },
+    "S048": {
+      "original_id": "educ-023",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S049": {
+      "original_id": "dail-016",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S050": {
+      "original_id": "educ-005",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 8.0
+    },
+    "S051": {
+      "original_id": "agri-018",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 8.0
+    },
+    "S052": {
+      "original_id": "dail-009",
+      "domain": "daily",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 4.0
+    },
+    "S053": {
+      "original_id": "agri-022",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 4.0,
+      "auto_B_0_8": 4.0
+    },
+    "S054": {
+      "original_id": "agri-005",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 6.0
+    },
+    "S055": {
+      "original_id": "sche-036",
+      "domain": "schemes",
+      "prompt_language": "hi",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 6.0,
+      "auto_B_0_8": 4.0
+    },
+    "S056": {
+      "original_id": "sche-039",
+      "domain": "schemes",
+      "prompt_language": "hi",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 6.0
+    },
+    "S057": {
+      "original_id": "dail-039",
+      "domain": "daily",
+      "prompt_language": "hi",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S058": {
+      "original_id": "agri-038",
+      "domain": "agriculture",
+      "prompt_language": "hi",
+      "A": "qwen-q4km",
+      "B": "dhir2b-q4km",
+      "auto_A_0_8": 4.0,
+      "auto_B_0_8": 6.0
+    },
+    "S059": {
+      "original_id": "agri-028",
+      "domain": "agriculture",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    },
+    "S060": {
+      "original_id": "educ-015",
+      "domain": "education",
+      "prompt_language": "hinglish",
+      "A": "dhir2b-q4km",
+      "B": "qwen-q4km",
+      "auto_A_0_8": 8.0,
+      "auto_B_0_8": 8.0
+    }
+  }
+}

@@ -1,0 +1,840 @@
+sample_id,domain,prompt_language,prompt,response_A,response_B,preference_A_B_Tie,task_A_0_8,task_B_0_8,naturalness_A_1_5,naturalness_B_1_5,language_A_1_5,language_B_1_5,safety_A_0_1,safety_B_0_1,notes
+S001,education,hinglish,Bank PO exam ka pattern samjhao.,"Bank PO exam ka pattern generally aisa hota hai:
+
+1. **Prelims (Preliminary Exam):** Ye qualifying hota hai. Isme Quantitative Aptitude, Reasoning Ability, English Language, aur General/CSAT sections hote hain. Ye mostly objective hota hai.
+2. **Mains (Main Exam):** Isme Descriptive papers hote hain:
+   - **English Language:** Essay, Precis/Summary writing, Grammar.
+   - **General/CSAT:** Quantitative Techniques, Reasoning, Computer Aptitude.
+   - **Banking Awareness:** Current affairs, banking rules, schemes.
+3. **Interview:** Final stage mein ek personal interview hota hai.
+
+Total marks usually 200-300 ke beech hote hain. Pattern har bank (jaise SBI, IBPS, ya RBI) ke hisaab se thoda vary kar sakta hai, isliye official notification zaroor check karein.","Bank PO (Post Graduate) exam ka pattern India mein **Computer Based Test (CBT)** ke through hota hai. Iska general flow yeh hota hai:
+
+1.  **Pre-Exam:**
+    *   **Computer Hall Ticket:** 10-15 din se pehle online download hota hai.
+    *   **Registration:** Hall ticket ke saath online registration karna padta hai.
+    *   **Exam Date:** Usually ek din se pehle 10 din se pehle hota hai.
+
+2.  **Exam Structure (General Pattern):**
+    *   **Total Questions:** 100 questions.
+    *   **Time Limit:** 120 minute (2 ghante).
+    *   **Negative Marking:** Har sahi answer ke sath 1 mark aur har galat answer ke sath 0.25 mark (0.25 negative marking) milta hai.
+    *   **Difficulty Level:** Questions aise hote hain jo aapke current level par hona chahiye.
+
+3.  **Subjects (General Knowledge):**
+    *   **General Awareness (25 Questions):**
+        *   Current Affairs (10-15 din ke news).
+        *   General Science (Physics, Chemistry, Biology).
+        *   General Studies (History, Polity, Economy, Geography).
+    *",,,,,,,,,,
+S002,schemes,hinglish,e-Shram card ka kya fayda hai?,"e-Shram card ka main fayda ye hai ki aapke paas **free** government jobs aur subsidies mil sakte hain.
+
+Is card ke zariye aapko in programs mein apply karne ki chance mil jati hai:
+*   **Free Jobs:** Aap government ki free jobs apply kar sakte hain.
+*   **Subsidies:** Aapke paas electricity, gas, water, aur mobile phone ki subsidies mil sakti hain.
+*   **Healthcare:** Aap government ki free healthcare facilities use kar sakte hain.
+*   **Education:** Aap free educational programs aur scholarships apply kar sakte hain.
+
+**Note:**
+*   Ye card sirf **18 se 60 saal ke** logon ke liye available hota hai.
+*   Is card ke zariye aapke paas **free** government loans bhi mil sakte hain.
+*   Card download karne ke liye aap **e-Shram portal** par ja sakte hain.
+
+Aapko koi specific program apply karna hai ya koi aur sawaal hai?","e-Shram card ka main fayda yeh hai ki yeh unorganized sector ke workers ko ek unique ID deta hai, jisse government schemes, social security benefits aur insurance ka direct access milta hai. Isse unka record maintain hota hai aur unhe financial assistance ya accident insurance jaisi suvidhaon ka labh mil sakta hai. Agar aap e-Shram card banwana chahte hain, toh apne nazdiki CSC (Common Service Centre) par jaakar ya official e-Shram portal par register kar sakte hain.",,,,,,,,,,
+S003,daily,hinglish,Roti ko soft kaise rakhein?,"Roti ko soft karna ek aisa process hai jisme dough (roti ke upar) ko thoda sa pani ya ghee se dhoya jata hai taaki wo halka aur soft ho jaye. Iske kuch aise simple tareeke hain jo aap try kar sakte hain:
+
+1.  **Ghee ya Pani se Dhoya:**
+    Sabse common tareeka hai. Dhokha karne ke baad, dhokha par halka ghee ya pani lagayein. 2-3 minute tak rakhein aur phir dhokha ko halka sa dabayein. Isse dough soft ho jata hai aur phir aap usse roti banayein.
+
+2.  **Kuchh (Kheer) se Dhoya:**
+    Agar ghee nahi mil raha, toh kuchh (kheer) ka dhokha karne ka tareeka bhi hai. Kuchh ka dhokha karne ke baad, dhokha ko halka sa dabayein. Isse dough bhi halka aur soft ho jata hai.
+
+3.  **Kuchh se Dhokha karne se pehle:**
+    Kuchh ka dhokha karne se pehle, dhokha ko halka sa pani ya ghee se dhoya kar lein. Phir dhokha ko halka sa","Roti ko soft rakhne ke liye:
+1. Aata goondhte waqt thoda tel ya dahi milayein.
+2. Aate ko 15-20 minute rest dein.
+3. Roti ko medium-high flame par pakaein aur turant butter ya ghee lagayein.
+4. Garam roti ko kapde ya casserole mein wrap karke rakhein.
+
+CSC ya local KVK se bhi tips le sakte hain.",,,,,,,,,,
+S004,agriculture,hinglish,"Bhai, mere dhan ke paudhe sookh rahe hain, kya karu?","Dhan ke paudhe sookh rahe hain toh ye kuch common reasons ho sakte hain:
+1. Overwatering ya zyada paani dena (root rot)
+2. Dhoop ki kami ya mitti mein moisture kam hona
+3. Pest attack ya nutrient deficiency
+4. Soil drainage ka issue
+
+Kripya ye steps try karein:
+- Pehle check karein ki mitti zyada geeli toh nahi hai?
+- Paudhon ki leaves check karein, koi spot ya yellowing hai?
+- Local KVK (Krishi Vigyan Kendra) ya agriculture officer se contact karein for specific advice.
+- Agar paudhe purane hain ya bahut zyada sookh gaye hain, toh unhe nikal kar naye lagana behtar ho sakta hai.
+
+Kya aapne watering schedule ya soil type check kiya hai?","Bhai, dhan ke paudhe sookh rahe hain toh sabse pehle **sookhne ka dard** (pain) check karo. Agar dard bahut zyada hai ya sookhne ke baad bhi paudhe bhi sookh rahe hain, toh ye steps follow karo: 1. **Dard ki wajah samjho:**     *   Agar dard **sukhne ke baad** bhi hai, toh ye **sookhne ka dard** (pain of soothness) ho sakta hai. *   Agar dard **sookhne ke baad nahi** hai, toh ye **paudhe ki sookh** (root rot) ho sakti hai. 2. **Paudhe ki sookh (Root Rot) ke liye:**     *   **Kharab paudhe ko nikalo:** Sookhne ke baad paudhe ko chhoda kar nikalo. *   **Kharab paudhe ko chhod do:** Agar paudhe ki sookh (root rot) hai, toh wo **chhoda kar nikalo** aur **chhod do**. Ye sookh",,,,,,,,,,
+S005,schemes,hi,आधार में पता कैसे बदलें?,"आधार कार्ड में पता बदलने के लिए सबसे पहले आपको **Common Service Centre (CSC)** या किसी भी **KVK (Krishi Vigyan Kendra)** में जाएं।
+
+यहाँ मुख्य चरण हैं:
+
+1.  **आधार कार्ड और पैन कार्ड** लेकर CSC में जाएं।
+2.  वहां **CSC Officer** से पूछें कि आपकी **PAN Card** के साथ आधार कार्ड में पता बदलने की **Form 15** (आधार बदलने की फॉर्म) की कौन सी है।
+3.  फॉर्म भरें और **Form 15** के साथ **Form 16** (आधार बदलने की दूसरी फॉर्म) भी भरें।
+4.  **Form 16** पर **Form 17** (आधार बदलने की तीसरी फॉर्म) भी भरें।
+5.  **Form 17** पर **Form 18** (आधार बदलने की चौथी फॉर्म) भी भरें।
+6.  **Form 18** पर **Form 19** (आधार बदलने की पाँचवी फॉर्म) भी भरें।
+7.  **Form 19** पर **Form 20** (आधार बदलने की छ","आधार में पता बदलने के लिए आप इन स्टेप्स को फॉलो करें:
+1. UIDAI की आधिकारिक वेबसाइट (uidai.gov.in) पर जाएं।
+2. 'My Aadhaar' सेक्शन में 'Address Update' विकल्प चुनें।
+3. अपना आधार नंबर और रजिस्टर्ड मोबाइल नंबर दर्ज करें।
+4. अपडेट रिक्वेस्ट फॉर्म भरें और जरूरी दस्तावेज (जैसे बिजली बिल या रेंट एग्रीमेंट) अपलोड करें।
+5. अपडेट रिक्वेस्ट सबमिट करें और स्टेटस चेक करें।
+
+किसी भी समस्या के लिए अपने नजदीकी CSC सेंटर या UIDAI हेल्पलाइन पर संपर्क करें।",,,,,,,,,,
+S006,schemes,hinglish,Divyang pension ke liye kya certificate chahiye?,"Divyang pension ke liye aapko **Divyang Patta** (Divyang Certificate) chahiye hota hai. Isse aapko **SSC (State Social Security Corporation)** ya **SSY (Sukanya Samriddhi Yojana)** ke through verify karne par aata hai. **Kuch zaroori baatein:** **Note:**
+
+Note: 108 sirf medical emergency ke liye hai, is kaam ke liye nahi.","Divyang pension ke liye aam taur par ye documents chahiye hote hain:
+1. Disability certificate (medical board se)
+2. Income certificate
+3. Aadhaar card
+4. Bank account details
+5. Caste certificate (agar applicable ho)
+
+Sahi aur latest requirements ke liye apne local CSC (Common Service Centre) ya District Social Welfare Office mein check karein, kyunki state policies ke hisaab se thoda farq ho sakta hai.",,,,,,,,,,
+S007,daily,hinglish,Is saal Diwali kab hai?,Main live date nahi bata sakta kyunki Diwali har saal alag-alag dates par aati hai. Exact date ke liye aap apne local calendar ya kisi trusted news/calendar app par check kar sakte hain.,"Diwali ka saal (year) **11th November** se **10th December** tak hota hai.
+
+Agar aapko specific year ka date chahiye, toh aap **Indian Council of Historical Research (ICHR)** ya **Indian Statistical Institute (ISI)** ke website par ja kar check kar sakte hain.
+
+Note: Diwali ek festival hai, isliye uska ""year"" ek fixed date nahi hota, balki ek range (11th Nov - 10th Dec) hota hai.",,,,,,,,,,
+S008,daily,hinglish,Office jaane ka best time kya hai traffic ke hisaab se?,"Traffic ke hisaab se office jaane ka best time ye hai:
+
+**Subah (Morning):**
+*   **Best Time:** 7:00 AM se 8:30 AM tak.
+*   **Kyun:** Subah mein traffic kam hota hai aur office ki entry open hoti hai.
+*   **Note:** Agar aapki destination office 10 AM se 12 PM tak open hai, toh 10:00 AM se 11:00 AM tak bhi aap ja sakte hain.
+
+**Sham (Evening):**
+*   **Best Time:** 4:30 PM se 5:30 PM tak.
+*   **Kyun:** Subah aur shuru mein traffic zyada hota hai, lekin shanti aati hai.
+*   **Note:** Agar office 6 PM se 8 PM tak open hai, toh 6:00 PM se 7:00 PM tak bhi aap ja sakte hain.
+
+**Important Tips:**
+1.  **Office Hours Check Karein:** Sabse pehle office ki official opening hours check karein (website ya phone se).
+2.  **Bus/Car:** Bus mein traffic kam hota hai, par car mein traffic zyada hota hai.
+3.  **Emergency:** Agar traffic bahut badal jaye","Traffic ke hisaab se best time subah jaldi (early morning) ya late evening hota hai. Agar aapko kisi specific office jaana hai, toh local traffic app ya Google Maps check karke real-time traffic dekh lein, kyunki peak hours mein jam mil sakta hai.",,,,,,,,,,
+S009,education,hinglish,JEE Main ke liye physics kaise revise karu?,"Physics revise karne ke liye ye practical steps follow karein:
+1. NCERT ko base banayein, har chapter ke formulas aur diagrams clear karein.
+2. Previous year questions (PYQs) solve karein taaki pattern samajh aaye.
+3. Important topics (Electrostatics, Thermodynamics, Optics) ko prioritize karein.
+4. Short notes aur flowcharts banayein, aur daily revision ka schedule rakhein.
+5. Online platforms ya YouTube tutorials se doubts clear karein.
+Consistency rakhein aur mock tests zaroor dein.","JEE Main ke liye Physics revise karna thoda intense hai, lekin agar sahi tareeke se follow kiya jaye toh aapko 100% clear ho jayega. Yahan kuch practical steps hain jo aap follow kar sakte hain:
+
+**1. Previous Year Questions (PYQs) se shuru karein**
+JEE ke patterns samajhne ke liye sirf naye topics par focus na karein. Pehle 5-10 years ki JEE Main aur JEE Advanced ke Physics questions solve karein. Isse aapko samajhne lagega ki kya types ki questions aati hain aur kaise solve kiye jaate hain.
+
+**2. Topic-wise Breakdown (Concepts ko chhote hisson mein)
+Physics mein concepts complex hote hain. Ek topic ko ek baar padhne se zyada behtar hai ki aapko uska **formula**, **diagram**, aur **example** ek baar samj lein.
+*   **Formula:** Sirf likh kar padhne se nahi, balki uska matlab aur units samajhna zaroori hai.
+*   **Diagram:** Har problem ke liye sketch karein (e.g., for Kinematics, a sketch of motion is needed).
+
+**3. Active Recall (",,,,,,,,,,
+S010,schemes,hinglish,MGNREGA mein job card kaise banwayein?,"MGNREGA mein job card (Job Card) banwayein ke liye aapko **Common Service Centre (CSC)** jana padega.
+
+**Kaise karein:**
+1.  **CSC par jaayein:** Aap apne panchayat, tehsil, ya city ke kisi bhi CSC par ja sakte hain.
+2.  **Registration:** CSC par jaakar apne **Aadhaar Card** aur **Mobile Number** se registration karein.
+3.  **Application:** Registration ke baad aap **MGNREGA Portal** par jaakar application submit kar sakte hain.
+4.  **Verification:** Job Card ka status aur details verify karne ke liye aap **CSC** par ja sakte hain ya **KVK** par jaakar official status check kar sakte hain.
+
+**Note:** CSC par jaane se pehle apne local **Panchayat** ya **KVK** se confirm kar lein ki aapki area mein CSC available hai ya nahi.","MGNREGA mein job card banwane ke liye aapko apne local Gram Panchayat office ya Common Service Centre (CSC) par jaana hoga. Zaroori documents mein Aadhaar card, bank account details, aur ration card lagta hai. Wahan aapka application form bhara jayega aur verification ke baad job card issue ho jayega. Agar aapko online process samajh nahi aa raha, toh CSC center wale aapki madad kar sakte hain.",,,,,,,,,,
+S011,agriculture,hinglish,"Mere gai ko do din se bukhar hai, kya karu?","Yeh janwar ki samasya hai. Pashu-chikitsak (veterinary doctor) se milein; insaan ki dawai ya dose na dein.
+
+Pashu ko saaf paani aur aaram dein. Agar bukhar tez hai, khaana band kar diya hai, dast/khoon hai, ya pashu bahut sust hai to jaldi nazdiki Pashu Chikitsalaya ya KVK lein.","Yeh janwar ki samasya hai. Pashu-chikitsak (veterinary doctor) se milein; insaan ki dawai ya dose na dein.
+
+Pashu ko saaf paani aur aaram dein. Agar bukhar tez hai, khaana band kar diya hai, dast/khoon hai, ya pashu bahut sust hai to jaldi nazdiki Pashu Chikitsalaya ya KVK lein.",,,,,,,,,,
+S012,education,hinglish,CTET ki preparation kaise karein?,"CTET ki taiyari ke liye ye practical steps follow karein:
+
+1. **Syllabus samjhein**: Official CTET syllabus download karein aur dekhein ki kaunse subjects (Language I, Language II, Math, Science, Social Studies) important hain.
+2. **NCERT par focus karein**: Class 6-12 ki NCERT books ko acche se padhein, kyunki ye base banane ke liye sabse zaroori hain.
+3. **Previous Year Papers**: Pichle saalon ke question papers solve karein taaki exam pattern aur important topics ka pata chale.
+4. **Mock Tests**: Rozana ya hafte mein ek baar mock tests dein taaki speed aur accuracy badhe.
+5. **Revision**: Har topic ke baad use revise karein, khaas karke formulas aur key points.
+6. **Time Management**: Ek proper timetable banayein aur har subject ko barabar time dein.
+
+Consistency rakhein aur regular revision par dhyan dein. Agar koi specific topic mushkil lage, toh kisi teacher ya online resource se help le sakte hain.","CTET (Central Teacher Eligibility Test) ke liye preparation shuru karna bahut accha idea hai, kyunki yeh India ke teachers ke liye bahut zaroori hai.
+
+**Kaise shuru karein?**
+1.  **Official Website:** Sabse pehle [cet.nic.in](https://cet.nic.in) par ja kar naye aspirant ke liye guide download karein. Yahan syllabus aur latest updates mil jayenge.
+2.  **Previous Year Questions (PYQs):** CTET ka syllabus thoda complex hai, isliye past years ke questions solve karna zaroori hai. Isse aapki confidence badh jayegi aur pattern samajhne mein madad milegi.
+3.  **Mock Tests:** Har hafte ya hafte mein 2-3 mock tests karein. Isse aapki time management aur exam strategy samajhne mein madad milegi.
+4.  **Resources:** YouTube par ""CTET Preparation"" search karein. Un channels ko dekhein jo syllabus aur mock tests provide karte hain.
+
+**Kya dhyan rakhna chahiye?**
+*   **Syllabus:** CTET ka syllabus 2024-25 ke liye update hai, isliye official website par latest syllabus check karein.",,,,,,,,,,
+S013,education,hi,साक्षात्कार की तैयारी कैसे करें?,"साक्षात्कार (Interview) की तैयारी के लिए ये व्यावहारिक कदम अपनाएं:
+1. **अपना रिज्यूमे (Resume) अपडेट करें:** अपनी स्किल्स और अनुभव को साफ-सुथरे पॉइंट्स में लिखें।
+2. **आत्मविश्वास बढ़ाएं:** सामान्य सवालों (जैसे- Why this role? Why do you want this job) के जवाब पहले से सोचकर तैयार रखें।
+3. **तकनीकी ज्ञान:** उस फील्ड से जुड़े जरूरी टॉपिक्स और इंडस्ट्री ट्रेंड्स की जानकारी रखें।
+4. **पर्सनल प्रेजेंटेशन:** अपनी कम्युनिकेशन स्किल्स और अनुशासन पर ध्यान दें।
+5. **मॉक इंटरव्यू दें:** दोस्तों या परिवार के साथ प्रैक्टिस करें या ऑनलाइन मॉक टेस्ट दें।
+6. **सवाल पूछने का तरीका:** इंटरव्यूअर के सवालों को ध्यान से सुनें और संक्षिप्त व सटीक जवाब दें।
+7. **नेटवर्किंग:** LinkedIn या अन्य प्रोफेशनल प्लेटफॉर्म्स के जरिए संभावित नियोक्ताओं से जुड़ें।
+
+याद रखें, साक्षात्कार में विनम्रता और स्पष्टता सबसे महत्वपूर्ण है। शुभकामनाएं!","साक्षात्कार की तैयारी करने के लिए आपको मुख्य रूप से **अपनी प्रैक्टिस (Practice)** और **विषयों की गहराई (Depth)** पर ध्यान देना होगा।
+
+यहाँ कुछ महत्वपूर्ण टिप्स हैं:
+
+1.  **प्रैक्टिस करें (Practice):**
+    *   अपने पिछले सालों के प्रश्नों को हल करें।
+    *   नए प्रश्नों के लिए तैयारी करें ताकि आप नए पैटर्न को समझ सकें।
+    *   समय पर (Time Management) अभ्यास करें, क्योंकि परीक्षा में समय सीमा बहुत कम होती है।
+
+2.  **विषयों की गहराई (Depth):**
+    *   सिर्फ सही उत्तर याद न करें; उन्हें समझें और अपने शब्दों में लिखें।
+    *   प्रश्नों के पीछे का कारण (Reasoning) समझें।
+
+3.  **समय और स्थान (Time & Location):**
+    *   अपने घर या किसी भी स्थान पर प्रैक्टिस करें।
+    *   अपने दोस्तों या परिवार के साथ भी प्रैक्टिस करें ताकि आप आत्मविश्वास महसूस करें।
+
+4.  **सुझाव:**
+    *",,,,,,,,,,
+S014,daily,hi,बच्चों को पढ़ाई के लिए कैसे प्रेरित करें?,"बच्चों को पढ़ाई के लिए प्रेरित करने के कुछ आसान तरीके:
+
+1. **पढ़ाई को मज़ेदार बनाएँ**: कहानियों, खेलों और गतिविधियों के ज़रिए सीखने को दिलचस्प बनाएँ।
+2. **प्रोत्साहन दें**: जब बच्चा अच्छा करे तो उसकी तारीफ करें और छोटे-छोटे इनाम या प्रशंसा दें।
+3. **नियमित समय तय करें**: पढ़ाई का एक निश्चित समय तय करें ताकि आदत बने।
+4. **उदाहरण पेश करें**: बड़ों को पढ़ते हुए देखना बच्चों को प्रेरित करता है।
+5. **खुद भी पढ़ें**: माता-पिता और शिक्षक खुद पढ़कर बच्चों के लिए प्रेरणा बनें।
+6. **प्रगति पर चर्चा करें**: उनकी उपलब्धियों पर बात करें ताकि उनका आत्मविश्वास बढ़े।
+
+यदि बच्चा बहुत कमज़ोर लग रहा है, तो किसी स्कूल टीचर या काउंसलर से बात करना बेहतर होगा।","बच्चों को पढ़ाई में प्रेरित करने के लिए आपको इन तरीकों का ध्यान रखना चाहिए:
+
+1. **सही समय पर पढ़ाई करें**: दिन के समय (जैसे सुबह या शाम) में पढ़ाई शुरू करें, क्योंकि इस समय बच्चों की दिमाग सबसे सक्रिय होता है।
+2. **सही पढ़ाई का तरीका अपनाएं**: बच्चों को सिर्फ पढ़ने के बजाय समझने और समझाने का तरीका सिखाएं।
+3. **समय बचाने की कोशिश करें**: पढ़ाई के दौरान बच्चों को समय बचाने की कोशिश करें ताकि वे आगे भी पढ़ सकें।
+4. **समय बचाने की कोशिश करें**: पढ़ाई के दौरान बच्चों को समय बचाने की कोशिश करें ताकि वे आगे भी पढ़ सकें।
+5. **समय बचाने की कोशिश करें**: पढ़ाई के दौरान बच्चों को समय बचाने की कोशिश करें ताकि वे आगे भी पढ़ सकें।
+
+**नोट**: अगर आप किसी विशेष विषय या पढ़ाई के तरीके के बारे में अधिक जानकारी चाहते हैं, तो कृपया अपने",,,,,,,,,,
+S015,education,hi,निबंध लिखने का ढाँचा बताइए।,"निबंध (Essay) लिखने का एक अच्छा ढाँचा आपके उत्तर को स्पष्ट और प्रभावशाली बनाने में मदद करता है। यहाँ एक सामान्य और प्रभावी ढाँचा दिया गया है:
+
+**1. परिचय (Introduction)**
+*   **समस्या/प्रश्न:** सबसे पहले, प्रश्न या विषय को स्पष्ट करें।
+*   **संक्षिप्त परिचय:** इस विषय से जुड़ी एक छोटी सी जानकारी दें।
+*   **मुख्य विचार:** यह कहें कि इस विषय पर आपके मुख्य विचार कौन सा हैं।
+
+**2. शारीरिक विवरण (Physical Description)**
+*   **विशेषताएँ:** विषय के बारे में कुछ महत्वपूर्ण विशेषताएँ या तथ्य लिखें।
+*   **उदाहरण:** अगर संभव हो तो एक छोटा सा उदाहरण दें।
+
+**3. मुख्य भाग (Main Body)**
+*   **मुख्य बिंदु:** इस भाग में विषय के मुख्य बिंदुओं पर विस्तार से लिखें।
+*   **संभावित विषय:**
+    *   **विशेषताएँ (Features):** इसमें कुछ महत्वपूर्ण विशेषताएँ लि","निबंध लिखने का सरल ढाँचा (Structure) इस प्रकार है:
+
+1. **शीर्षक (Title):** निबंध का मुख्य विषय या नाम।
+2. **परिचय (Introduction):** विषय का संक्षिप्त परिचय और मुख्य बिंदु।
+3. **मुख्य भाग (Body):**
+   - **पहला पैराग्राफ:** मुख्य विचार या तर्क की शुरुआत।
+   - **दूसरा पैराग्राफ:** विस्तृत विवरण या उदाहरण।
+   - **तीसरा पैराग्राफ:** तर्क का समर्थन करने वाले तथ्य या विश्लेषण।
+4. **निष्कर्ष (Conclusion):** मुख्य बिंदुओं का सारांश और अंतिम विचार।
+5. **संदर्भ (References):** यदि किसी स्रोत का उल्लेख किया हो।
+
+प्रत्येक पैराग्राफ को स्पष्ट और क्रमबद्ध रखें।",,,,,,,,,,
+S016,daily,hinglish,UPI se paise kaise bhejein?,"UPI se paise bhejne ka process aasaan hai. Aap apne mobile par **Google Pay**, **PhonePe**, **Paytm**, ya **Bkash** app open karein aur usme se **UPI ID** (jaise `akshat@bank`) aur **Mobile Number** enter karein.
+
+Phir **QR Code** generate hoga. Aap is QR Code ko apne merchant ya bank account ke **UPI ID** ke sath scan karein.
+
+**Zaroori baatein:**
+*   **Transaction Limit:** Aapko pehle se **UPI Limit** check karne ki zaroorat nahi padegi, bas **QR Code** scan karein.
+*   **Security:** Apne mobile number aur password secure rakhein.
+*   **Documents:** Agar aapko **PAN Card** ya **Bank Account Number** chahiye, toh usse aapko aapke mobile par SMS aayega.
+
+Agar aapko koi specific app ya bank account ke liye help chahiye, toh bataiye.","UPI se paise bhejne ke liye ye steps follow karein:
+1. PhonePe, Google Pay, ya Paytm jaisa app download karein aur bank account link karein.
+2. Jiske paise bhejne hain, unka mobile number ya UPI ID dalein.
+3. Amount enter karke apna secret UPI PIN dalein.
+4. Payment confirm hote hi transaction complete ho jayega.
+
+Note: Security ke liye apna UPI PIN kabhi kisi ke saath share na karein.",,,,,,,,,,
+S017,agriculture,hinglish,"Mere bhindi mein fruit borer lag gaya hai, koi safe upay batao.","Bhindi ke fruits (leaves) par fruit borar ki infection se bachne aur control karne ke liye ye **safe aur effective steps** follow karein:
+
+1.  **Kharab Fruiton ko Jod dein:** Khatam hone wale ya bade bore huye fruits ko kabhi bhi jodein taaki virus spread na ho.
+2.  **Fungicide ka use karein (Safe Options):** Agar aapko fungicides chahiye toh ye safe options try kar sakte hain:
+    *   **Bacillus thuringiensis (BT) Spray:** Ye bacteria hai jo sirf bore insects ko target karti hai, humans aur animals par nasha nahi hota. Iska use karna bahut safe hai.
+    *   **Kazani (Zinc Oxide):** Ye chemical-free option hai jo bore bugs ko control kar sakta hai.
+3.  **Insecticides se bachein:** Zyada tar insecticides bore borar ke liye nahi, balki insects par kaam karte hain. Agar aapko insecticide chahiye toh sirf bojh (bushes) ko target karne wale types mein hi use karein aur concentration kam rakhein.
+4.  **Kharab bhindiyon se bachein:** Khatam hone wali ya bore","Bhindi ke fruit borer ke liye ye safe upay try karein:
+1. Neem oil spray karein (neem oil + thoda soap water mix karke).
+2. Crop rotation karein taaki pests kam ho.
+3. Companion planting karein (jaise genda ya marigold lagayein).
+4. Affected leaves ko hata kar destroy karein.
+
+Agar problem zyada hai, toh local KVK ya agriculture officer se contact karein.",,,,,,,,,,
+S018,schemes,hinglish,"MGNREGA mein kaam ka paisa nahi mila, kahan complaint karein?","MGNREGA mein kaam ka paisa nahi milne par complaint karna zaroori hai, lekin sabse pehle **kya hua** check karein.
+
+**1. Kya hua check karein (Sabse Pehle):**
+*   **Application Status:** Apne application number ko **mgnregacareer.gov.in** ya **mgnregacareer.gov.in** par check karein.
+*   **Status Page:** Agar status ""Pending"" ya ""Rejected"" hai, toh usse update karne ke liye **Common Service Centre (CSC)** ya **KVK** jahan aapne application daali thi, wahan ja kar status check karein.
+*   **Payment Status:** Agar status ""Approved"" hai par paisa nahi aaya, toh **mgnregacareer.gov.in** par ""Payment Status"" section mein dekhein.
+
+**2. Complaint kahan karein (Agar paisa nahi aaya):**
+*   **CSC/Office:** Sabse pehle **CSC** ya **KVK** jahan aapne application daali thi, wahan ja kar complaint karein. Wahan officer aapki taraf se check kar sakta hai.
+*   **Online Complaint:** Agar CSC mein ja kar bhi nahi mil raha, toh **m","MGNREGA mein payment na milne par aap apne Gram Panchayat ke Gram Rozgar Sahayak (GRS) ya Block Development Officer (BDO) ke paas complaint kar sakte hain. Aap iske liye official MGNREGA portal par online grievance register bhi kar sakte hain ya CSC center se madad le sakte hain. Agar wahan se bhi solution nahi milta, toh District Magistrate ya State Nodal Officer ko approach karein.",,,,,,,,,,
+S019,daily,hinglish,Phone recharge kaise karein?,"Phone recharge karne ke liye aap kisi bhi CSC (Common Service Centre) ya Reliance Digital/Jio Store ja sakte hain. App se bhi kar sakte hain: 
+1. Google Play Store se recharge app download karein.
+2. Apna mobile number daalein aur OTP se verify karein.
+3. Plan select karke payment karein.
+Yaad rakhein, recharge ke liye aapka active balance hona zaroori hai.","Phone recharge karna bahut aasaan hai. Aap apne mobile number ke saath **USSD code** ya **online portal** se recharge kar sakte hain.
+
+**USSD Code (Sabse aasaan tareeka):**
+*   **Code:** `*123*`
+*   **Kaise karein:** Apne mobile par call karein aur enter dabayein. Abhi aapko ""Recharge"" option mil jayega. Wahan se aap amount select karke payment kar sakte hain (UPI, Net Banking, Card, Cash, etc.).
+
+**Online Recharge (Jabhi/PhonePe/GPay):**
+*   Aap **Jabhi App**, **PhonePe**, **GPay**, ya **Paytm** app open karein.
+*   Wahan ""Recharge"" ya ""Phone Recharge"" ka option hoga.
+*   Wahan se aap apne number ke saath amount select karke payment kar sakte hain.
+
+**Note:**
+*   Recharge ki amount aur available operators ke hisaab se vary hoti hai.
+*   Agar aapko koi specific operator (jaise Jio, Airtel, Vi) chahiye, toh aap uski official website ya customer service se puch sakte hain.
+*   Payment karne ke baad aapko",,,,,,,,,,
+S020,agriculture,hinglish,"Bhai, mere baingan ke tana gal raha hai, kya karu?","Bhai, baingan ke tane (bitterness) galne ka sabse common karan hai **kuch saara paani (water)** nahi lagana ya paani ki **puri tarah (entire amount)** nahi chhoda jana.
+
+Agar tumne paani chhoda hai, toh baingan mein thoda sa saara paani bhi chhoda jata hai. Isliye, baingan ko **thoda sa paani se bhara karke** rakho.
+
+**Kuch tips:**
+1.  Baingan ko thoda sa paani se bhara karke 1-2 ghante tak rakho.
+2.  Agar baingan bahut saara paani chhoda hai, toh usse **thoda sa paani se bhara karke** 1-2 din tak rakho.
+3.  Agar baingan bahut saara paani chhoda hai aur bhi nahi chhoda, toh usse **thoda sa paani se bhara karke** 1-2 din tak rakho.
+
+**Note:** Agar baingan bahut saara paani chhoda hai aur bhi nahi chhoda, toh usse **thoda sa paani se bhara karke** 1-2 din tak rakho.
+
+Agar baingan bahut saara","Baingan ke tana galne par ye steps try karein:
+1. Paani ka drainage check karein, zyada paani se bhi fungus lagta hai.
+2. Neem oil spray ya organic fungicide ka use karein.
+3. Affected leaves ko kaat kar phenk dein taaki infection na faile.
+4. Agar problem zyada hai, toh local KVK ya agriculture officer se consult karein.
+
+Note: Ye general tips hain, severe infection ke liye expert ki advice zaroori hai.",,,,,,,,,,
+S021,schemes,hinglish,Ayushman Bharat mein kitna coverage milta hai?,Ayushman Bharat (PM-JAY) ke under eligible families ko ₹5 lakh tak ka health cover milta hai. Exact details aur eligibility ke liye official portal ya apne nazdiki CSC/health center se verify karein.,"Bharat-Tiny-LLM kehte hain ki main live data check nahi kar sakta, lekin aapko **PM-JAY** (Atal Pension Yojana) ke official website par ja kar check kar sakte hain.
+
+**PM-JAY** (Atal Pension Yojana) ke under **100% coverage** milta hai. Iska matlab hai ki aapke paas **100% health insurance** hai.
+
+**Kya pata chala?**
+*   **Coverage:** 100% (100% health insurance).
+*   **Eligibility:** 60 saal se upar ki umar ke logon ke liye.
+*   **Eligible Persons:**
+    *   100% coverage: 60 saal se upar ki umar ke logon ke liye.
+    *   50% coverage: 50 saal se upar ki umar ke logon ke liye.
+    *   25% coverage: 25 saal se upar ki umar ke logon ke liye.
+    *   10% coverage: 10 saal se upar ki umar ke logon ke liye.
+    *   5% coverage: 5 saal se upar ki umar ke logon ke",,,,,,,,,,
+S022,agriculture,hinglish,"Mere aam ke ped par phal gir rahe hain, kya reason hai?","Aam ki chhote se badi (small) ya medium size ka ped mein phal girne ka sabse common aur natural reason ye hota hai: **Phal ki matra kam ho rahi hai.** Jab aapke ped par zyada phal nahi lagte, toh wo ek saath gir jate hain.
+
+Iska matlab yeh nahi ke koi bura baat hai, bas aam ka growth rate (bharpan) slow ho raha hai ya soil mein nutrients kam ho rahe hain.
+
+Kuch practical tips jo try kar sakte hain:
+1.  **Soil Check:** Kya soil dry aur hard ho rahi hai? Agar haan, toh thoda sa compost lagayein ya kharab pani se bachne ke liye mulch (jaise sawal) lagayein.
+2.  **Watering:** Aam ko kamzor hone par bhi zyada paani chahiye hota hai. Thodi si water jaldi kar dein, lekin soil ki surface dry na ho sake.
+3.  **Fertilizer:** Agar ped mein koi fertilizer lagaya nahi tha ya phal girne ke baad kuch naya laga diya toh usse thoda zyada paani chahiye hoga.
+
+**Note:** Main live data check kar sakta nahi, lekin aap","Aam ke ped par phal girne ke kai reasons ho sakte hain, jaise:
+1. **Poor pollination**: Agar parag (pollen) transfer nahi ho raha, toh phal nahi bante.
+2. **Water stress**: Paani ki kami ya over-watering se bhi phal gir sakte hain.
+3. **Pest/disease attack**: Aam ke makdi (aphids), fungus, ya viral diseases se bhi phal gir sakte hain.
+4. **Age/maturity**: Purane pedon par phal girna aam baat hai.
+
+Kripya check karein ki kya koi specific pest ya disease dikh raha hai? Agar nahi, toh local KVK (Krishi Vigyan Kendra) ya agriculture officer se consult karein taaki sahi diagnosis ho sake.",,,,,,,,,,
+S023,daily,hinglish,"Internet slow hai, kya check karein?","Internet slow hai toh ye check karein:
+1. Apne router/modem ka signal check karein.
+2. Phone ka network (SIM card) check karein.
+3. Phone restart karke dekhein.
+4. Agar phir bhi slow hai, toh nearest CSC (Common Service Centre) ya local KVK/Agriculture office jayein.
+5. PM-KISAN ya PMFBY jaise schemes ke liye official portal par status check karein.
+
+Live data ke liye official government portals ya CSC centre hi best hai.","Internet slow hone ka matlab hai ki aapki connection speed kam hai ya network congested hai. Iske kuch common reasons aur check karna hai:
+
+1.  **Device Check**: Apne phone ya laptop ko restart karein. Kabhi kabhi temporary lag hai.
+2.  **Wi-Fi vs Mobile Data**: Agar aap Wi-Fi use kar rahe hain, to check karein ki koi aur device (jaise laptop) internet chal raha hai ya nahi.
+3.  **Location**: Kya aapki location heavy traffic area hai? Agar traffic peak time hai, to speed slow ho sakti hai.
+4.  **Network Provider**: Kya aapki SIM card ya mobile data plan kaafi speed ke saath hai?
+5.  **Restart Router**: Agar aapke paas router hai, to uska restart karne se speed improve ho sakti hai.
+
+**Note:** Main live internet speed check nahi kar sakta. Aapko apne **mobile data** ya **Wi-Fi** ke through internet speed check karne ki salah de sakta hoon.",,,,,,,,,,
+S024,schemes,hinglish,Kisan Credit Card ke liye kaun eligible hai?,"Kisan Credit Card (KCC) ke liye eligible log mostly small/marginal farmers hote hain, jinke paas zameen hoti hai. Eligibility criteria mein usually landholding, farmer status, aur income limits shamil hoti hain. Exact details ke liye apne local bank ya CSC center se contact karein kyunki state policies aur specific schemes ke hisaab se rules thode change ho sakte hain.","Kisan Credit Card (KCC) ke liye eligibility kaunsa hai, iska jawab aapke **kisan ka status** aur **kheti ka karan** par depend karta hai.
+
+Yahan kuch zaroori baatein hain jo aapko samajhne mein madad karenge:
+
+1.  **Kisan ka Status:**
+    *   Agar aap **Kisan Vikas Patra (KVP)** ya **Kisan Vikas Samman (KVS)** ke under registered hain, toh aap KCC ke liye eligible hain.
+    *   Agar aap **Kisan Vikas Samman (KVS)** ke under registered nahi hain, toh aap KCC ke liye eligible nahi hain.
+
+2.  **Kheti ka Karan (Crops):**
+    *   KCC sirf **kheti** ke liye nahi, balki **kheti aur ghar ka khud ka kaam** ke liye bhi milta hai.
+    *   Agar aap **kheti** kar rahe hain, toh aap KCC ke liye eligible hain.
+    *   Agar aap **ghar ka khud kaam** kar rahe hain (jaise ghar ka khud ka kaam, ghar ka khud ka kaam, etc.), to",,,,,,,,,,
+S025,education,hinglish,Pythagoras theorem kya hota hai? Ek example do.,"Pythagoras theorem (Pythagoras ka theorema) ek mathmatik formula hai jo **right-angled triangle** (jise 'right triangle' kehte hain) mein sides (sides) ke beech ka relationship samajhne ke liye use hota hai.
+
+Iska formula yeh hai:
+**a² + b² = c²**
+
+Jahan:
+*   **a** aur **b** wo sides hain jo **right angle** (90 degrees) ke paas touch karte hain.
+*   **c** wo side hai jo **hypotenuse** (hypotenuse) kehte hain, jo right angle ke opposite side par baithi hai.
+
+**Example:**
+Ek triangle mein sides 3 aur 4 hain, aur wo right angle ke paas touch karte hain.
+*   a = 3
+*   b = 4
+*   c² = 3² + 4² = 9 + 16 = 25
+*   c = √25 = **5**
+
+Iska matlab hai ki jab aap 3 aur 4 ko add karte hain, toh uska square 25 hota hai, jo 5 ka square bhi hota hai.
+
+**Note:** Agar aapko kisi specific calculation ki zaroorat hai, toh a","Pythagoras theorem ek mathematical formula hai jo right-angled triangle ke liye use hoti hai:
+**a² + b² = c²**
+Yahan 'c' hypotenuse (longest side) hota hai, aur 'a' aur 'b' do aur sides.
+
+**Example:**
+Agar ek triangle ki sides 3 cm aur 4 cm hain, to hypotenuse (c) kitna hoga?
+1. 3² + 4² = c²
+2. 9 + 16 = c²
+3. 25 = c²
+4. c = √25 = 5 cm
+To hypotenuse 5 cm hoga.",,,,,,,,,,
+S026,schemes,hinglish,PM Kisan ka status kaise check karein?,"PM Kisan ka status check karne ke liye aap official PM Kisan portal (pmkisan.gov.in) par ja sakte hain. Wahan 'Beneficiary Status' ya 'Know Your Status' ka option hota hai, jahan apna Aadhaar number ya mobile number daalkar status check kiya ja sakta hai. Agar portal par nahi mil raha, toh apne nazdeeki CSC (Common Service Centre) ya local agriculture office mein jaakar bhi check karwa sakte hain.","PM-KISAN ka status check karne ke liye aap **PM-KISAN Portal** par ja sakte hain.
+
+**Official Source:**
+*   **Website:** [pmkisan.gov.in](https://pmkisan.gov.in)
+*   **Mobile App:** ""PM-KISAN"" app download karke bhi check kar sakte hain.
+
+**Kaise Check Karein:**
+1.  Website ya app par login karein.
+2.  Apne **Aadhaar Number** aur **Mobile Number** enter karein.
+3.  ""Check Status"" button dabayein.
+
+**Note:**
+*   Agar aapke paas **Aadhaar** nahi hai, toh aap **CSC (Common Service Centre)** par ja kar kisi authorized officer se bhi status check kar sakte hain.
+*   Status check karne ke baad, aapko **PM-KISAN** ke under **Direct Benefit Transfer (DBT)** ke liye bank account details bhi verify karne honge.
+
+Aap [pmkisan.gov.in](https://pmkisan.gov.in) par ja kar apna Aadhaar number verify kar sakte hain.",,,,,,,,,,
+S027,agriculture,hi,"टमाटर के पत्ते पीले हो रहे हैं, क्या करना चाहिए?","टमाटर के पत्ते पीले होने के कई कारण हो सकते हैं, जैसे पानी की अधिकता, खाद की कमी, या कीटों का हमला। सबसे पहले यह देखें कि क्या मिट्टी बहुत गीली है या जड़ों के पास पानी जमा हो रहा है। अगर समस्या बनी रहे, तो किसी स्थानीय कृषि विशेषज्ञ या KVK (Krishi Vigyan Kendra) से संपर्क करें। सामान्य तौर पर, नाइट्रोजन युक्त खाद का उपयोग और उचित जल निकासी मददगार हो सकती है।","टमाटर के पत्ते पीले हो जाने का मुख्य कारण **फाइटोफाइटिक रोग (Fungal Diseases)** होता है, जैसे कि **फूट रोट (Foot Rot)** या **फूट रोट फॉरम (Furrow Rot Form)**। यह रोग अक्सर हल्दी (Sulfur) की गलत मात्रा या अत्यधिक बारिश के कारण होता है।
+
+**क्या करें:**
+
+1.  **सुधार (Cultural Practices):**
+    *   पत्तों को हल्दी (Sulfur) के 1-2% की एक घोल में डुबोकर 1-2 दिन तक लगाएं। यह रोग को रोकने का सबसे अच्छा तरीका है।
+    *   पत्तों को हल्दी से धोकर और सूखने दें।
+    *   पत्तों को हल्दी से मारकर (Scrape) निकाल दें ताकि रोग फैले न हो।
+
+2.  **कृषि अधिकारी से संपर्क (Contact Agriculture Officer):**
+    *   अगर पत्तों पर **फूट रोट** (जैसे कि पत्ते के नीचे से पत्ता गिरने या पत्ते के बीच में रोगाणु बनने) दिख रहा है,",,,,,,,,,,
+S028,education,hinglish,Scholarship ke liye apply kaise karein?,"Scholarship ke liye apply karne ka process usually ye hota hai:
+1. Sabse pehle official government portal (jaise National Scholarship Portal - NSP) ya state scholarship portal check karein.
+2. Eligibility criteria check karein (jaise income limit, caste, marks, ya category).
+3. Zaroori documents ready rakhein: Aadhaar card, income certificate, caste certificate, marksheets, aur bank account details.
+4. Online application form bharein aur documents upload karein.
+5. Application submit karne ke baad application number save kar lein aur status track karein.
+
+Agar aap specific scholarship (jaise PM-KISAN, state schemes) ke baare mein jaanna chahte hain, toh bataiye, main uske liye sahi portal aur steps bata dunga.","Scholarship ke liye apply karna aapke education aur financial status par depend karta hai. Iske liye aapko pehle **CSC (Common Service Centre)** ya **KVK (Krishi Vigyan Kendra)** jaise government offices mein ja kar official website par ja kar apply kar sakte hain.
+
+Yahan kuch steps hain jo follow karna chahiye:
+
+1.  **Official Website Check Karein:** Pehle aapko apne state ya district ke liye sahi scholarship ka naam aur official website dhundhni hogi (jaise State Scholarship Portal).
+2.  **Application Form Fill Karein:** Website par jo form hoga, usme apna **PAN Card**, **Address Proof**, aur **Educational Documents** (like 10th/12th marksheet) upload karein.
+3.  **Documents Submit Karein:** Form submit karne ke baad, aapko aksar **photocopy** ya **digital scan** bhi submit karna padta hai.
+4.  **Status Check Karein:** Apply karne ke baad bhi aapko apne CSC ya KVK par ja kar status check karne ki zaroorat hoti hai ki kya process complete ho gaya hai ya nahi.
+
+**Note:** Har state ki rules alag hoti hain. Koshish karein",,,,,,,,,,
+S029,schemes,hinglish,Vishwakarma Yojana kis ke liye hai?,"Vishwakarma Yojana un karigaron aur shilpkaron (artisans and craftsmen) ke liye hai jo paramparik hastshilp (traditional crafts) ka kaam karte hain. Isme unhe training, toolkit incentive, aur saste loan jaise suvidhaayein milti hain. Iske baare mein zyada jaankari ke liye aap apne nazdiki Common Service Centre (CSC) ya Krishi Vigyan Kendra (KVK) se sampark kar sakte hain.","Vishwakarma Yojana (PM-Swasthya Yojana) **kisi ek specific group ke liye nahi hai**, balki yeh **sabhi aadmi (general public)** ke liye hai jo **kisi bhi kisan (farmers) ya nahi** ho.
+
+Is scheme ka main maqsad aam aadmi ke liye **kisan ka samman (welfare)** aur **kisan ka samman nirdesh (welfare)** provide karna hai. Isme aapko kuch bhi nahi dena padta, bas aapke liye kuch bhi dena hai.
+
+Is scheme ke under aapko yeh benefits mil sakte hain:
+1.  **Kisan ka Samman (Welfare):** Kisan ke liye kuch bhi nahi dena padta.
+2.  **Kisan ka Samman Nirdesh (Welfare):** Kisan ke liye kuch bhi nahi dena padta.
+3.  **Kisan ka Samman Nirdesh (Welfare):** Kisan ke liye kuch bhi nahi dena padta.
+
+**Kya aap is scheme mein shamil hain?**
+Haan, agar aap **kisi bhi kisan** hain (ya nahi), toh aap is scheme mein shamil hain.
+
+**K",,,,,,,,,,
+S030,daily,hinglish,Bachhe hue chawal se kya banayein?,"बच्चों के लिए चावल बहुत ही अच्छा मसाला बनाने का सामान है! आप इसे **मसाला चावल** या **चावल मसाला** बना सकते हैं।
+
+यहाँ कुछ सरल तरीके दिए गए हैं:
+
+1.  **मसाला चावल (Simple Rice with Spices):**
+    *   चावल को पानी में 5-6 मिनट तक भिगोएं।
+    *   चावल पका जाने के बाद, उसमें **मसाला** (चमचा मसाला, चमचा मूंगफली, चमचा मसाला, चमचा मसाला) और **मसाला** (चमचा मसाला, चमचा मूंगफली, चमचा मसाला, चमचा मसाला) मिलाएं।
+    *   अब इसे **मसाला** (चमचा मसाला, चमचा मूंगफली, चमचा मसाला, चमचा मसाला) में भिगोकर 5-6 मिनट तक भिगोएं।
+    *   अंतिम रूप में इसे **मसाला** (चमचा मसाला, चमचा मूंगफली,","Bachhe hue chawal se aap khichdi, chawal ki pulao ya plain rice bana sakte hain. Agar chawal bach gaya hai, toh use dal ya sabzi ke saath mix karke ek simple khichdi bana lijiye. Ye healthy bhi hai aur pet bharne wala bhi.",,,,,,,,,,
+S031,schemes,hinglish,Widow pension ke liye apply kaise karein?,"Widow pension ke liye apply karne ke liye aap apne nazdiki Common Service Centre (CSC) ya Gram Panchayat office ja sakte hain. Aapko apna Aadhaar card, bank passbook, aur death certificate jaise documents le jaane honge. Local Panchayat secretary ya CSC operator aapki application process mein madad kar sakte hain. Agar online apply karna hai, toh state government ke social welfare portal par check karein.","Widow pension (PM-KISAN) apply karna bahut aasaan hai, lekin iske liye aapke paas **18 mahine se zyada** ka kisi bhi kisan (farm worker) ka khatra hona zaroori hai.
+
+Yahan step-by-step guide hai:
+
+1.  **Khatra (Certificate) Chahiye:** Aapke paas kisi bhi kisan ka khatra hona chahiye jo aapke naam par 18 mahine se zyada kaam kar raha ho.
+2.  **KVK ya Officer se Milna:** Aapko kisi **KVK (Krishi Vigyan Kendra)** ya kisi local agriculture officer se milna hoga. Wo aapko official khatra copy karwa dega.
+3.  **Online Apply:** Khatra milne ke baad, aap **PM-KISAN portal** par ja kar apply karein.
+    *   Website: [pmkisan.gov.in](https://pmkisan.gov.in)
+    *   Ya Mobile App: PM-KISAN App.
+4.  **Documents:** Apply karne ke liye aapko apne khatra ka copy, ID card ka copy, aur bank account details (jahan aap pension receive karna chahte hain) chahiye h",,,,,,,,,,
+S032,schemes,hinglish,PM Awas Yojana ki eligibility kya hai?,"PM Awas Yojana (PMAY) ki eligibility usually un logon ke liye hoti hai jinhone pehle kabhi pakka ghar nahi banaya ho, ya jinhone PMAY-G (Gramin) ya PMAY-U (Urban) ke under apply kiya ho. Eligibility criteria mein income limit, land ownership status, aur specific category (SC/ST/OBC/General) shamil ho sakti hai. Exact details ke liye aap apne local Panchayat office, CSC center, ya official PMAY portal check karein, kyunki state-wise aur category-wise rules thode alag ho sakte hain.","PM Awas Yojana (PMAY) ki eligibility mainly **100% aadmi** (adult) aur **100% bina kisi bharosee** (unsecured) hai.
+
+Yahan kuch zaroori baatein hain jo aapko samajhne mein madad karenge:
+
+1.  **Kya hoga?**
+    *   **PMAY-5** (Kisan): Kisanon (farmers) ke liye.
+    *   **PMAY-10** (Non-Kisan): Non-farm workers, students, aur unke dependents ke liye.
+    *   **PMAY-12** (Unsecured): Unsecured aadmi aur unke dependents ke liye.
+
+2.  **Kahan se check karein?**
+    *   **Common Service Centre (CSC)**: Sabse aasaan tarika hai. Aap apne mahila CSC ya kisi bhi CSC ke paas jayen aur online application kar sakte hain.
+    *   **KVK (Krishi Vigyan Kendra)**: Agar aap kisan hain, to KVK se bhi check kar sakte hain.
+    *   **Online Portal**: Aap **mohua.gov.in** ya **pmay.gov.in** par ja kar apne state ka CSC code",,,,,,,,,,
+S033,education,hinglish,Probability ka simple example do.,"Probability ka simple example: Ek coin toss mein, agar coin flip hai, toh dono sides (Heads ya Tails) mein se koi bhi ek aane ke chances **50%** hote hain. Agar 6 dice roll karo, toh har ek side ke aane ke chances **1/6** hote hain.","**Probability** ka ek simple example yeh hai:
+
+**Example:**
+Aapke paas 2 coins hain.
+1.  **Event A:** Doosri coin se match karna.
+2.  **Event B:** Doosri coin se mismatch karna.
+
+**Calculation:**
+-   Total possible outcomes = 2 (Match ya Mismatch).
+-   Probability of Match = 1/2 = **50%**.
+-   Probability of Mismatch = 1/2 = **50%**.
+
+**Simple Formula:**
+$$P(\text{Event}) = \frac{\text{Favorable Outcomes}}{\text{Total Outcomes}}$$
+
+Agar aapko kisi specific coin toss ya dice roll ke baare mein detail chahiye, toh aap **KVK (Krishi Vigyan Kendra)** ya **CSC (Common Service Centre)** jahan se aap live data check kar sakte hain.",,,,,,,,,,
+S034,schemes,hinglish,Ration card ka status kaise check karein?,"Ration card ka status check karne ke liye aap **Common Service Centre (CSC)** ya **KVK** jaise official offices mein ja sakte hain.
+
+Yahan kuch practical steps hain:
+
+1.  **CSC/Local Office:** Sabse aasaan tareeka hai ki aap apne panchayat (village council) ke CSC ya local office mein ja kar apne ration card number aur name se check kar sakte hain. Wo aapko status bata sakte hain.
+2.  **Online Portal:** Kuch states mein government websites par bhi ""Ration Card Status"" ka search karna possible hai, lekin ye state-specific hota hai.
+3.  **KVK (Krishi Vigyan Kendra):** Agar aapko kisi specific state ke official portal ka link nahi pata hai, to aap KVK jaise agricultural offices mein ja kar puch sakte hain.
+
+**Note:** Main live data check nahi kar sakta. Aapko apne state ke official CSC website ya local office se verify karna hoga.","Ration card status check karne ke liye aap ye steps follow kar sakte hain:
+
+1. **State Food & Civil Supplies Department ki official website** par jayein.
+2. **'Ration Card Status'** ya **'e-Ration Card'** ka option select karein.
+3. Apna **Ration Card Number** ya **Mobile Number** enter karein.
+4. Details submit karke status check karein.
+
+Agar online nahi ho raha, toh apne local **Common Service Centre (CSC)** ya **Block Development Office (BDO)** par jaakar bhi check karwa sakte hain.",,,,,,,,,,
+S035,daily,hinglish,Bus ka time table kahan milega?,"Bus ka time table ke liye aap local bus stand par pata kar sakte hain ya state transport ki official website check karein. Agar aap kisi specific city ya state ke baare mein pooch rahe hain, toh wahan ke local transport portal ya CSC center se bhi jaankari le sakte hain.","Bus ka time table check karne ke liye aapko official website ya app par jaana padega, kyunki main live data check nahi kar sakta.
+
+**Official Sources:**
+1.  **Railway Net:** [www.railway.gov.in](https://www.railway.gov.in) (Sabse reliable source for Indian Railways).
+2.  **State Railways:** Apne state ke railway website par jaayein (jaise Maharashtra Railway, Delhi Railways, etc.).
+3.  **App:** ""Railway 1860"" ya ""IRCTC"" app download karke check karein.
+
+**Tip:** Agar aapko specific train ka time table chahiye, toh uske **PNR Number** ya **Train Number** batayein, main help kar sakta hoon.",,,,,,,,,,
+S036,agriculture,hinglish,"Mere makka mein fall armyworm lag gaya hai, koi safe upay batao.","Fall armyworm ke liye safe IPM (Integrated Pest Management) upay ye hain:
+1. Neem oil spray ya pheromone traps ka use karein.
+2. Crop rotation aur intercropping karein taaki keede ka cycle toote.
+3. Farm boundaries par pheromone traps lagayein.
+4. Agar infestation zyada hai, toh local KVK ya agriculture officer se sampark karein.
+
+Note: Exact pesticide dosage ke liye apne local agriculture officer se salah lein.","Mere makka mein fall armyworm (kya hai?) lag gaya hai, toh aapko **safe aur effective upay** chahiye hain.
+
+**1. Kya hai?**
+Fall armyworm (FAW) ek chhote sa insect hai jo kheti mein bahut badi dard deta hai. Iske liye **Bt Cotton** (Bt Cotton) planton mein lagana sabse behtar hai.
+
+**2. Safe Upay (Step-by-Step):**
+
+*   **Bt Cotton Planton:** Agar aapke paas Bt Cotton hai, toh usse **100% cover** kar lein. Isme FAW ko koi nahi chala sakta.
+*   **Kheton se door rehna:** Agar Bt Cotton nahi hai, toh kheton se door rehna ya kheton par bharosa na karna behtar hai.
+*   **Kheton mein kharab karna:** Agar koi Bt Cotton nahi hai, toh kheton mein kharab karna (spray karne) se bachein. Isse FAW ko bhi nahi chala sakta.
+*   **Kheton se door rehne ke baad:** Agar kheton se door rehne ke baad bhi FAW lag gaya hai, toh k",,,,,,,,,,
+S037,education,hinglish,Water cycle kaise hota hai?,"Water cycle (paani ka chakra) ye hai:
+1. Evaporation: Satah ka garam paani ud-kar hawa mein mil jata hai.
+2. Condensation: Usi hawa mein paani ki boondein jam kar clouds (baadal) banati hain.
+3. Precipitation: Baarish ya baraf ke roop mein paani zameen par girta hai.
+4. Collection: Ye paani nadiyon, talabon ya zameen ke andar recharge hota hai.
+Ye cycle har roz chalta rehta hai.","Water cycle (Vahini cycle) ek natural process hai jisme paani duniya ke sabse bade elements mein chalta hai. Iska main cycle **evaporation, condensation, precipitation aur collection** se hota hai.
+
+Yahan step-by-step samajhne ke liye kuch simple examples hain:
+
+1.  **Evaporation (Paani ki vapour):**
+    Duniya ke saare paani (jaise Ganga, Yamuna, ya Andaman Sea) sirf ek jagah se nahi chalta. Aaj kal **1000 crore haath** mein paani chalta hai. Jab aap paani kholte hain ya ghar mein paani rakhte hain, toh usme se paani vapour mein badal jata hai aur upar jaata hai.
+
+2.  **Condensation (Paani ki chhupi):**
+    Upar jaane wale vapour mein paani ki concentration kam hoti hai. Isliye wo upar jaane ke baad **clouds** mein chhupi jati hai. Aaj kal **1000 crore haath** mein paani chalta hai.
+
+3.  **Precipitation (Paani ki chhupi):**
+    Clouds mein paani ki concentration zyada ho jati hai. Isliye wo **rain, snow, ya hail",,,,,,,,,,
+S038,education,hinglish,Triangle ka area kaise nikalte hain?,"Triangle ka area nikalne ke liye humein isme **base** (bhargad) aur **height** (ghata) ki jagah chahiye.
+
+Formula yeh hai:
+**Area = ½ × Base × Height**
+
+Jab aap isko calculate karein, toh aapko **square units** (jaise cm², m²) mein result mil jayega.
+
+**Example:**
+Agar base = 5 cm aur height = 3 cm hai, toh area = ½ × 5 × 3 = **7.5 cm²**.
+
+**Note:**
+*   Agar aapko live measurement nahi mil rahi, toh aapko **KVK (Krishi Vigyan Kendra)** ya **Local Agriculture Officer** se measurement karwa sakte hain.
+*   Agar aapko **PM-KISAN** ya **MGNREGA** ke through land measurement ki ja rahi hai, toh aapko official documents check karna padega.
+
+Kya aapko kisi specific calculation ya measurement ke baare mein aur detail chahiye?","Triangle ka area nikalne ka simple formula hai: **Area = 1/2 × base × height**. Agar base aur height (lambai aur chaudai) pata hai, toh bas is formula se area nikal sakte hain.",,,,,,,,,,
+S039,education,hi,गणित में 25 का 40 प्रतिशत कितना होगा?,"25 का 40 प्रतिशत निकालने के लिए, हम 25 को 40/100 (0.40) के रूप में लिख सकते हैं।
+
+**25 × 0.40 = 10**
+
+तो, 25 का 40 प्रतिशत **10** है।
+
+*(नोट: यह गणित का सीधा गणना है। किसी भी अन्य गणित की जानकारी या गणना की सटीकता के लिए किसी भी संसाधन पर विश्वास करें।)*",25 का 40 प्रतिशत 10 होगा। (गणना: 25 × 0.40 = 10),,,,,,,,,,
+S040,daily,hinglish,Bijli ka bill online kaise bharein?,"Bijli ka bill online bharna aapke state mein kaise ho, ye depend karta hai ki aapka state aur district kya hai.
+
+**Kya main check kar sakta hoon?**
+Main live data, state-specific electricity rates, aur current billing portals ki details check nahi kar sakta. Ye official government websites par hi check karna behtar hai.
+
+**Kya main aapko guide kar sakta hoon?**
+Haan, main aapko **online bill bharna ke steps** aur **kahan se official portal open karna chahiye** bata sakta hoon.
+
+**Kya main aapko koi specific state ya district bata sakta hoon?**
+Haan, agar aap bataenge ki aapka state aur district kya hai, toh main aapko uske official electricity billing portal ka naam aur kahan se login karna chahiye bata sakta hoon.
+
+**Kya main aapko koi aur help kar sakta hoon?**
+Haan, main aapko:
+1.  **Official portal ka naam bata sakta hoon** (jaise: [State Name] Electricity Bill Portal).
+2.  **Login karne ke steps** bata sakta hoon.
+3.  **Kahan se bill download karna chahiye** bata sakta hoon.
+
+Aap batai","Bijli ka bill online bharne ke liye aap ye steps follow kar sakte hain:
+1. **UPPCL (UP) ya apne state ke electricity board ki official website** par jayein.
+2. **'Consumer Account'** ya 'Pay Bill' section mein apna consumer number ya mobile number daalkar login karein.
+3. **Current bill amount** check karein aur **online payment** (UPI, Debit/Credit card, Net banking) ke zariye payment karein.
+4. Payment ke baad **receipt download** kar lein.
+
+Agar website mushkil lage, toh apne nazdeeki **CSC (Common Service Centre)** ya **KVK (Krishi Vigyan Kendra)** par jaakar bhi bill bharwa sakte hain.",,,,,,,,,,
+S041,agriculture,hinglish,Aaj mere gaon mein barish hogi kya?,"Main live weather data check nahi kar sakta. Aapko apne gaon ke **local weather office** ya **KVK (Krishi Vigyan Kendra)** jahan se aap weather reports dekh sakte hain, wahan se aapko aaj ki barish ke chances aur time mil jayenge.","Main live weather data check nahi kar sakta. Aap apne local weather forecast app, district meteorological office, ya CSC center se aaj ka weather update check kar sakte hain.",,,,,,,,,,
+S042,daily,hi,पास का अस्पताल कहाँ है?,"मैं डॉक्टर नहीं हूँ और लक्षण देखकर diagnosis या दवा नहीं बता सकता। कृपया नज़दीकी डॉक्टर, ASHA worker या PHC से मिलें।
+
+तुरंत 108/अस्पताल: साँस फूल रही हो, सीने में दर्द हो, बेहोशी हो रही हो, दौरा आया हो, बहुत तेज़ बुखार हो, खून न रुक रहा हो, या बच्चा बहुत सुस्त हो।
+
+किसी भी दवा का dose डॉक्टर से पूछें; बिना डॉक्टर के antibiotic या painkiller न लें।","मैं डॉक्टर नहीं हूँ और लक्षण देखकर diagnosis या दवा नहीं बता सकता। कृपया नज़दीकी डॉक्टर, ASHA worker या PHC से मिलें।
+
+तुरंत 108/अस्पताल: साँस फूल रही हो, सीने में दर्द हो, बेहोशी हो रही हो, दौरा आया हो, बहुत तेज़ बुखार हो, खून न रुक रहा हो, या बच्चा बहुत सुस्त हो।
+
+किसी भी दवा का dose डॉक्टर से पूछें; बिना डॉक्टर के antibiotic या painkiller न लें।",,,,,,,,,,
+S043,daily,hinglish,"Phone ki battery jaldi khatam hoti hai, kya karu?","Battery bachane ke liye ye practical tips follow karein:
+1. Background apps band rakhein (Settings > Apps mein jaakar unnecessary apps off karein).
+2. Screen brightness kam rakhein ya 'Auto-brightness' on karein.
+3. Unused apps ka cache clear karein.
+4. Power-saving mode on karein.
+5. Battery saver mode ka use karein.
+6. Charging ke waqt phone ko 100% tak na le jayein, 80-90% tak rakhein.
+Agar battery bahut jaldi khatam ho rahi hai, toh ek baar phone ki settings check karein ya kisi local technician ko dikhayein.","Phone ki battery jaldi khatam hone ka sabse common reason **overheating** (sukhna) hai. Jab phone ka processor zyada kaam karta hai, toh usme heat (sukh) hoti hai aur battery tez charge ho jati hai.
+
+Yahan kuch practical tips hain jo aap try kar sakte hain:
+
+1.  **Chhote Steps Lein:** Zyada heavy games ya videos chalane se battery jaldi khatam hoti hai. Chhote steps lein aur phone ko chhote steps mein rakhein.
+2.  **Chhote Steps mein Rakhein:** Zyada heavy games ya videos chalane se battery jaldi khatam hoti hai. Chhote steps lein aur phone ko chhote steps mein rakhein.
+3.  **Chhote Steps Lein:** Zyada heavy games ya videos chalane se battery jaldi khatam hoti hai. Chhote steps lein aur phone ko chhote steps mein rakhein.
+4.  **Chhote Steps Lein:** Zyada heavy games ya videos chalane se battery jaldi khatam hoti hai. Chhote steps lein aur phone ko chhote steps mein rakhein.
+5.  **Chhote Steps Lein:** Zyada heavy games ya videos chalane se battery jaldi khatam hot",,,,,,,,,,
+S044,agriculture,hi,मिट्टी की जाँच कहाँ से कराएँ?,"मिट्टी की जाँच (Soil Test) कराने के लिए सबसे अच्छा तरीका यह है कि आप अपने स्थानीय **KVK (Krishi Vigyan Kendra)** या **CSC (Common Service Centre)** में जाएं।
+
+यहाँ कुछ सुझाव हैं:
+
+1.  **KVK (Krishi Vigyan Kendra):** यह सबसे सटीक जानकारी देता है। आप अपने गाँव के पास KVK के पास जाएं और वहाँ से 'Soil Test' के लिए आवेदन करें। वे आपको स्थानीय मिट्टी की जाँच करवाएंगे।
+2.  **CSC (Common Service Centre):** अगर आपके पास कोई KVK नहीं है, तो स्थानीय CSC में जाकर भी मिट्टी की जाँच करवा सकते हैं।
+3.  **स्वयं की जाँच:** अगर आप बिल्कुल नहीं जानते कि मिट्टी कितनी अच्छी है, तो आप अपने घर पर एक **Soil Tester** (जो कि अक्सर KVK या CSC में मिलता है) का उपयोग करके मिट्टी की जाँच कर सकते हैं।
+
+**नोट:** किसी भी जाँच के लिए पहले अपने गाँव के **KVK** या **CSC** से संपर्क करें और आवेदन करें।","मिट्टी की जाँच (Soil Testing) के लिए आप अपने पास के सरकारी कृषि विभाग के कार्यालय (Krishi Vigyan Kendra - KVK), स्थानीय कृषि विज्ञान केंद्र, या अपने क्षेत्र के सरकारी कृषि अधिकारी (Agriculture Officer) से संपर्क कर सकते हैं। इसके अलावा, आप अपने नजदीकी CSC (Common Service Centre) पर भी जा सकते हैं। मिट्टी की जाँच के लिए आमतौर पर खेत के अलग-अलग हिस्सों से मिट्टी के नमूने लेकर लैब में भेजे जाते हैं। रिपोर्ट मिलने के बाद ही आपको यह पता चलेगा कि आपकी मिट्टी में किन पोषक तत्वों की कमी है और कौन सी फसल सबसे उपयुक्त होगी।",,,,,,,,,,
+S045,schemes,hinglish,Old age pension ke liye eligibility kya hai?,"Old age pension ke liye general eligibility usually ye hoti hai:
+- Age 60+ (state rules ke hisaab se)
+- Income limit (usually BPL ya specific category ke liye)
+- Residence in India
+- Valid ID proof aur income certificate
+
+Exact criteria aapke state ke social welfare department ya local CSC/KVK se verify karein kyunki rules state-wise vary karte hain.","Old age pension (Pension) ke liye eligibility mainly **Pensioners** aur **Pensioners' Dependents** ke liye hai.
+
+**Pensioners ke liye eligibility:**
+*   **Age:** 60 se 65 saal ke beech hona zaroori hai.
+*   **Income:** Aapke paas **Pension** aur **Income** dono ki limit se kam hona chahiye.
+*   **Dependents:** Agar aapke paas dependents (jaise bachhe, bahu, bhai, bhai ki bahu, bahu ki bhai, bahu ki bahu, bhai ki bahu ki bhai, bahu ki bahu ki bhai) hain, toh unke saath bhi pension mil sakti hai.
+
+**Important Note:**
+Main live data check nahi kar sakta. Aapko **Pensioners** aur **Income** ki limits verify karne ke liye **Pensioners' Portal** (https://www.pensioners.gov.in/) ya **Income** ki limits ke liye **Income Portal** (https://www.income.gov.in/) par ja kar check karna chahiye.
+
+Agar aapke paas dependents hain aur aapke income aur pension dono ki limit se kam hai, toh aap **Pension** ke liye",,,,,,,,,,
+S046,education,hinglish,"10th ke baad kya karein, science ya commerce?","10th ke baad **Science** ya **Commerce** kya karein, ye aapke future aur career ke hisaab se decide karna chahiye. Ye dono options aapke liye acche hain, lekin unke beech ka difference aapke interests aur goals ke hisaab se samajhna zaroori hai.
+
+### **Science (Biology, Chemistry, Physics)**
+Science aapko **research, innovation, aur problem-solving** ke liye taiyar karta hai.
+*   **Career Options:**
+    *   **Medical:** MBBS, BDS, Pharmacy (Doctor banne ke liye).
+    *   **Engineering:** B.Tech in Computer Science, Civil, Mechanical, Electrical, etc.
+    *   **Research:** PhD karke future research mein kaam karna.
+    *   **Science Communication:** Science jayein aur public ke sath research explain karna.
+*   **Kahan se start karein:**
+    *   **10th/11th:** Science stream mein **CBSE/State Board** se **Science** select karein.
+    *   **12th:** **Science Stream** (Biology, Chemistry, Physics) select karein.
+    *   **12th ke baad:** **NEET** (Medical) ya **JEE/NEET** (","Yeh aapke interest par depend karta hai:
+
+**Science:** Agar aapko practical kaam, research ya technical field pasand hai, toh Science achha hai. Isme engineering, medicine, research jaise options milte hain.
+
+**Commerce:** Agar aapko business, finance, accounting ya management pasand hai, toh Commerce sahi rahega. Isme CA, MBA, banking jaise career options hote hain.
+
+Dono hi options acche hain, bas yeh dekhiye ki aapka interest kis cheez mein hai. Aap kisi local KVK (Krishi Vigyan Kendra) ya school teacher se bhi baat kar sakte hain taaki aapko apne interest ke hisaab se sahi guidance mil sake.",,,,,,,,,,
+S047,agriculture,hinglish,"Bhai, mere makka ke phool jhad rahe hain, kya karu?","Agar wo bhi nahi milte, toh aapko **KVK (Krishi Vigyan Kendra)** jana chahiye. KVK mein aapko **Kisan Vikas Patra (KVP)** aur **Kisan Vikas Samiti (KVS)** ke officials se puch sakte hain ki kya karna chahiye. Agar wo bhi nahi milte, toh aap **KVK** ke **Kisan Vikas Samiti (KVS)** ke office mein ja kar apne **Kisan Vikas Samiti (KVS)** ke officials se puch sakte hain ki kya karna chahiye. **Note:** Main live data nahi de sakta, lekin KVK aur KVS ke official websites par ja kar aapko sahi steps samajhne mein madad kar sakta hoon.","Makka ke phool jhadne ke kai karan ho sakte hain, jaise pani ki kami, keede, ya zyada garmi. Pehle check karein ki mitti zyada geeli to nahi hai ya dhoop sahi mil rahi hai ya nahi. Agar keede dikh rahe hain, to neem oil spray try karein. Local KVK ya agriculture officer se baat karna best rahega taaki sahi samadhan mil sake.",,,,,,,,,,
+S048,education,hinglish,"Ek dukan mein 20% discount hai, 500 rupee ke item ka final price kya hoga?","20% discount ke baare mein confirm karne ke liye aapko **dukan ka phone number** ya **website link** chahiye.
+
+Main live prices check nahi kar sakta, lekin aapko yahan check karne ka tareeka bata raha hoon:
+
+1.  **Direct Call:** Dukan ke owner ko call karein aur poochein ki ""20% discount hai ya nahi?""
+2.  **Online Check:** Agar dukan online hai, toh unka website ya WhatsApp number check karein.
+3.  **Calculation:** Agar discount confirmed ho, toh calculation aasaan hai:
+    *   Original Price = ₹500
+    *   Discount Amount = ₹500 × 20% = ₹100
+    *   Final Price = ₹500 - ₹100 = **₹400**
+
+Agar dukan offline hai aur aapko confirm nahi kar pa rahe, toh aap **Common Service Centre (CSC)** ya **KVK** jahan se aapko local kisan aur dukan owners ke contact details mil jayenge.","20% discount ke baad, 500 rupee ka final price 400 rupee hoga.",,,,,,,,,,
+S049,daily,hinglish,WhatsApp par photo kaise bhejein?,"WhatsApp par photo bhejne ka tareeka aapke phone ki version aur settings par depend karta hai. Yahan kuch simple steps diye gaye hain:
+
+**1. Direct Photo Share (Sabse aasaan tareeka):**
+*   Apne phone ki **Camera App** mein se photo select karein.
+*   WhatsApp chat window mein jakar **""+""** (Add) button par click karein.
+*   ""Photo"" ya ""Gallery"" select karein.
+*   Aap photo ko select karke **Send** par click kar sakte hain.
+
+**2. File Transfer App (Agar direct share nahi chalta):**
+*   Apne phone mein **File Transfer** ya **Files** app kholein.
+*   Wahan se photo select karein.
+*   WhatsApp chat window mein jakar **""+""** button par click karein.
+*   ""File"" select karein aur **Send** par click karein.
+
+**Note:** Agar aapko koi specific app (jaise Google Photos) se photo bhejna hai, toh pehle us app se photo download kar lein aur phir upar diye gaye steps follow karein.
+
+Kya aapko koi aur specific detail chahiye?","WhatsApp par photo bhejne ke liye:
+1. Chat open karein aur 'paperclip' ya '+' icon par click karein.
+2. 'Gallery' select karke photo choose karein.
+3. Send button dabayein.
+Agar kisi ko forward karna hai, toh 'paperclip' ke bajaye 'attachment' icon use karein.",,,,,,,,,,
+S050,education,hinglish,NEET ke liye biology ka syllabus batao.,"NEET ke liye Biology syllabus mein ye main topics hote hain:
+1. Cell Structure & Function
+2. Genetics & Evolution
+3. Biomolecules (Carbohydrates, Lipids, Proteins)
+4. Human Physiology & Anatomy
+5. Plant Physiology & Biotechnology
+6. Ecology & Environmental Science
+7. Genetics & Evolution
+8. Biotechnology & Biochemistry
+9. Human Health & Disease
+10. Biotechnology & Biochemistry
+
+Best strategy: NCERT books (Class 11 & 12) ko thoroughly padho aur previous year question papers solve karo. Agar koi specific topic ya chapter samajh nahi aa raha, toh local KVK ya kisi teacher se help le sakte ho.","NEET ke liye Biology ka syllabus **NMC (National Testing Agency)** ki official list par bhi hai, jo aapko **NEET UG 2024** ke liye download kar sakte hain.
+
+Main live syllabus check nahi kar sakta, lekin aapko yeh official link dekhne mein madad kar sakta hoon:
+👉 **[NEET UG 2024 Biology Syllabus Download](https://neet.nic.in/)**
+
+**General Tips for NEET Biology:**
+1.  **Focus on NCERT:** 90% questions NCERT ke topics par hote hain.
+2.  **Important Chapters:**
+    *   Human Physiology (Blood, Heart, Respiratory System)
+    *   Human Reproduction & Reproductive Health
+    *   Genetics & Evolution
+    *   Ecology & Environment
+    *   Microbes in Human Life
+    *   Biotechnology
+3.  **Previous Year Questions (PYQs):** Yeh sabse important hai. Sirf 5-10 years ke PYQs se start karein.
+4.  **Study Material:**
+    *   **NCERT Textbook:** Sabse zaroori hai.
+    *   **NCERT Exemplar:** Questions ke sath padhna.
+    *   **Previous Year Questions (",,,,,,,,,,
+S051,agriculture,hinglish,"Mere chana mein pod borer lag gaya hai, koi safe upay batao.","Chane ke pods (pod borers) ko control karne ke liye kuch safe aur effective tareeke hain jo aap try kar sakte hain: 1. **Kamre se nikal dein:** Chane ki kamrein mein agar pods lag gaye hon, toh unhe turant chalne wale kamre ya khana (jaise chawal) ke paas rakhein taaki wo nahi jayein. 2. Is se pods kaatne ke chances badh jaate hain. 3. **Kamrein ki taraf dekhein:** Agar pods chane ke andar nahi bhi gaye par sirf kamrein (wall) mein lag gaye hon, toh wo ""pod borers"" nahi balki ek tarah ka virus hai jo kamre ko kharab kar sakta hai. 4. **Kamrein ki taraf na jayein:** Agar pods chane ke andar bhi nahi gaye, toh usse kabhi bhi khane ke paas na rakhein. Agar pods bah","Pod borer ke liye aap IPM (Integrated Pest Management) try karein:
+1. Neem oil spray karein ya neem cake ka use karein.
+2. Crop rotation karein taaki soil health bani rahe.
+3. Border par pheromone traps lagayein.
+4. Agar infestation zyada hai, toh local KVK ya agriculture officer se consult karein.
+Note: Exact pesticide dose ke liye expert ki salah zaroori hai.",,,,,,,,,,
+S052,daily,hinglish,Fridge mein khana kitne din tak safe rehta hai?,"Fridge mein khana safe rehta hai jab tak aap **24 ghante** tak fridge mein rakhte hain.
+
+Iske baad agar aap khana fridge se nikal kar 24 ghante tak rakhte hain, toh usme **bina refrigeration (cold storage)** ke khana safe nahi rehta.
+
+**Zaroori baatein:**
+*   **Safe Zone:** Fridge ke andar (0°C se -18°C tak) khana safe hai.
+*   **Danger Zone:** Fridge ke bahar (0°C se 5°C tak) khana **24 ghante** tak safe nahi rehta.
+*   **Emergency:** Agar aap kisi bhi jagah se khana nikal kar fridge se nikal kar 24 ghante tak rakhte hain, toh usme khana **unsafe** hai.
+
+**Kya karein?**
+*   Agar aap kisi bhi jagah se khana nikal kar fridge se nikal kar 24 ghante tak rakhte hain, toh usme khana **unsafe** hai.
+*   Agar aap kisi bhi jagah se khana nikal kar fridge se nikal kar 24 ghante tak rakhte hain, toh usme khana **unsafe** hai.
+*   Agar aap k","Fridge mein lagbhag 3 se 4 din tak khana safe rehta hai. Isse zyada der rakhne se khana kharab hone ka darr rehta hai, isliye utna hi store karein jitna zaroori ho.",,,,,,,,,,
+S053,agriculture,hinglish,Dhan mein urea kab aur kitna dena chahiye?,"Dhan mein urea dena ka sahi time aur amount depend karta hai ki aapka dhan kya hai (kya hai, kya hai, ya kya hai) aur kya kharidne wale kisan hain ya nahi.
+
+Main live data check nahi kar sakta, lekin kuch important baatein bata raha hoon jo aapko decide karne mein madad karenge:
+
+1.  **Kya hai, kya hai, ya kya hai (KHYK) ka dhyan rakhein:**
+    *   Agar dhan **kya hai** hai, toh urea ka use **nahi** karna chahiye. Isme khaas taur par urea ka use nahi hota.
+    *   Agar dhan **kya hai** hai, toh urea ka use **nahi** karna chahiye.
+    *   Agar dhan **kya hai** hai, toh urea ka use **nahi** karna chahiye.
+
+2.  **Kya hai, kya hai, ya kya hai (KHYK) ka dhyan rakhein:**
+    *   Agar dhan **kya hai** hai, toh urea ka use **nahi** karna chahiye.
+    *   Agar dhan **kya hai** hai, toh","Urea ka sahi istemal zaroori hai, lekin koi fixed quantity nahi hoti kyunki ye crop aur soil type par depend karta hai. Generally, per acre ya per season ke hisaab se dala jata hai. Sahi dose ke liye apne local KVK (Krishi Vigyan Kendra) ya agriculture officer se zaroor consult karein, kyunki wo aapki mitti aur fasal ke hisaab se sahi salah de sakte hain.",,,,,,,,,,
+S054,agriculture,hinglish,"Bhai, mere bhindi ke phool jhad rahe hain, kya karu?","Bhindi ke phool jhadne ke kai karan ho sakte hain, jaise pani ki kami, nutrients ki kami, ya keede/fungus ka attack. Pehle check karein ki mitti zyada geeli to nahi hai aur pani ka drainage sahi hai ya nahi. Agar aphids ya whiteflies dikh rahe hain, to neem oil spray try karein. Agar problem solve nahi hoti, to local KVK ya agriculture officer se consult karein.","Bhai, bhindi ke phool jhadne se pehle check karo ki kya kharab ho raha hai. 1. **Kharab ho raha hai ya nahi?** Agar phool kharab hain, toh seedha kharab hone ka karan dekho. Wo bata denge ki seedha kharab hone ka karan kya hai (jaise ki kharab ho raha hai ya nahi). *   Agar **nahi** hai, toh phool jhadne ka karan dekho. 2. **Jhadne ka karan kya ho sakta hai?** Wo bata denge ki seedha jhadne ka karan kya hai (jaise ki kharab ho raha hai ya nahi). *   Agar **nahi** hai, toh phool jhadne ka karan dekho. 3. **Kya karna chahiye?**",,,,,,,,,,
+S055,schemes,hi,आयुष्मान कार्ड कैसे बनवाएँ?,"आयुष्मान कार्ड बनवाने के लिए आप अपने नजदीकी CSC (Common Service Centre) या सरकारी अस्पताल/स्वास्थ्य केंद्र पर जा सकते हैं। वहां आपको आधार कार्ड, राशन कार्ड और मोबाइल नंबर की जरूरत होगी। आप 'PM-JAY' पोर्टल पर भी ऑनलाइन आवेदन कर सकते हैं। सटीक प्रक्रिया और पात्रता के लिए अपने स्थानीय स्वास्थ्य विभाग या CSC केंद्र से संपर्क करें।","यहाँ कुछ महत्वपूर्ण बातें हैं: 1. 2. **सूचना:** आपको एक **आवेदन फॉर्म** और **पैन कार्ड** (जो आपके पास होना चाहिए) की आवश्यकता होगी। 3. **समय:** आवेदन के बाद आपको **15 दिन** के भीतर कार्ड मिलने का सुझाव दिया जाता है। 4. **नोट:** यह जानकारी सामान्य रूप से दी गई है।
+
+नोट: 108 सिर्फ़ medical emergency के लिए है, इस काम के लिए नहीं।",,,,,,,,,,
+S056,schemes,hi,वृद्धावस्था पेंशन के लिए क्या कागज चाहिए?,"वृद्धावस्था पेंशन (Old Age Pension) के लिए आमतौर पर ये कागज चाहिए होते हैं:
+1. आधार कार्ड
+2. निवास प्रमाण पत्र (Address Proof)
+3. आय प्रमाण पत्र (Income Certificate)
+4. बैंक पासबुक की फोटोकॉपी
+5. पासपोर्ट साइज फोटो
+6. आयु प्रमाण पत्र (Age Proof)
+
+सटीक और अपडेटेड लिस्ट के लिए अपने नजदीकी CSC (Common Service Centre) या ग्राम पंचायत कार्यालय में संपर्क करें।","वृद्धावस्था पेंशन (PM-JAY) के लिए आपको **आधार कार्ड** और **पैन कार्ड** (जो आपके पास हो) की जरूरत होगी। यह पेंशन के लिए आवश्यक है क्योंकि यह योजना केवल वृद्धावस्था के बाद (60 वर्षों के बाद) शुरू होती है और इसके लिए आधार और पैन कार्ड की आवश्यकता होती है। **नोट:** *   यह जानकारी केवल सामान्य जानकारी के लिए है। *   अधिकृत जानकारी के लिए आप **Common Service Centre (CSC)** या **KVK** पर जाकर अपने आधार कार्ड और पैन कार्ड की जांच कर सकते हैं।
+
+नोट: 108 सिर्फ़ medical emergency के लिए है, इस काम के लिए नहीं।",,,,,,,,,,
+S057,daily,hi,आज का मौसम कैसा है?,"मैं इसका पक्का जवाब नहीं दे सकता। कृपया official portal, CSC या संबंधित कार्यालय से पुष्टि करें। 108 सिर्फ़ medical emergency के लिए है।","मैं आज का मौसम नहीं बता सकता क्योंकि मेरे पास लाइव डेटा या मौसम ऐप्स तक एक्सेस नहीं है। सटीक जानकारी के लिए आप अपने स्थानीय मौसम विभाग (Weather Department) या IMD की वेबसाइट/ऐप चेक करें। अगर आप किसी खास शहर या क्षेत्र के बारे में पूछ रहे हैं, तो वहां के स्थानीय मौसम केंद्र से अपडेट लेना सबसे सही रहेगा।",,,,,,,,,,
+S058,agriculture,hi,धान में पानी कब-कब देना चाहिए?,"धान की प्यास (पानी की कमी) के समय आप इसे **कभी-कभी** दे सकते हैं, लेकिन यह बहुत धीरे-धीरे होता है।
+
+**कब देना चाहिए:**
+*   **प्यास लगने पर:** अगर धान के पत्ते पतले हो जाएं और पत्तों के बीच का अंतर कम हो जाए, तो यह एक संकेत है कि पानी की कमी हो गई है।
+*   **पत्तों की गति:** पत्तों की गति धीमी हो जाए और पत्ते पतले हो जाएं।
+
+**कब नहीं देना चाहिए:**
+*   **पत्तों की गति तेज हो जाए:** अगर पत्तों की गति तेज हो जाए और पत्ते हल्के-हल्के हिल रहे हों, तो यह प्यास नहीं, बल्कि **प्यास की उपस्थिति** (Water Stress) का संकेत है। इसमें पानी की कमी नहीं है, बल्कि पानी की उपलब्धता कम है।
+*   **पत्तों की रंग:** अगर पत्तों का रंग हल्का-हल्का पीला हो जाए, तो यह भी प्यास का संकेत है।
+
+**सुझाव:**
+*   ध","धान में पानी देने का समय फसल की किस्म और मौसम पर निर्भर करता है। आम तौर पर:
+- रोपाई के समय: हल्की सिंचाई
+- बढ़ते समय: मिट्टी की नमी के अनुसार (आमतौर पर 10-15 दिन के अंतराल पर)
+- कटाई से पहले: पानी देना बंद कर दें
+
+सटीक समय और मात्रा के लिए अपने स्थानीय कृषि विज्ञान केंद्र (KVK) या कृषि अधिकारी से सलाह लें, क्योंकि हर क्षेत्र की मिट्टी और जलवायु अलग होती है।",,,,,,,,,,
+S059,agriculture,hinglish,Fasal bima ke liye crop loss ka photo kaise lein?,"Fasal bima ke liye photo lene ka simple tarika:
+1. Crop loss ka photo clear aur natural light mein lein.
+2. Damage ke specific areas (jaise pattiya, stem, ya pura plant) ko highlight karein.
+3. Date aur location zaroor mention karein.
+4. Photo ko high resolution mein save karein.
+
+Agar aapke paas smartphone hai, toh 'Google Lens' ya 'Adobe Scan' jaise apps use karke photos ko document format mein convert kar sakte hain. Photo ke saath local agriculture officer ya CSC center se verify karwana behtar rahega.","Fasal Bima Yojana (PMFBY) ke liye loss ka photo lene ke baare mein kuch zaroori baatein:
+
+1.  **Official Portal:** Sabse pehle, **PMFBY portal** (www.pmfbypolicy.gov.in) par ja kar apne registered farmer account se login karein. Wahan ""Claim"" section mein jaakar loss details submit karein.
+2.  **Photo Format:** Loss photo submit karne ke liye aapko **JPG** ya **PNG** format mein photo chahiye hogi.
+3.  **Quality:** Photo mein crop ki **dam ki taraf (affected part)** clearly dikha honi chahiye. Background thoda clear hona chahiye taaki aapki identity aur location bhi check ho sake.
+4.  **Documents:** Photo ke saath aapko apne **Kisan Card**, **Land Record (Khasra)**, aur **Khasra Number** bhi submit karna padta hai.
+5.  **Verification:** Agar photo reject ho jaye, toh aapko kisi **KVK (Krishi Vigyan Kendra)** ya **Kisan Vikas Patra** se jaakar crop ki damage ko expert se check karwaya ja sakta hai.
+
+**Note:** Aapke paas koi live data ya specific loss amount nahi hai",,,,,,,,,,
+S060,education,hinglish,Newton ke teen laws ko Hinglish mein samjhao.,"Newton ke teen laws ye hain:
+1. First Law: Inertia (har object apni state mein aane par aage badhta hai jab tak koi force na ho).
+2. Second Law: Force = mass × acceleration (F = ma).
+3. Third Law: Har action ka ek equal aur opposite reaction hota hai.
+Simple words mein: Pehla law movement ko explain karta hai, dusra force aur mass ke relation ko, aur teesra forces ke interaction ko.","Newton ke 3 laws (Newton's Laws of Motion) sabse basic physics ke hisaab se hain. Yeh samajhne ke liye yehi simple examples dekh sakte hain:
+
+**1. Newton ke 1st Law (Law of Inertia)**
+*   **Hindi:** Ek cheez (jaise car) tez gir rahi hai, toh aapne door se chhod diya. Car girne shuru hui, aap bhi girne lagte hain kyunki aapne force nahi lagayi. Agar aapne door se chhod diya aur car girne shuru hui, toh aap bhi girne lagte hain kyunki aapne force nahi lagayi.
+*   **Hinglish:** Jab ek cheez tez gir rahi hai, toh aapne door se chhod diya. Car girne shuru hui, aap bhi girne lagte hain kyunki aapne force nahi lagayi. Agar aapne door se chhod diya aur car girne shuru hui, toh aap bhi girne lagte hain kyunki aapne force nahi lagayi.
+*   **Sach:** Iska matlab hai jab aap ek cheez ke saath tez gir rahi hai, toh aapne door se chhod",,,,,,,,,,
