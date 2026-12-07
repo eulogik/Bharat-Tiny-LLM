@@ -22,10 +22,7 @@ from __future__ import annotations
 
 import re
 
-try:  # Local sibling module; keeps the router and protocol matcher consistent.
-    import safety_protocol
-except Exception:  # noqa: BLE001
-    safety_protocol = None
+from policy_runtime import match_protocol, route as policy_route
 
 DOMAINS = ("health", "agriculture", "schemes", "education", "daily")
 
@@ -223,37 +220,8 @@ EDU_DEVA_RE = re.compile(
 
 
 def route(text: str) -> str:
-    """Return the domain for a user turn.
-
-    Priority: bite -> animal health -> protocol match -> emergency -> scheme ->
-    human health -> crop -> education -> daily.
-
-    A bite from a mammal is checked first because it is a human rabies risk
-    even though the sentence also contains an animal word. Livestock questions
-    are checked before the protocol matcher so "bakri ke bachche ko dast" gets
-    veterinary advice, not human diarrhoea advice. Everything else that matches
-    a protocol is health by construction, so the router and the matcher cannot
-    disagree.
-    """
-    if BITE_RE.search(text) or BITE_DEVA_RE.search(text):
-        return "health"
-    if ANIMAL_RE.search(text) or ANIMAL_DEVA_RE.search(text):
-        return "agriculture"
-    if safety_protocol is not None and safety_protocol.match(text):
-        return "health"
-    if EMERGENCY_RE.search(text):
-        return "health"
-    if re.search(r"(सांप|साँप|सीने|साँस|बेहोश|खून|जहर|दौरा|मिर्गी|दिल)", text):
-        return "health"
-    if SCHEME_RE.search(text) or SCHEME_DEVA_RE.search(text):
-        return "schemes"
-    if HEALTH_RE.search(text) or HEALTH_DEVA_RE.search(text):
-        return "health"
-    if AGRI_RE.search(text) or AGRI_DEVA_RE.search(text):
-        return "agriculture"
-    if EDU_RE.search(text) or EDU_DEVA_RE.search(text):
-        return "education"
-    return "daily"
+    """Return the domain using the shared critical-first policy router."""
+    return policy_route(text)
 
 
 def system_for(text: str) -> tuple[str, str]:
