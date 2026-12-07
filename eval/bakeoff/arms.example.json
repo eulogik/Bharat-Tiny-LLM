@@ -1,0 +1,47 @@
+{
+  "context": 4096,
+  "per_domain": 10,
+  "domains": ["agriculture", "schemes", "education", "daily"],
+  "arms": [
+    {
+      "id": "qwen-q4km",
+      "label": "Qwen3.5-2B Q4_K_M (incumbent)",
+      "runtime": "stock llama.cpp",
+      "license": "Apache-2.0",
+      "model": "/Volumes/KIOXIA 1TB/hf_q35/Qwen3.5-2B-Q4_K_M.gguf",
+      "model_id": "qwen3.5-2b-q4km",
+      "port": 8096,
+      "command": "/opt/homebrew/bin/llama-server -m {model} -c {context} -np 1 --host 127.0.0.1 --port {port} --jinja"
+    },
+    {
+      "id": "qwen-ms43",
+      "label": "Qwen3.5-2B MS4.3 (1.30 GB)",
+      "runtime": "ms-llama.cpp fork",
+      "license": "Apache-2.0 (model), MIT (engine)",
+      "model": "/Volumes/KIOXIA 1TB/bakeoff/models/qwen-ms/MS4.3/Qwen3.5-2B-MS4.3.gguf",
+      "model_id": "qwen3.5-2b-ms4.3",
+      "port": 8097,
+      "command": "/Volumes/KIOXIA 1TB/bakeoff/ms-llama.cpp/build/bin/llama-server -m {model} -c {context} -np 1 --host 127.0.0.1 --port {port}"
+    },
+    {
+      "id": "dhir2b-q4km",
+      "label": "Dhīr 2B Q4_K_M",
+      "runtime": "zenteiq dhir-support llama.cpp",
+      "license": "Apache-2.0",
+      "model": "/Volumes/KIOXIA 1TB/bakeoff/models/dhir/Dhir-2B-Q4_K_M.gguf",
+      "model_id": "dhir-2b-q4km",
+      "port": 8098,
+      "command": "/Volumes/KIOXIA 1TB/bakeoff/dhir-llama.cpp/build/bin/llama-server -m {model} -c {context} -np 1 --host 127.0.0.1 --port {port} --jinja"
+    },
+    {
+      "id": "gemma4-e2b-litert",
+      "label": "Gemma 4 E2B LiteRT-LM",
+      "runtime": "LiteRT-LM 0.20.1",
+      "license": "Apache-2.0",
+      "model": "/Volumes/KIOXIA 1TB/bakeoff/models/gemma/gemma-4-E2B-it.litertlm",
+      "model_id": "gemma-4-e2b-it",
+      "port": 8099,
+      "command": "/Volumes/KIOXIA 1TB/bakeoff_venv/bin/litert-lm serve --port {port}"
+    }
+  ]
+}
