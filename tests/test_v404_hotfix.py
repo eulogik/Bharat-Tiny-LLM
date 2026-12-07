@@ -128,6 +128,16 @@ import rag_ask
 
 
 class TestHotfixArtifacts(unittest.TestCase):
+    def test_deploy_card_copies_match_canonical(self) -> None:
+        canonical = (ROOT / "data/v4/cards/cards.jsonl").read_bytes()
+        for relative in (
+            "data/v4/benchmark_release/cards.jsonl",
+            "data/v4/hf_model_repo/cards.jsonl",
+            "spaces/bharat-tiny-llm-v4-demo/cards.jsonl",
+        ):
+            with self.subTest(path=relative):
+                self.assertEqual((ROOT / relative).read_bytes(), canonical)
+
     def test_pm_kisan_card_is_corrected(self) -> None:
         cards = [json.loads(line) for line in (ROOT / "data/v4/cards/cards.jsonl").read_text().splitlines() if line.strip()]
         card = next(card for card in cards if card["id"] == "scheme-pm-kisan")
