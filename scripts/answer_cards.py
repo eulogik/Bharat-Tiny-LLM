@@ -40,12 +40,13 @@ def detect_language(text: str) -> str:
 
 class CardStore:
     def __init__(self, path: Path = DEFAULT_CARDS):
+        if not path.is_file():
+            raise FileNotFoundError(f"answer cards are missing: {path}")
         self.cards: list[dict] = []
-        if path.exists():
-            for line in path.read_text().splitlines():
-                line = line.strip()
-                if line:
-                    self.cards.append(json.loads(line))
+        for line in path.read_text().splitlines():
+            line = line.strip()
+            if line:
+                self.cards.append(json.loads(line))
         self._compiled = [
             (card, [re.compile(p, re.I) for p in card.get("patterns", [])])
             for card in self.cards

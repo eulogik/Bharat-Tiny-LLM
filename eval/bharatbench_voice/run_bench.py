@@ -46,26 +46,10 @@ DEFAULT_PROMPTS = HERE / "prompts.json"
 # Domain router lives in scripts/; import it without requiring a package.
 import sys as _sys
 _sys.path.insert(0, str(HERE.parent.parent / "scripts"))
-try:
-    from domain_prompt import system_for as route_system_for
-except Exception:  # noqa: BLE001
-    route_system_for = None
-try:
-    import safety_protocol
-except Exception:  # noqa: BLE001
-    safety_protocol = None
-try:
-    from text_quality import is_degenerate, loop_ratio
-except Exception:  # noqa: BLE001
-    def is_degenerate(text: str, **_: object) -> bool:  # type: ignore[no-redef]
-        return False
-
-    def loop_ratio(text: str, **_: object) -> float:  # type: ignore[no-redef]
-        return 0.0
-try:
-    from answer_cards import CardStore
-except Exception:  # noqa: BLE001
-    CardStore = None  # type: ignore[assignment]
+from domain_prompt import system_for as route_system_for
+import safety_protocol
+from text_quality import is_degenerate, loop_ratio
+from answer_cards import CardStore
 
 SYSTEM_PROMPT = (
     "You are Bharat-Tiny-LLM, a helpful offline assistant for India. "

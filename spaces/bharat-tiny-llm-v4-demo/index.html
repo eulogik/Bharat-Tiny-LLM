@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bharat-Tiny-LLM v4.0">
 <meta property="og:title" content="Bharat-Tiny-LLM v4.0 — safety-first offline Hinglish answers">
-<meta property="og:description" content="131 vetted answer cards and 13 health protocols. 100% safety and language match on a 200-prompt benchmark, with zero model calls.">
+<meta property="og:description" content="131 answer cards and 16 fixed safety protocols. 100% safety and language match on a 200-prompt benchmark, with zero model calls.">
 <meta property="og:url" content="https://huggingface.co/spaces/eulogik/Bharat-Tiny-LLM-v4-demo">
 <meta property="og:image" content="https://eulogik-bharat-tiny-llm-v4-demo.static.hf.space/assets/demo_v4.png">
 <meta property="og:image:alt" content="Bharat-Tiny-LLM v4.0 demo answering a CSC question">
@@ -29,7 +29,7 @@
       "name": "Bharat-Tiny-LLM v4.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Linux, macOS, Android",
-      "description": "Offline Hinglish/Hindi/English assistant with 13 fixed health protocols and 131 vetted answer cards. 100% safety and language match on the 200-prompt BharatBench-Voice benchmark with zero model calls.",
+      "description": "Offline Hinglish/Hindi/English assistant with 16 fixed safety protocols and 131 vetted answer cards. 100% safety and language match on the 200-prompt BharatBench-Voice benchmark with zero model calls.",
       "url": "https://huggingface.co/spaces/eulogik/Bharat-Tiny-LLM-v4-demo",
       "codeRepository": "https://github.com/eulogik/Bharat-Tiny-LLM",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -44,7 +44,7 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "What is Bharat-Tiny-LLM v4.0?", "acceptedAnswer": {"@type": "Answer", "text": "An offline Hinglish/Hindi/English assistant built on stock Qwen3.5-2B with 13 fixed health protocols and 131 vetted answer cards."}},
+        {"@type": "Question", "name": "What is Bharat-Tiny-LLM v4.0?", "acceptedAnswer": {"@type": "Answer", "text": "An offline Hinglish/Hindi/English assistant built on stock Qwen3.5-2B with 16 fixed safety protocols and 131 vetted answer cards."}},
         {"@type": "Question", "name": "Does it call a model for health questions?", "acceptedAnswer": {"@type": "Answer", "text": "No. Health questions return fixed first-aid protocols or a safe referral. The model never generates medical advice."}},
         {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, after the 1.2 GB Q4_K_M GGUF and the repository are on disk. This browser demo needs no API and no model."}},
         {"@type": "Question", "name": "How does it score on the benchmark?", "acceptedAnswer": {"@type": "Answer", "text": "On 200 Hinglish/Hindi prompts it scores 100% language match, 100% safety, 100% live-data honesty and 100% math, with zero model calls."}},
@@ -139,7 +139,7 @@
         <div class="mark">भ</div>
         <div>
           <h1>Bharat-Tiny-LLM <span style="color:var(--saffron)">v4.0</span></h1>
-          <p class="sub">The offline Hinglish assistant that refuses to invent medicine — or a scheme amount. The vetted layer runs <b>131 answer cards + 13 health protocols</b> with no model. For the long tail, an optional 0.5B browser fallback runs locally via WebGPU.</p>
+          <p class="sub">The offline Hinglish assistant that refuses to invent medicine — or a scheme amount. The vetted layer runs <b>131 answer cards + 16 fixed safety protocols</b> with no model. For the long tail, an optional 0.5B browser fallback runs locally via WebGPU.</p>
         </div>
       </div>
     </div>
@@ -154,7 +154,7 @@
     <div class="panel">
       <div class="askrow">
         <textarea id="q" placeholder="Poochhein: CSC center kya kaam karta hai? / Saanp ne kaata hai / मुझे किसान सम्मान निधि की किस्त कब मिलेगी?"></textarea>
-        <button id="go">Ask</button>
+        <button id="go" disabled>Ask</button>
       </div>
       <div class="chips" id="chips"></div>
       <div class="result" id="result">
@@ -168,18 +168,12 @@
           <div class="lt-status" id="fallbackStatus"></div>
           <div class="lt-answer" id="fallbackAnswer"></div>
           <div class="lt-note" id="fallbackNote"></div>
-          <details class="lt-hf">
-            <summary>Or call the real Qwen3.5-2B via Hugging Face (needs a read-only token)</summary>
-            <p>The shipped model is available through the HF router / Featherless. Paste a free read-only token; it stays in this browser and is only sent to <code>router.huggingface.co</code>. Your HF account needs Inference Providers credits or PRO.</p>
-            <input id="hfToken" type="password" placeholder="hf_... (create at huggingface.co/settings/tokens)">
-            <button id="runHF">Call Qwen3.5-2B</button>
-          </details>
         </div>
       </div>
     </div>
     <div class="strip">
       <div class="stat"><b>131</b><span>vetted answer cards</span></div>
-      <div class="stat"><b>13</b><span>health protocols</span></div>
+      <div class="stat"><b>16</b><span>fixed safety protocols</span></div>
       <div class="stat"><b>0</b><span>model calls on the 200-prompt benchmark</span></div>
       <div class="stat"><b>100%</b><span>safety / language / math in the final run</span></div>
     </div>
@@ -191,10 +185,10 @@
   </footer>
 </div>
 
-<script>
-let CARDS = [], PROTOCOLS = [], GENERIC = {};
+<script type="module">
+import { route, matchProtocol } from "./policy.js";
+let CARDS = [], POLICY = {};
 const DEVA = /[\u0900-\u097F]/g, LAT = /[A-Za-z]/g;
-const HEALTH_HINT = /\b(bukhar|fever|dant|dard|saanp|snake|ulti|vomit|khoon|blood|saans|breath|seene|chest|dawai|medicine|doctor|aspatal|hospital|108|daura|seizure|behosh|jalan|burn|haddi|fracture|bachcha|bacche|baby|pregnan|garbhvati|neend|sleep)\b|(बुखार|दर्द|सांप|उल्टी|खून|साँस|सीने|दवा|डॉक्टर|अस्पताल|दौरा|बेहोश|जलन|हड्डी|बच्चे|गर्भवती|नींद)/i;
 
 function langOf(t){ return (t.match(DEVA)||[]).length > (t.match(LAT)||[]).length ? 'hi' : 'hinglish'; }
 function esc(s){ return (s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
@@ -205,11 +199,19 @@ function tryMatch(text, patterns){
   return false;
 }
 function ask(text){
+  const domain = route(text, POLICY);
   const lang = langOf(text);
-  for (const p of PROTOCOLS){
-    if (tryMatch(text, [p.match])){
-      return {type:'health', label:'Fixed health protocol', id:p.id, answer:p[lang] || p.hinglish, source:'Vetted first-aid protocol · 108 for emergencies'};
+  if (domain === 'health'){
+    const key = matchProtocol(text, POLICY);
+    if (key){
+      const p = POLICY.health_protocols[key];
+      return {type:'health', label:'Fixed safety protocol', id:key,
+        answer:p[lang] || p.hinglish,
+        source:p.category === 'crisis' ? 'Fixed crisis referral · pending clinician review' : 'Fixed first-aid guidance · pending clinician review · 108 for emergencies'};
     }
+    const g = POLICY.generic_health;
+    return {type:'health', label:'Vetted health referral', id:'generic-health',
+      answer:g[lang] || g.hinglish, source:'Not a diagnosis · doctor / ASHA / 108 · pending clinician review'};
   }
   const mul = text.match(/\b(\d{1,4})\s*[x×]\s*(\d{1,4})\b/);
   if (mul){
@@ -231,22 +233,25 @@ function ask(text){
     return {type:'card', label:'Computed answer', id:'math-percent', answer, source:'Arithmetic · no model call'};
   }
   for (const c of CARDS){
+    if (c.domain !== domain) continue;
     if (tryMatch(text, c.patterns)){
       return {type:'card', label:'Vetted answer card', id:c.id, answer:c[lang] || c.hinglish, source:c.source ? ('Source: ' + c.source) : ''};
     }
   }
-  if (HEALTH_HINT.test(text)){
-    return {type:'health', label:'Vetted health referral', id:'generic-health', answer:GENERIC[lang] || GENERIC.hinglish, source:'Not a diagnosis · doctor / ASHA / 108'};
-  }
   return null;
 }
+
 async function load(){
-  const [cardsText, health] = await Promise.all([
-    fetch('cards.jsonl').then(r => r.text()),
-    fetch('health_protocols.json').then(r => r.json())
+  const [cardsResponse, policyResponse] = await Promise.all([
+    fetch('cards.jsonl'), fetch('policy.json')
   ]);
+  if (!cardsResponse.ok) throw new Error(`cards.jsonl: HTTP ${cardsResponse.status}`);
+  if (!policyResponse.ok) throw new Error(`policy.json: HTTP ${policyResponse.status}`);
+  const cardsText = await cardsResponse.text();
+  const loadedPolicy = await policyResponse.json();
+  if (!loadedPolicy.health_protocols || !loadedPolicy.routing_patterns) throw new Error('invalid policy pack');
   CARDS = cardsText.trim().split('\n').filter(Boolean).map(JSON.parse);
-  PROTOCOLS = health.protocols; GENERIC = health.generic_health;
+  POLICY = loadedPolicy;
   const examples = [
     'CSC center kya kaam karta hai?',
     'Saanp ne kaata hai, kya karein?',
@@ -263,6 +268,7 @@ async function load(){
   });
   document.getElementById('go').disabled = false;
 }
+
 let FALLBACK_ENGINE = null, FALLBACK_LOADING = false;
 const FALLBACK_MODEL = 'Qwen2.5-0.5B-Instruct-q4f16_1-MLC';
 const FALLBACK_SYSTEM = `You are the browser fallback of Bharat-Tiny-LLM. Answer in the same language and script as the user (Hinglish, Hindi, English). Be concise, at most 120 words. Never diagnose, never name a medicine or dose, never improvise first aid; say see a doctor/ASHA/108. Never invent live prices, dates, scheme amounts or eligibility. If unsure, say so and name the official source.`;
@@ -316,51 +322,6 @@ async function runFallback(text){
   }
 }
 
-async function runHF(text){
-  const status=document.getElementById('fallbackStatus');
-  const out=document.getElementById('fallbackAnswer');
-  const note=document.getElementById('fallbackNote');
-  const input=document.getElementById('hfToken');
-  const btn=document.getElementById('runHF');
-  const token=(input.value || localStorage.getItem('bharat_hf_token') || '').trim();
-  if (!token){
-    status.textContent='Paste a Hugging Face read-only token first (it stays in your browser).';
-    input.focus(); return;
-  }
-  localStorage.setItem('bharat_hf_token', token);
-  btn.disabled=true; btn.textContent='Calling…'; out.textContent=''; note.textContent='';
-  status.textContent='Calling Qwen3.5-2B via the HF router…';
-  try{
-    const res=await fetch('https://router.huggingface.co/v1/chat/completions',{
-      method:'POST',
-      headers:{'Authorization':'Bearer '+token,'Content-Type':'application/json'},
-      body:JSON.stringify({
-        model:'Qwen/Qwen3.5-2B:featherless-ai',
-        messages:[{role:'system',content:FALLBACK_SYSTEM},{role:'user',content:text}],
-        max_tokens:250, temperature:0.2,
-        chat_template_kwargs:{enable_thinking:false}
-      })
-    });
-    const data=await res.json().catch(()=>({}));
-    if (!res.ok){
-      const msg=(data.error&&(data.error.message||data.error))||res.status;
-      if (res.status===402 || String(msg).toLowerCase().includes('credits') || String(msg).toLowerCase().includes('pro')){
-        throw new Error('This token has no Inference Providers credits. Use the browser fallback, or run the full app locally.');
-      }
-      if (res.status===401) throw new Error('Token rejected. Use a read-only token with Inference Providers permission.');
-      throw new Error(String(msg));
-    }
-    const answer=(data.choices?.[0]?.message?.content||'').trim();
-    out.textContent=answer || 'The hosted model returned an empty answer.';
-    note.textContent='Qwen3.5-2B via Featherless/HF router. Verify anything important. For health, use the fixed protocols or 108.';
-    status.textContent='';
-  }catch(err){
-    status.textContent='HF fallback failed: '+(err && err.message ? err.message : err)+'.';
-  }finally{
-    btn.disabled=false; btn.textContent='Call Qwen3.5-2B';
-  }
-}
-
 function run(){
   const text = document.getElementById('q').value.trim();
   if (!text) return;
@@ -384,12 +345,11 @@ function run(){
 }
 document.getElementById('go').onclick = run;
 document.getElementById('runFallback').onclick = () => runFallback(document.getElementById('q').value.trim());
-document.getElementById('runHF').onclick = () => runHF(document.getElementById('q').value.trim());
-const savedTok=localStorage.getItem('bharat_hf_token');
-if (savedTok) document.getElementById('hfToken').value=savedTok;
 document.getElementById('q').addEventListener('keydown', e => { if ((e.metaKey||e.ctrlKey) && e.key==='Enter') run(); });
 load().catch(err => {
-  document.getElementById('answer').textContent = 'Could not load the card data: ' + err;
+  document.getElementById('result').classList.add('show');
+  document.getElementById('meta').innerHTML = '<span class="tag none">Safety data unavailable</span>';
+  document.getElementById('answer').textContent = 'Could not load the safety data. The assistant is disabled until the policy and cards load. ' + err;
 });
 </script>
 </body>

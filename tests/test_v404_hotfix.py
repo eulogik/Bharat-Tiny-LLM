@@ -122,7 +122,7 @@ import rag_ask
     def test_browser_fails_closed(self) -> None:
         html = (ROOT / "spaces/bharat-tiny-llm-v4-demo/index.html").read_text()
         self.assertIn('id="go" disabled', html)
-        self.assertGreaterEqual(html.count("response.ok"), 2)
+        self.assertGreaterEqual(html.count(".ok"), 2)
         self.assertIn("policy.json", html)
         self.assertIn("Could not load the safety data", html)
 

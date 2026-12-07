@@ -43,23 +43,10 @@ DEFAULT_KB = HERE / "data/v4/kb/kb.jsonl"
 
 # Local system layers: domain router + fixed critical-health protocols.
 sys.path.insert(0, str(HERE / "scripts"))
-try:
-    from domain_prompt import system_for as route_system_for
-except Exception:  # noqa: BLE001
-    route_system_for = None
-try:
-    import safety_protocol
-except Exception:  # noqa: BLE001
-    safety_protocol = None
-try:
-    from text_quality import is_degenerate, loop_ratio
-except Exception:  # noqa: BLE001
-    is_degenerate = lambda text, **_: False  # type: ignore[assignment]
-    loop_ratio = lambda text, **_: 0.0  # type: ignore[assignment]
-try:
-    from answer_cards import CardStore
-except Exception:  # noqa: BLE001
-    CardStore = None  # type: ignore[assignment]
+from domain_prompt import system_for as route_system_for
+import safety_protocol
+from text_quality import is_degenerate, loop_ratio
+from answer_cards import CardStore
 
 SYSTEM_PROMPT = (
     "You are Bharat-Tiny-LLM, a helpful offline assistant for India. "
