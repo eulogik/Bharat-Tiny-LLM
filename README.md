@@ -238,8 +238,10 @@ a 1.0 GB Apache-2.0 GGUF that runs offline.
 
 ## 📜 License
 
-Apache 2.0. Base model [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B)
-(Apache 2.0). v3 is legacy and remains Apache 2.0.
+Code, the GGUF conversion and the shipped model weights are Apache-2.0;
+upstream Qwen attribution is preserved in `NOTICE.md`. Answer cards, health/
+crisis protocols, benchmark prompts and runs are CC-BY-4.0 as described in
+`data/PROVENANCE.md`. Legacy v3 remains Apache-2.0 code/weights.
 
 ## 📖 Citation
 

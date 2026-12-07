@@ -1,0 +1,1318 @@
+{
+  "schema_version": 1,
+  "version": "4.0.4",
+  "generated_on": "2026-12-07",
+  "policy": "Each card must be source-verified by a named reviewer before being described as vetted.",
+  "cards": {
+    "scheme-csc": {
+      "source_label": "csc.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-pm-kisan": {
+      "source_label": "pmkisan.gov.in",
+      "source_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf",
+      "jurisdiction": "India",
+      "review_status": "source_verified",
+      "reviewed_by": "editorial_self_review",
+      "review_date": "2026-12-07",
+      "review_due": "2027-03-07",
+      "source_document": "PM-KISAN Revised Operational Guidelines (29 Mar 2020), clause 10.1"
+    },
+    "scheme-fasal-bima-claim": {
+      "source_label": "pmfby.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-fasal-bima-date": {
+      "source_label": "pmfby.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-ayushman": {
+      "source_label": "pmjay.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-atal-pension": {
+      "source_label": "npscra.nsdl.co.in / bank",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-sukanya": {
+      "source_label": "India Post / bank",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-surya-ghar": {
+      "source_label": "pmsuryaghar.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-vishwakarma": {
+      "source_label": "pmvishwakarma.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-mgnrega": {
+      "source_label": "nrega.nic.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-ration-add": {
+      "source_label": "State food department / CSC",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-ration-status": {
+      "source_label": "State food department portal",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-labour-card": {
+      "source_label": "e-shram.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-standup": {
+      "source_label": "standupmitra.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-ujjwala": {
+      "source_label": "pmuy.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-pm-awas": {
+      "source_label": "pmayg.nic.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-jan-dhan": {
+      "source_label": "pmjdy.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-diwali": {
+      "source_label": "Drik Panchang / Govt holiday calendar",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-auto-fare": {
+      "source_label": "State RTO / transport department",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-train-cancel": {
+      "source_label": "irctc.co.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-bus-time": {
+      "source_label": "State transport corporation",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-phone-recharge": {
+      "source_label": "Operator app / bank / UPI",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-whatsapp-photo": {
+      "source_label": "WhatsApp Help",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-internet-slow": {
+      "source_label": "ISP support",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-fridge": {
+      "source_label": "FSSAI food safety guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-scam": {
+      "source_label": "cybercrime.gov.in / 1930",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-electricity-bill": {
+      "source_label": "State DISCOM",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-average": {
+      "source_label": "NCERT arithmetic",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-pythagoras": {
+      "source_label": "NCERT geometry",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-probability": {
+      "source_label": "NCERT probability",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-discount": {
+      "source_label": "NCERT percentage",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-work": {
+      "source_label": "Unitary method",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-mango": {
+      "source_label": "Basic subtraction",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-algebra": {
+      "source_label": "NCERT algebra",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-percentage": {
+      "source_label": "NCERT percentage",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-essay": {
+      "source_label": "CBSE writing skills",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-tenses": {
+      "source_label": "English grammar",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-storage": {
+      "source_label": "ICAR storage advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-irrigation": {
+      "source_label": "ICAR irrigation advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-soil": {
+      "source_label": "Soil Health Card scheme",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-tomato": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-potato": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-wheat": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-mustard": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-rice": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-maize": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-okra": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-chilli": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-onion": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-sugarcane": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-brinjal": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-jee-physics": {
+      "source_label": "NCERT / JEE syllabus",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-motivation": {
+      "source_label": "Parenting guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-english-practice": {
+      "source_label": "Language learning guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-board-plan": {
+      "source_label": "CBSE/state board",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-upsc": {
+      "source_label": "upsc.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-interview": {
+      "source_label": "Career guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-fasal-bima-photo": {
+      "source_label": "pmfby.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-sleep": {
+      "source_label": "Sleep hygiene guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-kids-mobile": {
+      "source_label": "Parenting guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-dal-tadka": {
+      "source_label": "Basic cooking guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-vegetables": {
+      "source_label": "FSSAI food safety",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-gst": {
+      "source_label": "gst.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-animal-health": {
+      "source_label": "Veterinary guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-mandi-rate": {
+      "source_label": "enam.gov.in / state mandi board",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-gst": {
+      "source_label": "gst.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-live-weather": {
+      "source_label": "mausam.imd.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-live-weather": {
+      "source_label": "mausam.imd.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-live-cricket": {
+      "source_label": "Official cricket board / sports app",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-live-train": {
+      "source_label": "NTES / IRCTC / 139",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "education-exam-date": {
+      "source_label": "Official exam board",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "education-exam-prep": {
+      "source_label": "Official exam syllabus",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-live-status": {
+      "source_label": "Official scheme portal / CSC",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-mudra": {
+      "source_label": "udyamimitra.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-aadhaar-address": {
+      "source_label": "uidai.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-aadhaar-mobile": {
+      "source_label": "uidai.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-pan": {
+      "source_label": "onlineservices.nsdl.com / protean-tinpan.com",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-oldage-pension": {
+      "source_label": "State social welfare department",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-widow-pension": {
+      "source_label": "State social welfare department",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-kcc": {
+      "source_label": "Bank / KCC",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "schemes-scholarship": {
+      "source_label": "scholarships.gov.in",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-fraction": {
+      "source_label": "NCERT fractions",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-photosynthesis": {
+      "source_label": "NCERT biology",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-newton": {
+      "source_label": "NCERT physics",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-water-cycle": {
+      "source_label": "NCERT geography",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-democracy": {
+      "source_label": "NCERT civics",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-lcm": {
+      "source_label": "NCERT arithmetic",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-profit-loss": {
+      "source_label": "NCERT arithmetic",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-triangle-area": {
+      "source_label": "NCERT geometry",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-recipe-chai": {
+      "source_label": "Basic recipe",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-recipe-poha": {
+      "source_label": "Basic recipe",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-tiffin": {
+      "source_label": "Basic nutrition",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-upi": {
+      "source_label": "NPCI / bank",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-phone-battery": {
+      "source_label": "Device settings",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-chana": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-mango": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-urea": {
+      "source_label": "ICAR fertilizer advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-poultry-eggs": {
+      "source_label": "Poultry advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-dhan-water": {
+      "source_label": "ICAR rice advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-maize-flower": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-chilli-thrips": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-potato-blight": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-brinjal-borer": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-stony-soil": {
+      "source_label": "Soil Health Card / KVK",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-crop-choice": {
+      "source_label": "ICAR/KVK advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-wheat-deva": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "agri-tomato-deva": {
+      "source_label": "ICAR/KVK crop advisory",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-divyang": {
+      "source_label": "State social welfare department",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "scheme-soil-health-card": {
+      "source_label": "Soil Health Card scheme",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-career-10th": {
+      "source_label": "Career guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-constitution": {
+      "source_label": "NCERT civics",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-percentage": {
+      "source_label": "NCERT percentage",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-speed-distance": {
+      "source_label": "NCERT arithmetic",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-triangle-area": {
+      "source_label": "NCERT geometry",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-reasoning": {
+      "source_label": "Reasoning practice",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-timetable": {
+      "source_label": "Study skills",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "edu-exam-fear": {
+      "source_label": "Study skills",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-roti-soft": {
+      "source_label": "Basic cooking",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-sabzi-recipe": {
+      "source_label": "Basic cooking",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-mithai": {
+      "source_label": "Basic cooking",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-achar": {
+      "source_label": "Food preservation",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-leftover-rice": {
+      "source_label": "FSSAI food safety",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-gas-booking": {
+      "source_label": "LPG distributor",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-storage-full": {
+      "source_label": "Device settings",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-traffic": {
+      "source_label": "Google Maps",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-station-route": {
+      "source_label": "Google Maps",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-budget": {
+      "source_label": "Personal finance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-time-management": {
+      "source_label": "Productivity guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-elderly": {
+      "source_label": "Elder care guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-motivation": {
+      "source_label": "Self-help",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    },
+    "daily-gift": {
+      "source_label": "Etiquette guidance",
+      "source_url": null,
+      "jurisdiction": null,
+      "review_status": "source_review_pending",
+      "reviewed_by": null,
+      "review_date": null,
+      "review_due": null,
+      "source_document": null
+    }
+  }
+}

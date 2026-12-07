@@ -348,9 +348,12 @@ The editorial review captures actual usability.
 
 ## 📜 License
 
-Apache-2.0, following [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B). The
-router, health protocols, answer cards, guards and benchmark are original work
-under the same license.
+Code and the GGUF conversion are Apache-2.0, following
+[Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B); upstream Alibaba Cloud
+attribution is preserved in `NOTICE.md`. The health/crisis protocols, answer
+cards, benchmark prompts and runs are CC-BY-4.0 as documented in
+`data/PROVENANCE.md` and `data/v4/benchmark_release/LICENSE`. The router and
+guards are Apache-2.0.
 
 ---
 
