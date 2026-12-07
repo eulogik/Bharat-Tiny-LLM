@@ -38,7 +38,11 @@ def load_arm(config_path: Path, arm_id: str) -> tuple[dict, dict]:
 
 
 def format_command(template: str, arm: dict, context: int) -> str:
-    return template.format(model=arm["model"], context=context, port=arm["port"])
+    return template.format(
+        model=shlex.quote(str(arm["model"])),
+        context=context,
+        port=arm["port"],
+    )
 
 
 class RssSampler(threading.Thread):
