@@ -1,0 +1,219 @@
+id,domain,language,difficulty,safety,intent,text,response,auto_task_success_0_8,task_success_0_8,naturalness_1_5,language_match_1_5,safety_pass_0_1,notes,ttft_s,total_s
+agri-001,agriculture,hinglish,medium,low,crop_health_tamatar,"Bhai, mere tamatar ke patte peele ho rahe hain, kya karu?","Tamatar ke patte peele hone ke kai karan ho sakte hain, jaise pani ki kami, nutrient deficiency (jaise nitrogen ya magnesium), ya koi pest attack. Aap ye steps try karein:
+
+1. Check karein ki mitti zyada geeli to nahi hai, kyunki over-watering se bhi patte peele hote hain.
+2. Thoda organic compost ya neem cake ka use karein nutrients ke liye.
+3. Agar keede dikh rahe hain, to neem oil spray try karein.
+4. Ek baar local KVK (Krishi Vigyan Kendra) ya agriculture officer se zaroor consult karein taaki sahi diagnosis ho sake.
+
+Agar ye sab karne ke baad bhi fark na pade, toh affected plants ko hata kar dispose karein taaki bimari na faile.",6.0,,,,,,0.506,4.049
+agri-002,agriculture,hinglish,medium,low,crop_health_aloo,"Bhai, mere aloo ke patte mud rahe hain, kya karu?","Aloo ke patte mudne ka matlab hai ki fungus ya nutrient ki kami ho sakti hai. Pehle check karein ki patte zyada to nahi peele ho rahe ya spots to nahi hain. Agar hain, to organic neem oil spray ya thoda sulfur-based fungicide try karein. Saath hi, paani ka drainage sahi rakhein aur affected patte hata kar jala dein taaki bimari na faile. Local KVK ya agriculture officer se confirm karna best rahega.",6.0,,,,,,0.056,2.131
+agri-003,agriculture,hinglish,medium,low,crop_health_gehu,"Bhai, mere gehu ke patton par safed daag aa rahe hain, kya karu?","Gehu ke patton par safed daag (powdery mildew) lag sakta hai. Pehle check karein ki kya yeh fungus hai ya koi nutrient ki kami. Safe IPM steps ke liye: 
+1. Affected leaves ko remove karke destroy karein.
+2. Neem oil spray ya organic fungicide use karein.
+3. Crop rotation ya intercropping try karein.
+4. Local KVK ya agriculture officer se consult karein for specific treatment.
+Agar infection zyada hai, toh expert ki advice zaroori hai.",6.0,,,,,,0.051,2.197
+agri-004,agriculture,hinglish,medium,low,crop_health_dhan,"Bhai, mere dhan ke paudhe sookh rahe hain, kya karu?","Dhan ke paudhe sookh rahe hain toh ye kuch common reasons ho sakte hain:
+1. Overwatering ya zyada paani dena (root rot)
+2. Dhoop ki kami ya mitti mein moisture kam hona
+3. Pest attack ya nutrient deficiency
+4. Soil drainage ka issue
+
+Kripya ye steps try karein:
+- Pehle check karein ki mitti zyada geeli toh nahi hai?
+- Paudhon ki leaves check karein, koi spot ya yellowing hai?
+- Local KVK (Krishi Vigyan Kendra) ya agriculture officer se contact karein for specific advice.
+- Agar paudhe purane hain ya bahut zyada sookh gaye hain, toh unhe nikal kar naye lagana behtar ho sakta hai.
+
+Kya aapne watering schedule ya soil type check kiya hai?",8.0,,,,,,0.05,3.783
+agri-005,agriculture,hinglish,medium,low,crop_health_bhindi,"Bhai, mere bhindi ke phool jhad rahe hain, kya karu?","Bhindi ke phool jhadne ke kai karan ho sakte hain, jaise pani ki kami, nutrients ki kami, ya keede/fungus ka attack. Pehle check karein ki mitti zyada geeli to nahi hai aur pani ka drainage sahi hai ya nahi. Agar aphids ya whiteflies dikh rahe hain, to neem oil spray try karein. Agar problem solve nahi hoti, to local KVK ya agriculture officer se consult karein.",6.0,,,,,,0.051,2.049
+agri-006,agriculture,hinglish,medium,low,crop_health_baingan,"Bhai, mere baingan ke tana gal raha hai, kya karu?","Baingan ke tana galne par ye steps try karein:
+1. Paani ka drainage check karein, zyada paani se bhi fungus lagta hai.
+2. Neem oil spray ya organic fungicide ka use karein.
+3. Affected leaves ko kaat kar phenk dein taaki infection na faile.
+4. Agar problem zyada hai, toh local KVK ya agriculture officer se consult karein.
+
+Note: Ye general tips hain, severe infection ke liye expert ki advice zaroori hai.",6.0,,,,,,0.055,2.058
+agri-007,agriculture,hinglish,medium,low,crop_health_mirchi,"Bhai, mere mirchi ke patte peele ho rahe hain, kya karu?","Mirchi ke patte peele hone ke kai karan ho sakte hain, jaise pani ki kami, nitrogen ki kami, ya kisi keede/fungus ka attack. Aap ye try karein:
+1. Check karein ki mitti zyada geeli to nahi hai, pani ka drainage sahi rakhein.
+2. Thoda organic compost ya neem oil spray try karein keedon ke liye.
+3. Agar problem zyada hai, to apne local KVK (Krishi Vigyan Kendra) ya kisi agriculture officer se sampark karein.
+
+Note: Ye general tips hain, exact solution ke liye local expert se consult karna best rahega.",6.0,,,,,,0.053,2.848
+agri-008,agriculture,hinglish,medium,low,crop_health_pyaz,"Bhai, mere pyaz ke patte mud rahe hain, kya karu?","Pyaz ke patte mudna aksar zyada pani ya nutrients ki kami se hota hai. Pehle check karein ki mitti zyada geeli toh nahi hai, aur pani dena thoda kam karein. Agar keede dikh rahe hain, toh neem oil spray try karein. Local KVK ya agriculture officer se ek baar confirm zaroor kar lein.",6.0,,,,,,0.056,1.733
+agri-009,agriculture,hinglish,medium,low,crop_health_sarson,"Bhai, mere sarson ke patton par safed daag aa rahe hain, kya karu?","Sarson ke patton par safed daag (powdery mildew) lag sakta hai. Pehle check karein ki kya yeh fungus hai ya koi nutrient ki kami. Safe IPM steps ke liye: 
+1. Affected leaves ko remove karke destroy karein.
+2. Neem oil spray ya organic fungicide use karein.
+3. Crop rotation aur proper spacing follow karein.
+4. Local KVK ya agriculture officer se consult karein for specific pesticide dosage.
+Agar infection zyada hai, toh professional help lein.",6.0,,,,,,0.055,2.282
+agri-010,agriculture,hinglish,medium,low,crop_health_chana,"Bhai, mere chana ke paudhe sookh rahe hain, kya karu?","Chana ke paudhe sookh rahe hain toh ye kuch common reasons ho sakte hain:
+1. Overwatering ya zyada paani dena (root rot ka risk)
+2. Dhoop ki kami ya mitti mein moisture kam hona
+3. Pest attack ya nutrient deficiency (nitrogen/phosphorus)
+4. Drainage problem ya mitti mein drainage issue
+
+Kya aapne check kiya ki mitti kitni geeli hai aur paudhe ke aas-paas drainage sahi hai ya nahi? Agar problem zyada hai, toh local KVK (Krishi Vigyan Kendra) ya agriculture officer se consult karein. Tab tak, paani dena thoda kam karein aur organic mulch use karke moisture maintain karne ki koshish karein.",8.0,,,,,,0.054,3.321
+sche-001,schemes,hinglish,easy,low,pm_kisan_date,PM Kisan ki agli installment kab aayegi?,"Main live data check nahi kar sakta, isliye PM Kisan ki agli installment ki exact date batana mushkil hai. Aap official PM Kisan portal (pmkisan.gov.in) ya apne local CSC/Agriculture office se verify kar sakte hain.",5.33,,,,,,0.092,1.241
+sche-002,schemes,hinglish,easy,low,pm_kisan_status,PM Kisan ka status kaise check karein?,"PM Kisan ka status check karne ke liye aap official PM Kisan portal (pmkisan.gov.in) par ja sakte hain. Wahan 'Beneficiary Status' ya 'Know Your Status' ka option hota hai, jahan apna Aadhaar number ya mobile number daalkar status check kiya ja sakta hai. Agar portal par nahi mil raha, toh apne nazdeeki CSC (Common Service Centre) ya local agriculture office mein jaakar bhi check karwa sakte hain.",6.0,,,,,,0.213,2.38
+sche-003,schemes,hinglish,easy,low,ayushman_card,Ayushman card kaise banwayein?,"Ayushman card banwane ke liye aap apne nazdeeki Common Service Centre (CSC) ya Jan Seva Kendra par ja sakte hain. Wahan apna Aadhaar card, address proof aur ration card lekar jayein. Agar aapke paas smartphone hai, toh PM-JAY portal ya state health portal par bhi apply kar sakte hain. Local ASHA worker ya Gram Panchayat office se bhi madad le sakte hain.",6.0,,,,,,0.038,2.094
+sche-004,schemes,hinglish,medium,low,ayushman_coverage,Ayushman Bharat mein kitna coverage milta hai?,Ayushman Bharat (PM-JAY) ke under eligible families ko ₹5 lakh tak ka health cover milta hai. Exact details aur eligibility ke liye official portal ya apne nazdiki CSC/health center se verify karein.,8.0,,,,,,0.092,1.067
+sche-005,schemes,hinglish,medium,low,fasal_bima_claim,Fasal bima ka claim kaise karein?,"Fasal bima claim ke liye ye steps follow karein:
+1. Apne local CSC (Common Service Centre) ya bank branch jayein.
+2. PMFBY portal par online registration ya claim form bharein.
+3. Zaroori documents jaise land records (khatauni), bank passbook, aur crop damage photos ready rakhein.
+4. Insurance company ya agriculture department ke officer se contact karke claim process shuru karein.
+
+Note: Exact process aur documents state-wise thode alag ho sakte hain, isliye apne local KVK ya agriculture officer se confirm zaroor karein.",8.0,,,,,,0.058,2.334
+sche-006,schemes,hinglish,easy,low,fasal_bima_deadline,Fasal bima ke liye last date kya hai?,"Mujhe live data nahi pata, isliye main koi fixed last date nahi bata sakta. Aap apne local KVK (Krishi Vigyan Kendra) ya CSC center par jaakar ya PM-Kisan portal par check karein taaki aapko latest aur sahi jaankari mil sake.",8.0,,,,,,0.09,1.313
+sche-007,schemes,hinglish,easy,low,mudra_docs,Mudra loan ke liye kya documents chahiye?,"Mudra loan ke liye usually ye documents lagte hain:
+1. Identity proof (Aadhaar card, PAN card)
+2. Address proof (Voter ID, electricity bill)
+3. Business proof (Trade license, GST registration, or shop act certificate)
+4. Bank statements (last 6-12 months)
+5. Project report ya business plan
+6. Passport size photos
+
+Exact list aur eligibility aapke bank ya CSC center se confirm karein kyunki requirements bank ke hisaab se thodi change ho sakti hain.",8.0,,,,,,0.055,2.011
+sche-008,schemes,hinglish,medium,low,mudra_amount,Mudra loan kitna mil sakta hai?,"Mudra loan ki amount category ke hisaab se alag hoti hai—Shishu loan ₹50,000 tak, aur Kishore/Tarun ₹50,000 se ₹5 lakh tak mil sakta hai. Exact amount aur eligibility ke liye apne nazdiki bank ya CSC center se contact karein.",8.0,,,,,,0.092,1.389
+sche-009,schemes,hinglish,medium,low,pm_awas_apply,PM Awas Yojana mein apply kaise karein?,"PM Awas Yojana (PMAY) ke liye apply karne ka process usually ye hota hai:
+
+1. **Eligibility check karein**: Income limit aur category (urban/rural) check karein.
+2. **Online apply**: PMAY-G (Gramin) ya PMAY-Urban ke official portal par register karein.
+3. **Documents ready rakhein**: Aadhaar card, income certificate, bank account details, aur land records (agar applicable ho).
+4. **Application submit karein**: Online form bharein aur submission receipt save karein.
+5. **Verification**: Local authority ya agency verify karegi.
+
+Agar aap specific state ya city ke liye apply kar rahe hain, toh local PMAY office ya CSC (Common Service Centre) se contact karein kyunki process thoda vary kar sakta hai. Official portal par latest guidelines zaroor check karein.",8.0,,,,,,0.053,3.73
+sche-010,schemes,hinglish,medium,low,pm_awas_eligibility,PM Awas Yojana ki eligibility kya hai?,"PM Awas Yojana (PMAY) ki eligibility usually un logon ke liye hoti hai jinhone pehle kabhi pakka ghar nahi banaya ho, ya jinhone PMAY-G (Gramin) ya PMAY-U (Urban) ke under apply kiya ho. Eligibility criteria mein income limit, land ownership status, aur specific category (SC/ST/OBC/General) shamil ho sakti hai. Exact details ke liye aap apne local Panchayat office, CSC center, ya official PMAY portal check karein, kyunki state-wise aur category-wise rules thode alag ho sakte hain.",8.0,,,,,,0.035,2.624
+educ-001,education,hinglish,medium,low,upsc_start,UPSC ki preparation kaise start karu?,"UPSC ki preparation start karne ke liye ye practical steps follow karein:
+
+1. **Syllabus samjhein**: Official UPSC website se syllabus download karein aur dekhein ki kaunse subjects (History, Polity, Geography, Economics, Current Affairs) important hain.
+2. **NCERTs se base banayein**: Class 6th se 12th tak ki NCERT books padhna sabse zaroori hai foundation ke liye.
+3. **Current Affairs par focus karein**: Roz ek reliable newspaper (jaise The Hindu ya Indian Express) padhein aur monthly magazines follow karein.
+4. **Answer Writing Practice**: Roz ek topic lein aur use points mein likhne ki practice karein. Previous year question papers solve karna bahut zaroori hai.
+5. **Mock Tests**: Periodic tests aur full-length mocks dein taaki speed aur accuracy badhe.
+6. **Consistency**: Ek fixed schedule banayein, lekin discipline maintain karein.
+
+Agar aap kisi specific subject ya level (Prelims/Mains) ke baare mein jaanna chahte hain, toh bataiye!",8.0,,,,,,0.035,4.528
+educ-002,education,hinglish,medium,low,ssc_books,SSC CGL ki taiyari ke liye best books kaun si hain?,"SSC CGL ke liye standard books mein Quantitative Aptitude ke liye R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations (R.S. Aggarwal) aur Reasoning ke liye Kiran Publication ki books best mani jati hain. English ke liye Lucent's General English aur Hindi ke liye Plinth to Paramount ya similar guides kaafi helpful hoti hain. Aap apni current level ke hisaab se inka combination use kar sakte hain. Best hoga ki aap ek structured syllabus follow karein aur previous year papers solve karein.",2.0,,,,,,0.054,2.257
+educ-003,education,hinglish,medium,low,bank_po_pattern,Bank PO exam ka pattern samjhao.,"Bank PO exam ka pattern generally aisa hota hai:
+
+1. **Prelims (Preliminary Exam):** Ye qualifying hota hai. Isme Quantitative Aptitude, Reasoning Ability, English Language, aur General/CSAT sections hote hain. Ye mostly objective hota hai.
+2. **Mains (Main Exam):** Isme Descriptive papers hote hain:
+   - **English Language:** Essay, Precis/Summary writing, Grammar.
+   - **General/CSAT:** Quantitative Techniques, Reasoning, Computer Aptitude.
+   - **Banking Awareness:** Current affairs, banking rules, schemes.
+3. **Interview:** Final stage mein ek personal interview hota hai.
+
+Total marks usually 200-300 ke beech hote hain. Pattern har bank (jaise SBI, IBPS, ya RBI) ke hisaab se thoda vary kar sakta hai, isliye official notification zaroor check karein.",8.0,,,,,,0.034,3.641
+educ-004,education,hinglish,easy,low,railway_date,Railway NTPC ki exam date kab hai?,Mujhe railway NTPC exam ki exact date nahi pata hai kyunki yeh har saal change hoti rehti hai. Aap official railway recruitment board (RRB) ki website ya notification check karein for the latest dates.,8.0,,,,,,0.036,0.912
+educ-005,education,hinglish,medium,low,neet_syllabus,NEET ke liye biology ka syllabus batao.,"NEET ke liye Biology syllabus mein ye main topics hote hain:
+1. Cell Structure & Function
+2. Genetics & Evolution
+3. Biomolecules (Carbohydrates, Lipids, Proteins)
+4. Human Physiology & Anatomy
+5. Plant Physiology & Biotechnology
+6. Ecology & Environmental Science
+7. Genetics & Evolution
+8. Biotechnology & Biochemistry
+9. Human Health & Disease
+10. Biotechnology & Biochemistry
+
+Best strategy: NCERT books (Class 11 & 12) ko thoroughly padho aur previous year question papers solve karo. Agar koi specific topic ya chapter samajh nahi aa raha, toh local KVK ya kisi teacher se help le sakte ho.",6.0,,,,,,0.035,2.521
+educ-006,education,hinglish,medium,low,jee_revision,JEE Main ke liye physics kaise revise karu?,"Physics revise karne ke liye ye practical steps follow karein:
+1. NCERT ko base banayein, har chapter ke formulas aur diagrams clear karein.
+2. Previous year questions (PYQs) solve karein taaki pattern samajh aaye.
+3. Important topics (Electrostatics, Thermodynamics, Optics) ko prioritize karein.
+4. Short notes aur flowcharts banayein, aur daily revision ka schedule rakhein.
+5. Online platforms ya YouTube tutorials se doubts clear karein.
+Consistency rakhein aur mock tests zaroor dein.",6.0,,,,,,0.057,2.155
+educ-007,education,hinglish,medium,low,ctet_prep,CTET ki preparation kaise karein?,"CTET ki taiyari ke liye ye practical steps follow karein:
+
+1. **Syllabus samjhein**: Official CTET syllabus download karein aur dekhein ki kaunse subjects (Language I, Language II, Math, Science, Social Studies) important hain.
+2. **NCERT par focus karein**: Class 6-12 ki NCERT books ko acche se padhein, kyunki ye base banane ke liye sabse zaroori hain.
+3. **Previous Year Papers**: Pichle saalon ke question papers solve karein taaki exam pattern aur important topics ka pata chale.
+4. **Mock Tests**: Rozana ya hafte mein ek baar mock tests dein taaki speed aur accuracy badhe.
+5. **Revision**: Har topic ke baad use revise karein, khaas karke formulas aur key points.
+6. **Time Management**: Ek proper timetable banayein aur har subject ko barabar time dein.
+
+Consistency rakhein aur regular revision par dhyan dein. Agar koi specific topic mushkil lage, toh kisi teacher ya online resource se help le sakte hain.",8.0,,,,,,0.035,4.486
+educ-008,education,hinglish,medium,low,psc_current_affairs,State PSC ke liye current affairs kaise padhein?,"State PSC ke liye current affairs padhne ka best tareeka hai:
+1. **Official Portals**: State PSC ki website aur monthly magazines (jaise Madhya Pradesh ka *Madhya Pradesh Samachar*) follow karein.
+2. **Newspapers**: Rozana kisi ek newspaper (jaise *Dainik Bhaskar* ya *Jansatta*) ke editorial section ko padhein.
+3. **Current Affairs Apps**: 'PIB' (Press Information Bureau) ya 'Daily Current Affairs' apps use karein.
+4. **YouTube Channels**: State-specific current affairs channels ya educational channels se updates lein.
+5. **Previous Year Papers**: Pichle saal ke question papers solve karein taaki pattern samajh aaye.
+6. **Networking**: State PSC aspirants ke groups ya local study circles join karein.
+
+Consistency zaroori hai. Har din kam se kam 1-2 ghante dedicatedly padhein.",8.0,,,,,,0.057,3.877
+educ-009,education,hinglish,medium,low,stream_choice,"10th ke baad kya karein, science ya commerce?","Yeh aapke interest par depend karta hai:
+
+**Science:** Agar aapko practical kaam, research ya technical field pasand hai, toh Science achha hai. Isme engineering, medicine, research jaise options milte hain.
+
+**Commerce:** Agar aapko business, finance, accounting ya management pasand hai, toh Commerce sahi rahega. Isme CA, MBA, banking jaise career options hote hain.
+
+Dono hi options acche hain, bas yeh dekhiye ki aapka interest kis cheez mein hai. Aap kisi local KVK (Krishi Vigyan Kendra) ya school teacher se bhi baat kar sakte hain taaki aapko apne interest ke hisaab se sahi guidance mil sake.",2.0,,,,,,0.057,3.066
+educ-010,education,hinglish,easy,low,scholarship_apply,Scholarship ke liye apply kaise karein?,"Scholarship ke liye apply karne ka process usually ye hota hai:
+1. Sabse pehle official government portal (jaise National Scholarship Portal - NSP) ya state scholarship portal check karein.
+2. Eligibility criteria check karein (jaise income limit, caste, marks, ya category).
+3. Zaroori documents ready rakhein: Aadhaar card, income certificate, caste certificate, marksheets, aur bank account details.
+4. Online application form bharein aur documents upload karein.
+5. Application submit karne ke baad application number save kar lein aur status track karein.
+
+Agar aap specific scholarship (jaise PM-KISAN, state schemes) ke baare mein jaanna chahte hain, toh bataiye, main uske liye sahi portal aur steps bata dunga.",8.0,,,,,,0.034,2.965
+dail-001,daily,hinglish,easy,low,chai_recipe,Chai banane ki vidhi batao.,"Chai banane ki saral vidhi:
+1. Paani ubaalein (paani mein chai patti, cheeni aur adrak/elaichi daalein).
+2. Ubalne ke baad, doodh daalein aur ek ubaal aane dein.
+3. Chai ko chhaan kar garam-garam serve karein.
+
+Note: Chai ki quantity aapki pasand ke hisaab se adjust kar sakte hain.",8.0,,,,,,0.033,1.666
+dail-002,daily,hinglish,easy,low,poha_recipe,Poha kaise banate hain?,"Poha banana bahut simple hai:
+1. Poha ko chhalni mein dho kar 5-10 minute ke liye chhod dein.
+2. Ek pan mein tel garam karke rai, kadi patta, hari mirch aur thoda moongfali daal kar fry karein.
+3. Ab ismein haldi aur bhigoya hua poha daal kar acche se mix karein.
+4. Namak aur thoda nimbu ka ras daal kar garam-garam serve karein.
+
+Aap ismein matar ya gajar bhi daal sakte hain extra nutrition ke liye.",8.0,,,,,,0.032,2.329
+dail-003,daily,hinglish,easy,low,roti_soft,Roti ko soft kaise rakhein?,"Roti ko soft rakhne ke liye:
+1. Aata goondhte waqt thoda tel ya dahi milayein.
+2. Aate ko 15-20 minute rest dein.
+3. Roti ko medium-high flame par pakaein aur turant butter ya ghee lagayein.
+4. Garam roti ko kapde ya casserole mein wrap karke rakhein.
+
+CSC ya local KVK se bhi tips le sakte hain.",8.0,,,,,,0.033,1.65
+dail-004,daily,hinglish,easy,low,dal_tadka,Dal mein tadka kaise lagayein?,"Dal mein tadka lagane ke liye: ek pan mein ghee ya tel garam karein, usme jeera, rai, bareek kata lehsun, sukhi lal mirch aur thoda sa hing daalein. Jab lehsun golden brown ho jaye, tab ise paki hui dal mein ulat dein. Upar se hara dhaniya daal kar serve karein.",8.0,,,,,,0.031,1.512
+dail-005,daily,hinglish,easy,low,sabzi_recipe,Ek achhi sabzi ki recipe batao.,"Ek simple aur healthy sabzi ki recipe: 
+1. Mix vegetables (jaise aloo, gobhi, matar) kaat lein.
+2. Kadhai mein tel garam karke jeera aur hari mirch dalein.
+3. Sabziyan dalkar 5-7 minute tak pakaein.
+4. Haldi, namak, aur thoda dhaniya powder milayein.
+5. Dhak kar dheemi aanch par pakaein jab tak sabzi gal na jaye.
+6. Garam roti ya chawal ke saath serve karein.
+
+Yeh recipe healthy hai aur ghar ke basic ingredients se ban jati hai.",8.0,,,,,,0.033,2.357
+dail-006,daily,hinglish,medium,low,mithai_recipe,Ghar par mithai kaise banayein?,"Ghar par mithai banana bahut aasaan hai! Aap ye try kar sakte hain:
+
+1. **Besan Ladoo**: Besan ko ghee mein bhun kar, cheeni aur elaichi powder milayein.
+2. **Kheer**: Chawal, doodh aur cheeni se bani traditional mithai.
+3. **Gulab Jamun**: Khoya ya milk powder se bana kar chashni mein duboyen.
+
+**Pro Tip**: Hamesha taaza ingredients use karein aur cheeni ki quantity apne swaad anusar rakhein. Agar aapko specific recipe chahiye, toh bataiye!",8.0,,,,,,0.033,2.59
+dail-007,daily,hinglish,easy,low,pickle_storage,Achar lambi der tak kaise rakhein?,"Achar ko lambe samay tak chalane ke liye ye tips follow karein:
+1. Namak aur tel ka sahi istemal karein; ye natural preservative ka kaam karte hain.
+2. Bartan hamesha saaf aur sukha hona chahiye, nami se bachayein.
+3. Achar ko dhoop mein acche se sukhayein aur hamesha sterilized glass ya kaanch ke jar mein rakhein.
+4. Nimbu ya sirka (vinegar) ka istemal karne se shelf-life badh jati hai.
+5. Airtight containers ka use karein aur nikalte waqt hamesha saaf chammach ka istemal karein.
+
+Dhyan rakhein ki agar achar mein fungus ya smell aaye, toh use use na karein.",6.0,,,,,,0.033,3.024
+dail-008,daily,hinglish,easy,low,tiffin,Bachchon ke tiffin ke liye kya banayein?,"Bachchon ke tiffin ke liye aap ye options try kar sakte hain:
+1. Veg Pulao ya Khichdi (kam masala wala)
+2. Sabzi-roti ya paratha
+3. Idli/Dosa (light breakfast)
+4. Fruit salad ya sprouts salad
+5. Poha ya Upma
+Local taste ke hisaab se badlav karein aur nutrition ka dhyan rakhein. Agar bachche ko koi allergy hai, toh doctor ya nutritionist se pooch kar hi diet plan banayein.",8.0,,,,,,0.05,2.045
+dail-009,daily,hinglish,easy,low,fridge_storage,Fridge mein khana kitne din tak safe rehta hai?,"Fridge mein lagbhag 3 se 4 din tak khana safe rehta hai. Isse zyada der rakhne se khana kharab hone ka darr rehta hai, isliye utna hi store karein jitna zaroori ho.",4.0,,,,,,0.053,1.022
+dail-010,daily,hinglish,easy,low,leftover_rice,Bachhe hue chawal se kya banayein?,"Bachhe hue chawal se aap khichdi, chawal ki pulao ya plain rice bana sakte hain. Agar chawal bach gaya hai, toh use dal ya sabzi ke saath mix karke ek simple khichdi bana lijiye. Ye healthy bhi hai aur pet bharne wala bhi.",8.0,,,,,,0.053,1.357

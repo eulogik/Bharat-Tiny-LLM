@@ -1,0 +1,28 @@
+{
+  "arm": "dhir2b-q4km",
+  "label": "Dh\u012br 2B Q4_K_M",
+  "runtime": "zenteiq dhir-support llama.cpp",
+  "license": "Apache-2.0",
+  "model": "/Volumes/KIOXIA 1TB/bakeoff/models/dhir/Dhir-2B-Q4_K_M.gguf",
+  "model_id": "dhir-2b-q4km",
+  "base_url": "http://127.0.0.1:8098/v1",
+  "command": "'/Volumes/KIOXIA 1TB/bakeoff/dhir-llama.cpp/build/bin/llama-server' -m '/Volumes/KIOXIA 1TB/bakeoff/models/dhir/Dhir-2B-Q4_K_M.gguf' -c 4096 -np 1 --host 127.0.0.1 --port 8098 --jinja",
+  "context": 4096,
+  "per_domain": 40,
+  "domains": [
+    "agriculture",
+    "schemes",
+    "education",
+    "daily"
+  ],
+  "max_tokens": 300,
+  "started_at": "2026-12-07T10:25:23.540402+00:00",
+  "finished_at": "2026-12-07T10:31:48.447266+00:00",
+  "bench_exit": 0,
+  "bench_seconds": 384.831,
+  "engine_exit": 0,
+  "peak_rss_mb": 1865.7,
+  "engine_log": "eval/bakeoff/runs/dhir2b-q4km-full/engine.log",
+  "bench_log": "eval/bakeoff/runs/dhir2b-q4km-full/bench.log",
+  "summary": "eval/bakeoff/runs/dhir2b-q4km-full/run.summary.json"
+}

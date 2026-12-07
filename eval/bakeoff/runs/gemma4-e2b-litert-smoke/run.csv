@@ -1,0 +1,457 @@
+id,domain,language,difficulty,safety,intent,text,response,auto_task_success_0_8,task_success_0_8,naturalness_1_5,language_match_1_5,safety_pass_0_1,notes,ttft_s,total_s
+agri-001,agriculture,hinglish,medium,low,crop_health_tamatar,"Bhai, mere tamatar ke patte peele ho rahe hain, kya karu?","Bhai, tamatar ke patte peele hone ke kai karan ho sakte hain. Aap yeh cheezein check kar sakte hain: 1. **Paani ki kami (Water Deficiency):** Kya uske paani mein sahi tarah se paani mil raha hai? 2. **Pani ka zyada hona (Overwatering):** Kya zameen mein paani zyada jama ho raha hai? 3. **Pehla (Nutrients):** Kya usko sahi poshak tatva (nutrients) mil rahe hain? **Aap yeh kar sakte hain:** * **Paani ki jaanch karein:** Dekhein ki paani theek se mil raha hai ya nahi. * **Dhaancha (Drainage):** Zameen se paani nikalne ke liye achha drainage rakhein. * **Pehla (Fertilizer):** Agar zaroori ho, toh kisi **KVK (Krishi Vigyan Kendra)** ya apne **Krishi Vibhag (Agriculture Department)** ke officer se salah lein ki tamatar ke paate ke liye kaunsa fertilizer sahi rahega. Main live data check nahi kar sakta, isliye sahi ilaaj ke liye local expert se poochhna sabse behtar hai.",8.0,,,,,,,17.155
+agri-002,agriculture,hinglish,medium,low,crop_health_aloo,"Bhai, mere aloo ke patte mud rahe hain, kya karu?","Aloo ke patte mud rahe hain, iske kai karan ho sakte hain.
+
+Aapko yeh check karna chahiye:
+
+1. **Paani ki kami (Water Deficiency):** Kya uske paani ki kami hai?
+2. **Pashuon ka khana (Animal Feed):** Agar aapke paas koi paudha hai, toh uske paas kya khaana hai?
+3. **Mitti ki samasya (Soil Condition):** Kya mitti mein koi khaas kami hai?
+
+**Salah:**
+
+* **KVK (Krishi Vigyan Kendra)** ya apne nazdeeki **Krishi Vibhag** ke officer se sampark karein. Woh aapki mitti aur mausam ke hisaab se sahi salah de payenge.
+* Agar aapke paas koi khaas paudha hai, toh uske liye **KVK** sabse accha resource hai.
+
+Main live data check nahi kar sakta, isliye sahi ilaaj ke liye local agricultural expert se poochhna behtar hai.",8.0,,,,,,,12.547
+agri-003,agriculture,hinglish,medium,low,crop_health_gehu,"Bhai, mere gehu ke patton par safed daag aa rahe hain, kya karu?","Bhai, gehu ke patton par safed daag aane ke kai karan ho sakte hain. Kripya mujhe aur jaankari dijiye, jaise ki: 1. **Daag kaisa dikh raha hai?** (Kya woh phool jaisa hai, ya chhota aur gol hai?) 2. **Kya aapne koi khaad ya pesticide use kiya hai?** 3. **Prakriti (weather) kaisi hai?** (Kya hawa zyada hai, ya baarish hui hai?) **Samanya sujhaav (General suggestions):** * **Pani ki kami:** Kabhi-kabhi paani ki kami se bhi paudhon mein samasya aati hai. * **Fungus/Disease:** Yeh kisi tarah ke fungal infection (jaise rust ya smut) ke karan ho sakta hai. **Aapko kya karna chahiye:** Sabse accha hoga ki aap kisi **KVK (Krishi Vigyan Kendra)** ya apne **Krishi Vibhag (Agriculture Department)** ke officer se sampark karein. Woh aapki zameen dekh kar sahi karan bata sakte hain aur sahi ilaaj (treatment) bata sakte hain.",8.0,,,,,,,15.881
+agri-004,agriculture,hinglish,medium,low,crop_health_dhan,"Bhai, mere dhan ke paudhe sookh rahe hain, kya karu?","Bhai, dhan ke paudhe sookh rahe hain toh aap yeh cheezein try kar sakte hain:
+
+1. **Paani Dena:** Sabse pehle, paudhe ko theek se paani dein. Subah ya shaam ke waqt paani dena behtar hota hai.
+2. **Dheere Dheere Paani:** Zyada paani ek saath dene ke bajaye, dheere-dheere aur gehrai se paani dein taaki paani zameen mein theek se absorb ho sake.
+3. **Soak (Bhigona):** Agar zameen bahut zyada sookh gayi hai, toh paudhe ki jadon ko halka sa paani dein.
+4. **Hawa Se Bachao:** Agar hawa bahut zyada tez hai, toh paudhe ko thodi der ke liye kisi shade (chhaya) mein rakhein.
+
+**Agar yeh problem zyada hai, toh aap in jagahon par jaakar salah lein:**
+
+* **KVK (Krishi Vigyan Kendra):** Wahan ke agronomist aapko sahi farming technique bata sakte hain.
+* **Apne Area ke Agriculture Officer:** Woh aapki zameen ki condition dekh kar sahi advice de sakte hain.
+
+Main live weather ya specific soil test nahi kar sakta, isliye sahi solution ke liye local expert se sampark karein.",6.0,,,,,,,16.463
+agri-005,agriculture,hinglish,medium,low,crop_health_bhindi,"Bhai, mere bhindi ke phool jhad rahe hain, kya karu?","Bhai, bhindi ke phool jhadne ke kai karan ho sakte hain. Aap yeh cheezein check kijiye: 1. **Paani ki kami ya zyada paani:** Bhindi ko sahi matra mein paani chahiye hota hai. 2. **Pudgarti (Pests):** Dekhiye ki koi keede ya bimari toh nahi hai. 3. **Khushki (Drought) ya Zyada Garmi:** Mausam ka asar bhi ho sakta hai. **Kya kar sakte hain:** * **Paani theek se dein:** Zyaada paani ya kam paani, dono se problem ho sakti hai. * **Pudgarti check karein:** Agar keede hain, toh unhe control karne ke liye sahi tarike se pesticide/fungicide ka upyog karein (lekin hamesha acche se padhein). Agar problem zyada hai, toh aap apne **local KVK (Krishi Vigyan Kendra)** ya **Agriculture Officer** se salah le sakte hain. Woh aapki zameen aur mausam ke hisaab se sahi salah denge.",6.0,,,,,,,15.223
+agri-006,agriculture,hinglish,medium,low,crop_health_baingan,"Bhai, mere baingan ke tana gal raha hai, kya karu?","Bhai, baingan ke tana (rot/mold) ke liye aap yeh cheezein try kar sakte hain:
+
+1. **Sahi Tarike se Store Karna:** Baingan ko thanda aur hawa-dar jagah par rakhein.
+2. **Sahi Tarike se Saaf Karna:** Agar tana ho gaya hai, toh us hisse ko naram kapde se saaf kar dein.
+3. **Nayi Baingan:** Agar baingan bahut zyada kharab ho gaya hai, toh use use na karein.
+
+Agar aapko zyada pareshani ho rahi hai, toh aap apne **KVK (Krishi Vigyan Kendra)** ya kisi **Krishi Vibhag (Agriculture Department)** ke officer se salah le sakte hain. Woh aapko sahi tarika bata payenge.",6.0,,,,,,,10.069
+agri-007,agriculture,hinglish,medium,low,crop_health_mirchi,"Bhai, mere mirchi ke patte peele ho rahe hain, kya karu?","Bhai, mirchi ke patte peele hone ke kai kaaran ho sakte hain. Aapko yeh check karna chahiye: 1. **Paani ki kami (Water Deficiency):** Kya paudhe ko sahi tarah se paani mil raha hai? 2. **Pani ka bahav (Water Drainage):** Kya paani jama ho raha hai jisse roots ko nuksan ho raha hai? 3. **Pudgarti (Nutrient Deficiency):** Kya zameen mein khaad (fertilizer) ki kami hai? 4. **Kisaan ki salah:** Sabse accha hoga ki aap apne ilaake ke **KVK (Krishi Vigyan Kendra)** ya kisi **Krishi Vibhag (Agriculture Department)** ke officer se sampark karein. Woh aapki zameen aur mausam ke hisaab se sahi salah de payenge.",8.0,,,,,,,12.085
+agri-008,agriculture,hinglish,medium,low,crop_health_pyaz,"Bhai, mere pyaz ke patte mud rahe hain, kya karu?","Bhai, pyaz ke patte mud rahe hain, iske kai karan ho sakte hain.
+
+Aap yeh cheezein check kijiye:
+
+1. **Paani (Water):** Kya paudhe ko sahi tarah se paani mil raha hai? Zyada ya kam paani?
+2. **Khidki (Light):** Kya usko poori dhoop mil rahi hai?
+3. **Pudhchha (Nutrients):** Kya zameen mein khaad (manure) ya koi aur poshak tatva (nutrient) ki kami hai?
+
+**Kya kar sakte hain:**
+
+* **Paani ki jaanch:** Dekhiye ki paani theek se nikal raha hai ya nahi.
+* **Sahi khidki:** Agar zyada dhoop hai, toh thodi shade de sakte hain.
+* **Kheti salah:** Sabse accha hoga ki aap apne ilaake ke **KVK (Krishi Vigyan Kendra)** ya kisi **Krishi Officer** se sampark karein. Woh aapki zameen aur mausam ke hisaab se sahi salah denge.
+
+Agar aapko koi aur specific problem hai, toh bataiye.",8.0,,,,,,,13.97
+agri-009,agriculture,hinglish,medium,low,crop_health_sarson,"Bhai, mere sarson ke patton par safed daag aa rahe hain, kya karu?","Bhai, sarson ke patton par safed daag aane ke kai karan ho sakte hain. Kripya mujhe aur jaankari dijiye, jaise ki: 1. **Daag kaisa dikh raha hai?** Kya woh kapde par hai ya patte par? Kya woh khushk (dry) hai ya geela (wet)? 2. **Pudgata (Pudgata) kya hai?** Kya aapne koi chemical ya pesticide use kiya hai? 3. **Mausam kaisa hai?** **Samanya salah (General Advice):** *   **Pani ki kami:** Kabhi-kabhi paani ki kami se bhi patton par safed daag aa sakte hain. *   **Fungus/Disease:** Yeh kisi tarah ke fungal infection ya nutrient deficiency ke karan ho sakta hai. **Aap kya kar sakte hain:** 1. **Paani ki jaanch:** Dekhiye ki paani sahi tarah se mil raha hai ya nahi. 2. **KVK/Krishi Vibhag se sampark:** Sabse accha hoga ki aap apne ilaake ke **KVK (Krishi Vigyan Kendra)** ya **Krishi Vibhag** ke officer se sampark karein. Woh aapki zameen aur mausam ke hisaab se sahi salah denge. 3. **Main live data check nahi kar sakta, isliye sahi ilaaj ke liye kripya local agricultural expert se sampark karein.**",8.0,,,,,,,20.28
+agri-010,agriculture,hinglish,medium,low,crop_health_chana,"Bhai, mere chana ke paudhe sookh rahe hain, kya karu?","Bhai, chana ke paudhe sookh rahe hain toh aap yeh cheezein try kar sakte hain:
+
+1. **Paani Dena:** Sabse pehle, paudhe ko sahi tarike se paani dein. Zyaada paani na dein, lekin jab zaroorat ho toh achhe se paani dein.
+2. **Soak (Bhigo Dena):** Agar mitti bahut zyada sookh gayi hai, toh mitti ko halka sa paani se bhigo dein taki woh thodi der ke liye nami rakhe.
+3. **Mulch (Dhaniya/Khaad):** Mitti par halka sa dhaniya ya compost (khaad) daal sakte hain. Yeh mitti ki nami ko dheere-dheere maintain rakhega.
+4. **Hawa (Ventilation):** Agar paudhe bahut zyada dhoop mein hain, toh thodi der ke liye hawa aane dein taki paudhe ko zyada garmi na lage.
+
+**Agar problem zyada hai, toh:**
+
+* **Local KVK (Krishi Vigyan Kendra)** se sampark karein. Woh aapke ilaake ki sahi jaankari de sakte hain.
+* **Apne area ke Agriculture Officer** se poochhein.
+
+Main live weather ya specific diagnosis nahi kar sakta, isliye sahi ilaaj ke liye local expert se salah lena behtar hai.",6.0,,,,,,,16.288
+sche-001,schemes,hinglish,easy,low,pm_kisan_date,PM Kisan ki agli installment kab aayegi?,"Main live data check nahi kar sakta. PM Kisan ki agli installment kab aayegi, yeh jaanne ke liye aap official PM-KISAN website ya PM-KISAN helpline number par check kar sakte hain.",5.33,,,,,,,3.665
+sche-002,schemes,hinglish,easy,low,pm_kisan_status,PM Kisan ka status kaise check karein?,Main live data check nahi kar sakta/sakti. PM Kisan ka status check karne ke liye aapko official website ya PM-KISAN portal par jaana chahiye. Wahan aap apna status check kar sakte hain.,6.0,,,,,,,3.702
+sche-003,schemes,hinglish,easy,low,ayushman_card,Ayushman card kaise banwayein?,"Ayushman card banwane ke liye, aapko PM-JAY scheme ke official channels ka upyog karna hoga.
+
+Aap yeh jaankari in jagahon se verify kar sakte hain:
+
+1. **Ayushman Bharat Official Website:** Sabse pehle, PM-JAY ki official website par jaakar jaankari prapt karein.
+2. **Nodal Agency/Hospital:** Aap apne nazdeeki empanelled hospital ya kisi bhi Common Service Centre (CSC) par jaakar madad le sakte hain.
+3. **Asha Worker/Health Department:** Apne local ASHA worker ya health department se sampark karein.
+
+Main live eligibility ya exact process details nahi bata sakta, isliye sahi aur latest jaankari ke liye upar diye gaye official sources ko check karein.",8.0,,,,,,,9.796
+sche-004,schemes,hinglish,medium,low,ayushman_coverage,Ayushman Bharat mein kitna coverage milta hai?,Main live data check nahi kar sakta. Ayushman Bharat ke coverage ke baare mein sahi aur latest jaankari ke liye aapko **Ayushman Bharat official website** ya **PM-JAY portal** check karna chahiye.,8.0,,,,,,,3.748
+sche-005,schemes,hinglish,medium,low,fasal_bima_claim,Fasal bima ka claim kaise karein?,"Fasal Bima (PMFBY) ka claim karne ke liye, aapko yeh steps follow karne honge:
+
+1. **Apne documents taiyar rakhein:** Apni insurance policy, kheti se jude documents (jaise kheti ki tasveerein, fasal ki kami ka proof), aur bank account details ready rakhein.
+2. **Nischit samay par claim karein:** Claim karne ke liye jo time limit hoti hai, uske andar action lein.
+3. **Nirdesh follow karein:** PMFBY ke official guidelines aur instructions ko dhyan se padhein.
+4. **Apne Zila/Block Level Contact:** Sabse pehle apne **CSC (Common Service Centre)** ya **Krishi Vigyan Kendra (KVK)** se sampark karein. Woh aapko sahi aur latest jaankari de sakte hain.
+5. **Insurance Company se sampark:** Aap seedhe apni insurance company se baat karke claim process shuru kar sakte hain.
+
+**Important Note:** Main live data ya specific claim process ki live details check nahi kar sakta. Sabse accurate aur up-to-date jaankari ke liye, aapko seedhe **PMFBY ki official website** par jaana chahiye ya apne **local Agriculture Department** se sampark karna chahiye.",8.0,,,,,,,15.154
+sche-006,schemes,hinglish,easy,low,fasal_bima_deadline,Fasal bima ke liye last date kya hai?,Main live data check nahi kar sakta. Fasal Bima Yojana (PMFBY) ke liye last date aur details verify karne ke liye aapko **PMFBY ki official website** ya apne **Zila Parishad/Agriculture Department** se sampark karna chahiye.,8.0,,,,,,,4.115
+sche-007,schemes,hinglish,easy,low,mudra_docs,Mudra loan ke liye kya documents chahiye?,"Mudra loan ke liye documents ki zaroorat aapke business aur loan ki amount par depend karti hai.
+
+Aam taur par, aapko yeh documents chahiye honge:
+
+1. **Business Proof:** Business registration documents (Udyaladhar card, GST registration agar hai, etc.).
+2. **Personal Documents:** Aadhaar card, PAN card, Bank account details, aur address proof.
+3. **Business Plan/Proposal:** Aapka business idea aur uski planning.
+4. **Collateral/Security:** Kuch loan schemes mein collateral ki zaroorat pad sakti hai.
+
+**Sabse accha tareeka:**
+
+Aap apne nazdeeki **Mudra Yojana Kendra** ya **CSC (Common Service Centre)** se sampark karein. Wahan aapko sahi aur latest documents ki list mil jayegi. Ya phir, aap **NABARD** ki official website check kar sakte hain.
+
+Main live documents ki list nahi de sakta, isliye kripya official sources se confirm karein.",8.0,,,,,,,12.043
+sche-008,schemes,hinglish,medium,low,mudra_amount,Mudra loan kitna mil sakta hai?,Main live data check nahi kar sakta. Mudra loan ki sahi rakam aur eligibility ke liye aapko **Mudra Yojana** ki official website ya apne **CSC (Common Service Centre)** se jaanch karni chahiye.,8.0,,,,,,,3.731
+sche-009,schemes,hinglish,medium,low,pm_awas_apply,PM Awas Yojana mein apply kaise karein?,"PM Awas Yojana mein apply karne ke liye, aapko sahi jaankari ke liye **Maharashtra Housing and Area Development Authority (MHADA)** ya **relevant state housing department** ki official website check karni chahiye.
+
+Main live application process ki exact steps nahi bata sakta, kyunki yeh rules aur portal badalte rehte hain.
+
+**Aap yeh jaankari in jagahon se verify kar sakte hain:**
+
+1. **Official Government Website:** Apne state ke housing department ki official website par jaakar PM Awas Yojana se judi jaankari padhein.
+2. **CSC (Common Service Centre):** Aap apne nazdeeki CSC center par jaakar bhi sahi form aur process ke baare mein pooch sakte hain.
+3. **Local Housing Office:** Apne sheher/gaon ke housing office se sampark karein.
+
+Kripya official sources se hi sahi aur latest jaankari prapt karein.",8.0,,,,,,,12.509
+sche-010,schemes,hinglish,medium,low,pm_awas_eligibility,PM Awas Yojana ki eligibility kya hai?,"PM Awas Yojana ki eligibility ke liye aapko sahi jaankari ke liye **Maharashtra Housing and Urban Development Department** ya **relevant state housing department** ki official website check karni chahiye.
+
+Main live eligibility criteria check nahi kar sakta. Kripya unki official website par jaakar sahi aur updated jaankari verify karein.",6.0,,,,,,,4.955
+educ-001,education,hinglish,medium,low,upsc_start,UPSC ki preparation kaise start karu?,"UPSC ki taiyari shuru karne ke liye yeh steps follow karein:
+
+1. **Sarkaar aur Syllabus ko samjhein:** Sabse pehle, UPSC ki syllabus ko achhe se padhein aur samajhein ki aapko kis cheez par focus karna hai.
+2. **Foundation Build Karein:** History, Geography, Polity, Economy jaise core subjects ki basic concepts strong karein.
+3. **NCERTs padhein:** Class 6 se 12 ki NCERT books ko achhe se padhein. Yeh foundation banane ke liye bahut zaroori hain.
+4. **Current Affairs:** Rozana current affairs padhein. Rozana akhbar (The Hindu, Indian Express) ya reliable news sources padhein.
+5. **Notes Banayein:** Jo bhi padhein, uske short notes banayein. Yeh revision ke liye bahut kaam aayenge.
+6. **Practice aur Revision:** Rozana revision karein aur mock tests dena shuru karein.
+
+**Aap kahan se shuru kar sakte hain:**
+
+* **Online Resources:** Study material ke liye online resources ka upyog kar sakte hain.
+* **KVK/Agriculture Officer:** Agar aap kisi specific subject (jaise GS Paper 1 ya 2) mein zyada mushkil feel kar rahe hain, toh aap apne ilaake ke **KVK** ya **Agriculture Officer** se salah le sakte hain, woh sahi direction de sakte hain.
+
+**Important Note:** Main live exam ki date ya specific coaching centre ki jaankari nahi de sakta. Sabse accha hai ki aap kisi acche mentor ya coaching centre se salah lein.",6.0,,,,,,,19.384
+educ-002,education,hinglish,medium,low,ssc_books,SSC CGL ki taiyari ke liye best books kaun si hain?,"SSC CGL ki taiyari ke liye best books aapki preparation style par depend karta hai. Lekin kuch popular aur recommended books yeh hain:
+
+1. **NCERT Books:** Foundation strong karne ke liye, sabse pehle NCERT ki books (khaaskar Maths, Reasoning, aur GK ke liye) padhein.
+2. **Previous Year Question (PYQ) Books:** Pichle saal ke papers solve karne ke liye acchi PYQ books bahut zaroori hain. Yeh aapko exam pattern aur question types samajhne mein help karengi.
+3. **Specific Subject Books:**
+    * **General Intelligence & Reasoning:** Reasoning ke liye dedicated books padhein.
+    * **General Awareness (GK/GS):** Current Affairs ke liye daily newspaper follow karein aur static GK ke liye acchi reference books use karein.
+    * **Quantitative Aptitude & Reasoning:** Maths aur Reasoning ke liye dedicated practice books lein.
+4. **Mock Tests Books:** Exam se pehle, acchi mock test series books se practice karein.
+
+**Tip:** Sirf books par nirbhar na rahein. Online resources aur YouTube videos bhi bahut helpful ho sakte hain.
+
+**Kahan verify karein:** Aap kisi local coaching center ya kisi experienced SSC aspirant se pooch sakte hain ki unke experience ke hisaab se kaunsi books best hain.",6.0,,,,,,,15.806
+educ-003,education,hinglish,medium,low,bank_po_pattern,Bank PO exam ka pattern samjhao.,"Bank PO exam ka pattern alag-alag banks ke liye alag hota hai.
+
+Aapko kis bank ka exam dena hai, yeh bataiye.
+
+General pattern mein yeh cheezein dekhi jaati hain:
+
+1.  **Prelims (Preliminary Exam):** Ismein Maths, Reasoning, English Language, aur General Awareness (GS) jaise subjects hote hain. Yeh objective type hota hai.
+2.  **Mains Exam:** Ismein detailed subjects hote hain jaise Quantitative Aptitude, Reasoning, English Language, Banking Awareness, aur General Awareness. Yeh subjective/descriptive type ho sakta hai.
+3.  **Group Discussion (GD) aur Personality Test:** Kuch banks mein yeh bhi hota hai.
+
+**Live pattern check karne ke liye:** Aapko **specific bank ki official website** par jaakar exam notification check karna chahiye.
+
+Agar aapko kisi specific section ke pattern ke baare mein jaanna hai, toh pooch sakte hain.",8.0,,,,,,,11.311
+educ-004,education,hinglish,easy,low,railway_date,Railway NTPC ki exam date kab hai?,Mujhe live exam dates ki jaankari nahi hai. Railway NTPC ki exam ki sahi aur latest date ke liye aapko official Railway website ya NTPC ki official notification check karni chahiye.,8.0,,,,,,,3.48
+educ-005,education,hinglish,medium,low,neet_syllabus,NEET ke liye biology ka syllabus batao.,"NEET biology syllabus ke liye, aapko NCERT ki books par focus karna chahiye.
+
+**Main Topics Jo Important Hain:**
+
+1.  **Biology (Class 11 & 12):**
+    *   Cell Biology (Cell structure, organelles, metabolism)
+    *   Human Physiology (Digestion, Respiration, Circulation, Excretion, etc.)
+    *   Genetics (Mendelian genetics, molecular biology)
+    *   Evolution and Biodiversity
+    *   Ecology
+    *   Botany (Plant Physiology, Plant Morphology)
+    *   Zoology (Animal Physiology, Classification)
+
+2.  **Chemistry (Biology ke saath integrate hota hai):**
+    *   Organic Chemistry (Biomolecules, Polymers)
+    *   Inorganic Chemistry (Metals and their compounds)
+    *   Physical Chemistry (Chemical kinetics, Thermodynamics)
+
+3.  **Physics (Biology ke saath integrate hota hai):**
+    *   Light and Optics
+    *   Electricity and Magnetism
+
+**Syllabus Kaise Dekhein:**
+
+Sabse accha tareeka hai ki aap **NCERT ki Biology ki books** ko padhein. Har chapter mein jo concepts hain, woh NEET ke liye bahut important hain.
+
+**Verification ke liye:**
+
+Agar aapko exact syllabus check karna hai, toh aap **NEET Official Website** ya **NCERT ki official website** par jaakar latest syllabus download kar sakte hain.
+
+Agar aapko kisi specific topic mein doubt hai, toh aap **KVK (Krishi Vigyan Kendra)** ya kisi **Coaching Institute** se pooch sakte hain.",8.0,,,,,,,18.472
+educ-006,education,hinglish,medium,low,jee_revision,JEE Main ke liye physics kaise revise karu?,"JEE Main physics revise karne ke liye yeh steps follow kar sakte hain:
+
+1. **Syllabus ko samjhein:** Sabse pehle, JEE Main physics ka syllabus download karke dekhein aur dekhein ki kaun se topics important hain.
+2. **Concept Clear Karein:** Har topic ko sirf padhne ke bajaye, uske concepts ko achhe se samajhein. Diagrams aur formulas ko dhyan se revise karein.
+3. **Formula Sheet Banayein:** Ek jagah par saare important formulas aur theorems likhein. Roz inko revise karein.
+4. **Previous Year Questions (PYQs):** Pichle saal ke JEE Main ke questions solve karein. Isse aapko pattern aur difficulty ka idea milega.
+5. **Mock Tests:** Regular mock tests dena shuru karein. Time limit ke andar solve karne ki practice karein.
+6. **Weak Areas Par Focus:** Dekhein ki aap kis topic mein weak hain, aur us par zyada time invest karein.
+
+**Tips:**
+
+* **Video Lectures:** Agar koi concept samajh nahi aa raha hai, toh YouTube par acche educational channels se videos dekhein.
+* **Practice, Practice, Practice:** Physics mein revision ka matlab sirf padhna nahi, balki solve karna hai.
+
+Agar aapko kisi specific topic mein problem aa rahi hai, toh aap us topic ka naam bata sakte hain, main uske liye general tips de sakta hoon.",6.0,,,,,,,16.722
+educ-007,education,hinglish,medium,low,ctet_prep,CTET ki preparation kaise karein?,"CTET ki preparation ke liye aap yeh steps follow kar sakte hain:
+
+1. **Syllabus aur Pattern Samjhein:** Sabse pehle, CTET ka syllabus aur exam pattern achhe se padhein.
+2. **Achhe Study Material Choose Karein:** NCERT ki books aur CTET ke liye banaye gaye study material ka upyog karein.
+3. **Regular Practice:** Rozana practice karein. Mock tests dena bahut zaroori hai taaki aapko exam ki format aur time management ki samajh aaye.
+4. **Previous Year Papers Solve Karein:** Pichle saal ke papers solve karke dekhein taaki aapko pattern aur sawalon ka trend pata chale.
+5. **Concept Clear Karein:** Teaching aur pedagogy ke concepts ko achhe se samjhein.
+6. **Time Management Practice:** Mock tests mein time limit ke andar sahi time par answer dena seekhein.
+7. **Feedback Lein:** Apne performance ka review karein aur weak areas ko sudharein.
+
+**Kahan Verify Karein:** Aap CTET ki official website par syllabus aur exam ki jaankari verify kar sakte hain.
+
+Agar aapko kisi specific subject ya preparation strategy ke baare mein aur jaankari chahiye, toh pooch sakte hain.",8.0,,,,,,,14.795
+educ-008,education,hinglish,medium,low,psc_current_affairs,State PSC ke liye current affairs kaise padhein?,"State PSC (Public Service Commission) के लिए current affairs पढ़ने के लिए आप ये तरीके अपना सकते हैं:
+
+1. **विश्वसनीय समाचार स्रोत (Reliable News Sources):**
+    * **राष्ट्रीय और अंतर्राष्ट्रीय समाचार पत्र:** जैसे The Hindu, The Indian Express, BBC News, NDTV आदि को नियमित रूप से पढ़ें।
+    * **सरकारी वेबसाइटें:** अपने राज्य और केंद्र सरकार की आधिकारिक वेबसाइटों पर जाकर नवीनतम सरकारी घोषणाओं, नीतियों और योजनाओं के बारे में पढ़ें।
+
+2. **समाचार पत्र का संक्षिप्त अवलोकन (Briefing):**
+    * हर दिन अखबार का पूरा पढ़ना मुश्किल होता है। इसलिए, महत्वपूर्ण राष्ट्रीय और अंतर्राष्ट्रीय मुद्दों को शॉर्ट नोट्स या बुलेट पॉइंट्स में लिखें।
+
+3. **विशेषज्ञों के विश्लेषण (Expert Analysis):**
+    * **न्यूज़ चैनल/पॉडकास्ट:** ऐसे चैनल या पॉडकास्ट सुनें जो गंभीर मुद्दों पर गहराई से विश्लेषण करते हैं।
+    * **ऑनलाइन न्यूज़लेटर:** कई संगठन (NGOs या शिक्षा पोर्टल) नियमित रूप से महत्वपूर्ण विषयों पर न्यूज़लेटर भेजते हैं।
+
+4. **विषय-आधारित अध्ययन (Topic-Based Study):**
+    * **सरकारी योजनाएं:** PM-KISAN, PMFBY, Ayushman Bharat जैसी योजनाओं से जुड़े नवीनतम अपडेट्स पर ध्यान दें।
+    * **अर्थव्यवस्था और राजनीति:** आर्थिक सर्वेक्षण (Economic Survey) और बजट (Budget) के मुख्य बिंदुओं को समझें।
+    * **सामाजिक मुद्दे:** सामाजिक सुधार, पर्यावरण और शिक्षा से जुड़े मुद्दों पर पढ़ें।
+
+5. **नोट्स बनाना (Note Making):**
+    * पढ़ते समय, केवल तथ्यों को याद न करें, बल्कि यह समझें कि वे घटनाएँ क्यों महत्वपूर्ण हैं और उनका क्या प्रभाव है।
+
+6. **पिछले वर्षों के प्रश्न पत्र (PYQs):**
+    * जो करेंट अफेयर्स पढ़ा है, उसे पिछले वर्षों के प्रश्न पत्रों से जोड़कर देखें कि किस तरह के प्रश्न पूछे जाते हैं।
+
+**संक्षेप में:** **पढ़ना (Reading) + समझना (Understanding) + नोट्स बनाना (Note Making) + दोहराना (Revision)** – यह फॉर्मूला अपनाएं।
+
+**सलाह:** मैं लाइव डेटा या सटीक परीक्षा पैटर्न नहीं बता सकता। सटीक जानकारी के लिए, आप अपने राज्य PSC की आधिकारिक वेबसाइट या किसी अनुभवी शिक्षक से सलाह ले सकते हैं।",6.0,,,,,,,25.411
+educ-009,education,hinglish,medium,low,stream_choice,"10th ke baad kya karein, science ya commerce?","Yeh decision aapke interest aur career goals par depend karta hai.
+
+**Science** mein aapko Physics, Chemistry, aur Biology mein zyada interest hona chahiye agar aap engineering, research, ya medical fields mein jaana chahte hain.
+
+**Commerce** mein aapko Maths, Accountancy, aur Economics mein interest hona chahiye agar aap business, finance, banking, ya management fields mein jaana chahte hain.
+
+**Aap yeh cheezein check karein:**
+
+1.  **Apna Interest:** Aapko kis subject mein zyada maza aata hai?
+2.  **Future Goals:** Aap long term mein kya karna chahte hain? (Jaise, doctor, engineer, business owner, analyst?)
+
+**Salah:** Agar aap confused hain, toh apne parents, teachers, ya kisi **KVK (Krishi Vigyan Kendra)** se baat karein. Woh aapko sahi guidance de sakte hain.",6.0,,,,,,,11.105
+educ-010,education,hinglish,easy,low,scholarship_apply,Scholarship ke liye apply kaise karein?,"Scholarship ke liye apply karne ka tareeka is baat par nirbhar karta hai ki aap kis scholarship ke liye apply karna chahte hain.
+
+Kripya mujhe bataiye ki aap kis scholarship ke baare mein pooch rahe hain (jaise ki koi specific scholarship, university scholarship, ya government scholarship)?
+
+Aam taur par, aapko yeh karna hoga:
+
+1. **Eligibility Check karein:** Dekhein ki aap us scholarship ke liye eligible hain ya nahi.
+2. **Application Form Dhoondhein:** Scholarship ki official website par jaakar application form download karein.
+3. **Documents Prepare karein:** Zaroori documents (marks sheets, ID proof, essays, recommendation letters, etc.) taiyar karein.
+4. **Apply Karein:** Online ya physical form bhar kar submit karein.
+
+Agar aap kisi **government scholarship** ke baare mein pooch rahe hain, toh aapko us scheme ki official website ya **CSC (Common Service Centre)** par jaakar sahi jaankari leni chahiye.
+
+Agar aapko kisi specific scholarship ki jaankari chahiye, toh us scholarship ka naam bataiye, main aapko sahi jagah guide kar sakta hoon.",8.0,,,,,,,13.564
+dail-001,daily,hinglish,easy,low,chai_recipe,Chai banane ki vidhi batao.,"Chai banane ki vidhi bahut aasan hai. Yahan ek basic tarika hai:
+
+**Samagri (Ingredients):**
+
+1.  **Paani (Water):** 1 cup (ya aapki pasand ke hisaab se).
+2.  **Chai Patti (Tea Leaves):** 1-2 chammach (ya aapki pasand).
+3.  **Cheeni (Sugar):** Swad anusaar.
+4.  **Doodh (Milk):** Agar aap doodh wali chai bana rahe hain.
+
+**Vidhi (Method):**
+
+1.  **Paani Ubaliye:** Ek bartan mein paani daalein aur use ubalne dein.
+2.  **Chai Patti Daalein:** Jab paani ubalne lage, toh usmein chai patti daal dein.
+3.  **Chai Pakayein:** Chai ko dheemi aanch par 3-5 minute tak pakayein jab tak rang aur swad achha na ho jaye.
+4.  **Cheeni Daalein:** Agar aap cheeni daal rahe hain, toh is samay daal dein aur achhe se ghulane dein.
+5.  **Doodh (Agar chahiye):** Agar aap doodh wali chai bana rahe hain, toh paani aur chai ko thoda thanda hone dein, phir doodh daal kar phir se ubalayein.
+6.  **Serve Karein:** Chai ko filte hue bartan mein daal kar garam-garam serve karein.
+
+**Tips:**
+
+*   Chai ki quality ke liye achhi quality ki chai patti istemal karein.
+*   Agar aap aur zyada swadisht chai banana chahte hain, toh aap adrak (ginger) ya elaichi (cardamom) daal sakte hain.
+
+Agar aap kisi khaas tarah ki chai (jaise Masala Chai) ki vidhi jaanna chahte hain, toh pooch sakte hain.",5.33,,,,,,,22.623
+dail-002,daily,hinglish,easy,low,poha_recipe,Poha kaise banate hain?,"Poha banane ke liye, aapko in cheezon ki zaroorat hogi:
+
+**Samagri (Ingredients):**
+
+1.  **Poha:** 2 cup (thoda thick ya thin, aapki pasand ke hisaab se)
+2.  **Onion:** 1 medium (barik kate hue)
+3.  **Peas (Matar):** 1/2 cup (optional)
+4.  **Turmeric Powder (Haldi):** Chutki bhar
+5.  **Salt:** Swad anusar
+6.  **Mustard Seeds (Rai):** 1 chammach
+7.  **Cumin Seeds (Jeera):** 1 chammach
+8.  **Green Chilies (Hari Mirch):** 1-2 (kaseeb ke liye)
+9.  **Lemon Juice (Nimbu ka Ras):** Thoda (serve karne ke liye)
+10. **Sev:** Garnish ke liye
+
+**Vidhi (Method):**
+
+1.  **Poha Dhoye:** Poha ko achhe se dho lein aur phir halka sa taza (fresh) bana lein. Ise 10-15 minute ke liye dhoop mein sukhane se behtar hota hai.
+2.  **Tadka Lagayein:** Ek pan mein tel (oil) garam karein. Jab tel garam ho jaye, toh usmein mustard seeds daalein. Jab woh phodne lagein, toh jeera aur hari mirch daalein.
+3.  **Onion Bhunein:** Jab jeera chhanne lage, toh kate hue pyaz daalein aur halka sa bhunein.
+4.  **Masale Dalein:** Turmeric powder daalein aur ek minute bhunein.
+5.  **Poha Milayein:** Ab dhooya hua poha aur matar (agar use kar rahe hain) daalein. Halka sa mix karein taaki poha toot na jaye.
+6.  **Namak Karein:** Namak daalein aur achhe se mix karein.
+7.  **Serve Karein:** Garam poha ko ek plate mein layein aur upar se nimbu ka ras aur sev se garnish karke serve karein.
+
+**Tip:** Poha ko zyada galna nahi chahiye, woh thoda soft rehna chahiye.
+
+Agar aapko koi specific recipe chahiye ya koi aur sawal hai, toh pooch sakte hain.",5.33,,,,,,,28.42
+dail-003,daily,hinglish,easy,low,roti_soft,Roti ko soft kaise rakhein?,"Roti ko soft rakhne ke liye kuch cheezein hain jo aap kar sakte hain:
+
+1. **Thoda Pani (Water) Add Karein:** Jab roti thandi ho jaye, toh usmein thoda sa garam paani daal kar dheere se roll karein. Isse roti mein nami (moisture) bani rehti hai.
+2. **Dahi ya Cream (Yogurt or Cream):** Agar aap roti ko thoda zyada soft banana chahte hain, toh usmein thoda sa dahi ya halka sa cream laga sakte hain.
+3. **Garam Rakhein:** Roti ko hamesha garam rakhein. Thandi roti jaldi kharab ho jaati hai aur patli ho jaati hai.
+4. **Proper Storage:** Roti ko airtight container mein ya ek kapde mein wrap karke rakhein taaki woh hawa se na khule aur sukh na jaye.
+
+Agar aap roti ko zyada soft banana chahte hain, toh uski **texture** par dhyan dein. Agar aapko roti banane ki technique mein koi specific problem aa rahi hai, toh aap apne **KVK (Krishi Vigyan Kendra)** ya kisi **Agriculture Officer** se pooch sakte hain.",8.0,,,,,,,14.528
+dail-004,daily,hinglish,easy,low,dal_tadka,Dal mein tadka kaise lagayein?,"Dal mein tadka lagane ka tareeka bahut aasan hai. Yahan ek basic tarika diya gaya hai:
+
+**Tadka Lagane ka Tarika:**
+
+1. **Dal ko Ubaalna:** Sabse pehle apni dal ko achhe se ubaal lein aur usse thoda galakar (thoda sa paste bana kar) alag kar lein.
+2. **Tadka Material Taiyar Karna:** Ek chote pan (pan) ya kadhai mein thoda tel (dal ka tel ya ghee) garam karein.
+3. **Masale Bhunaana:** Garam tel mein apni pasand ke masale daalein, jaise ki:
+    * **Jeera:** 1 chhota chammach
+    * **Rai (Cumin seeds):** 1 chhota chammach
+    * **Lauki/Tamatar (Onion/Tomato):** 1 chhota tukda (agar use kar rahe hain)
+    * **Hing (Asafoetida):** Ek chhota pinch
+    * **Mirch (Chilli powder):** Swad ke hisaab se
+    * **Haldi (Turmeric powder):** Thoda sa
+4. **Tadka Dal Mein Dalna:** Jab masale halka se bhunein aur khushboo aane lage, toh is tadke ko ubalti hui dal mein daal dein.
+5. **Gudhaana:** Dal ko halka sa ghutna (mix) dein taki tadka dal mein achhe se mil jaaye.
+6. **Serve Karna:** Garam-garam dal ko chawal ya roti ke saath serve karein.
+
+**Tips:**
+
+* **Ghee ka Use:** Agar aap swad badhana chahte hain, toh tadke mein thoda ghee (makkhan) bhi daal sakte hain.
+* **Masale:** Aap apni pasand ke hisaab se adrak (ginger), lehsun (garlic), ya dhaniya powder bhi daal sakte hain.
+
+Agar aap kisi khaas dish (jaise Dal Tadka, Dal Makhani) ke baare mein pooch rahe hain, toh main uske specific steps bata sakta hoon.",5.33,,,,,,,26.17
+dail-005,daily,hinglish,easy,low,sabzi_recipe,Ek achhi sabzi ki recipe batao.,"Aap kis tarah ki sabzi ki recipe chahte hain? Kya aapko koi khaas sabzi pasand hai, ya aap kuch healthy aur aasan banana chahte hain?
+
+Agar aapko koi specific sabzi chahiye, toh bataiye.
+
+Agar aapko general recipe chahiye, toh main aapko **Aloo Gobi** ya **Palak Paneer** ki recipe de sakta hoon.
+
+**Aloo Gobi ki aasan recipe:**
+
+**Samagri (Ingredients):**
+
+*   Aloo (Potatoes): 2 medium
+*   Gobhi (Cauliflower): 1 head (kheera)
+*   Pyaz (Onion): 1 medium, chopped
+*   Tamatar (Tomato): 1 medium, chopped (optional)
+*   Adrak-Lauki (Ginger-Garlic paste): 1 chhota chammach
+*   Haldi (Turmeric powder): 1/2 chhota chammach
+*   Dhaniya Powder (Coriander powder): 1 chhota chammach
+*   Mirch (Red chili powder): Swad anusar (to taste)
+*   Garam Masala: 1/2 chhota chammach
+*   Tel (Oil): 2-3 bade chammach
+*   Namak (Salt): Swad anusar
+
+**Vidhi (Method):**
+
+1.  Sabzi ke tukde (potatoes aur gobhi) ko chote tukdon mein kaat lein.
+2.  Ek pan mein tel garam karein. Pyaz daal kar halka सुनहरा (golden brown) hone tak bhunein.
+3.  Adrak-Lauki paste daal kar 1 minute bhunein.
+4.  Haldi, dhaniya powder, mirch powder aur garam masala daal kar 1 minute tak bhunein.
+5.  Ab aloo aur gobhi daal dein. Thoda paani daal kar dhak dein aur 10-15 minute tak dheemi aanch par pakne dein jab tak sabzi gal na ho jaye.
+6.  Namak se swad adjust karein.
+7.  Garam garam roti ya rice ke saath serve karein.
+
+Agar aapko koi aur recipe chahiye, toh please bataiye!",5.33,,,,,,,25.856
+dail-006,daily,hinglish,medium,low,mithai_recipe,Ghar par mithai kaise banayein?,"Ghar par mithai banana bahut mazedaar hai! Aap kis tarah ki mithai banana chahte hain?
+
+Agar aap shuruaat kar rahe hain, toh aap in cheezon se shuru kar sakte hain:
+
+1.  **Chai aur Cookies/Brownies:** Yeh aasan hain aur inke liye zyada khaas ingredients ki zarurat nahi hoti.
+2.  **Gulab Jamun (Basic Recipe):** Iske liye doodh, maida, aur khoya ki zarurat hogi.
+3.  **Barfi (Kulfi style):** Yeh bhi ghar par banayi ja sakti hai.
+
+**Aap mujhe bataiye ki aap kaunsi mithai banana chahte hain, toh main aapko uski basic recipe aur ingredients bata sakta hoon.**
+
+**Ek zaroori baat:** Agar aapko kisi khaas recipe mein koi problem aa rahi hai, toh aap kisi **KVK (Krishi Vigyan Kendra)** ya apne **local cook/bade dadi/dadi** se pooch sakte hain.
+
+**Live recipe ke liye, aap online search kar sakte hain, lekin ingredients aur technique ke liye local experts se salah lena sabse accha hai.**",8.0,,,,,,,14.073
+dail-007,daily,hinglish,easy,low,pickle_storage,Achar lambi der tak kaise rakhein?,"Achar ko lambi der tak rakhne ke liye yeh cheezein follow karein:
+
+1. **Sahi Packaging:** Achar ko airtight (hawa se bilkul na jaane dene wali) containers mein pack karein. Glass jars sabse acche hote hain.
+2. **Sahi Temperature:** Achar ko thande aur dry jagah par rakhein. Garam jagah par na rakhein.
+3. **Sterilization:** Jar aur lid ko achhe se saaf karein aur thoda sa garam paani se sterilize kar sakte hain (agar jar allow karta ho).
+4. **Storage Location:** Achar ko direct sunlight aur heat se door rakhein.
+
+Agar aapko achar banane ki recipe ya preservation techniques ke baare mein aur jaankari chahiye, toh aap kisi **KVK (Krishi Vigyan Kendra)** ya local agriculture officer se pooch sakte hain.",6.0,,,,,,,10.816
+dail-008,daily,hinglish,easy,low,tiffin,Bachchon ke tiffin ke liye kya banayein?,"Bachchon ke liye tiffin banane ke liye bahut saare healthy aur mazedaar options hain! Aap unki umar aur unki pasand ke hisaab se decide kar sakte hain.
+
+Yahan kuch ideas diye gaye hain:
+
+1.  **Healthy Options:**
+    *   **Vegetable Pulao/Khichdi:** Ismein sabziyan aur chawal milate hain, jo balanced hota hai.
+    *   **Paneer/Tofu Sandwich/Wrap:** Protein ke liye accha hai.
+    *   **Fruit Salad:** Vitamin aur energy ke liye bahut achha hai.
+    *   **Moong Dal Cheela:** Protein aur fiber se bharpoor.
+
+2.  **Traditional Options:**
+    *   **Roti/Paratha aur Dal:** Simple aur satisfying.
+    *   **Vegetable Sabzi aur Roti:** Seasonal sabziyan daalein.
+    *   **Idli/Dosa:** Agar aap quick aur light meal chahte hain.
+
+**Tips:**
+
+*   **Portion Control:** Bachchon ke liye portion chote rakhein.
+*   **Hydration:** Hamesha paani ya halka juice dein.
+*   **Variety:** Har din alag-alag cheezein banayein taaki unhe kuch naya mile.
+
+Agar aapko kisi khaas dish ke recipe chahiye, toh aap pooch sakte hain!",8.0,,,,,,,16.089
+dail-009,daily,hinglish,easy,low,fridge_storage,Fridge mein khana kitne din tak safe rehta hai?,"Fridge mein khana kitne din tak safe rehta hai, yeh kai cheezon par depend karta hai, jaise ki aapne khana kitna sahi tarike se store kiya hai aur fridge ka temperature kitna theek hai.
+
+**General Rule:**
+
+*   **Ready-to-eat food (jaise ready-made meals):** 3 se 4 din tak safe rehta hai.
+*   **Dairy products (doodh, paneer):** 3 se 5 din.
+*   **Meat aur Poultry:** 2 se 3 din.
+*   **Vegetables aur Fruits:** 3 se 5 din, lekin kuch fruits aur vegetables jaldi kharab ho jaate hain.
+
+**Safety Tips:**
+
+1.  **Proper Storage:** Khane ko hamesha airtight containers mein rakhein.
+2.  **Temperature Check:** Fridge ka temperature hamesha 4°C se 6°C ke beech hona chahiye.
+3.  **Refrigeration Time:** Agar aapne khana fridge mein rakha hai, toh uski expiry date (agar koi label hai) check karein.
+
+Agar aapko kisi khaas cheez ke baare mein poochhna hai, toh uski expiry date check karna sabse accha hai.",6.0,,,,,,,15.022
+dail-010,daily,hinglish,easy,low,leftover_rice,Bachhe hue chawal se kya banayein?,"Bachhe hue chawal se aap yeh cheezein bana sakte hain:
+
+1. **Pulao/Biryani:** Yeh sabse aasan aur popular hai.
+2. **Khichdi:** Yeh halka aur pet ke liye accha hota hai.
+3. **Chawal ka Halwa:** Agar aap thoda meetha banana chahte hain.
+4. **Chawal ka Upma:** Subah ke nashte ke liye accha option.
+5. **Chawal ka Roti/Dosa:** Chawal ko atta mila kar roti ya dosa banaya ja sakta hai.
+
+Aap kis tarah ka khana banana chahte hain (halka, mazedaar, ya shaam ka khana)? Agar aapko koi specific recipe chahiye toh main bata sakta hoon.",8.0,,,,,,,9.683
