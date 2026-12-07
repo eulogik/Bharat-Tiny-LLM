@@ -105,7 +105,7 @@ def terminate(process: subprocess.Popen) -> None:
         process.wait(timeout=5)
 
 
-def build_bench_command(base_url: str, model_id: str, out: Path, per_domain: int, domains: list[str], max_tokens: int) -> list[str]:
+def build_bench_command(base_url: str, model_id: str, out: Path, per_domain: int, domains: list[str], max_tokens: int, resume: bool = False) -> list[str]:
     command = [
         sys.executable,
         str(BENCH),
@@ -118,6 +118,8 @@ def build_bench_command(base_url: str, model_id: str, out: Path, per_domain: int
         "--max-tokens", str(max_tokens),
         "--timeout", "180",
     ]
+    if resume:
+        command.append("--resume")
     for domain in domains:
         command += ["--domain", domain]
     return command
@@ -132,6 +134,7 @@ def main() -> None:
     parser.add_argument("--domains", action="append", default=None)
     parser.add_argument("--max-tokens", type=int, default=300)
     parser.add_argument("--ready-timeout", type=int, default=300)
+    parser.add_argument("--resume", action="store_true", help="resume an existing run.jsonl")
     args = parser.parse_args()
 
     config, arm = load_arm(Path(args.config), args.arm)
@@ -176,7 +179,7 @@ def main() -> None:
         bench_started = time.monotonic()
         try:
             wait_ready(base_url, process, args.ready_timeout)
-            bench_command = build_bench_command(base_url, metadata["model_id"], out, per_domain, domains, args.max_tokens)
+            bench_command = build_bench_command(base_url, metadata["model_id"], out, per_domain, domains, args.max_tokens, args.resume)
             with bench_log.open("w") as bench_handle:
                 bench_exit = subprocess.call(bench_command, cwd=ROOT, stdout=bench_handle, stderr=subprocess.STDOUT)
         finally:
