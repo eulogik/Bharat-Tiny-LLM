@@ -46,7 +46,7 @@
       "model": "/Volumes/KIOXIA 1TB/bakeoff/models/gemma/gemma-4-E2B-it.litertlm",
       "model_id": "gemma-4-e2b-it",
       "port": 8099,
-      "command": "'/Volumes/KIOXIA 1TB/bakeoff_venv/bin/litert-lm' serve --port {port}"
+      "command": "'/Volumes/KIOXIA 1TB/bakeoff/litert-serve.sh' --port {port}"
     }
   ]
 }
