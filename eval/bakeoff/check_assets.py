@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import sys
 from pathlib import Path
 
@@ -17,6 +18,21 @@ CHECKS = [
     ("litert-lm", Path("/Volumes/KIOXIA 1TB/bakeoff_venv/bin/litert-lm"), 100, True),
 ]
 
+EXPECTED_HASHES = {
+    "qwen-model": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "ms-model": "6aff27f68f3305f21eb49866e5dba649fa4d651bde648af6dbaba975e89bae3f",
+    "dhir-model": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+    "gemma-model": "181938105e0eefd105961417e8da75903eacda102c4fce9ce90f50b97139a63c",
+}
+
+
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
 
 def main() -> None:
     failures = []
@@ -29,6 +45,10 @@ def main() -> None:
             continue
         if executable and not path.stat().st_mode & 0o111:
             failures.append(f"{name}: not executable {path}")
+            continue
+        expected = EXPECTED_HASHES.get(name)
+        if expected and sha256(path) != expected:
+            failures.append(f"{name}: sha256 mismatch")
             continue
         print(f"OK {name}: {path} ({path.stat().st_size} bytes)")
     if failures:
